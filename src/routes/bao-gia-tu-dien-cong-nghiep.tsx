@@ -7,7 +7,7 @@ import { QuickSummary } from "@/components/site/QuickSummary";
 import { ZaloButton } from "@/components/site/ZaloButton";
 import { LeadForm } from "@/components/site/LeadForm";
 import { IMAGES } from "@/components/site/images";
-import { OrganizationSchema, BreadcrumbListSchema } from "@/components/seo/JsonLd";
+import { OrganizationSchema, BreadcrumbSchema } from "@/components/seo/JsonLd";
 import { RelatedProducts } from "@/components/site/RelatedProducts";
 
 const TITLE = "Báo giá Tủ điện MSB, MDB, ATS, MCC theo bản vẽ & BOQ | PTC";
@@ -34,7 +34,7 @@ function Page() {
   return (
     <>
       <OrganizationSchema />
-      <BreadcrumbListSchema
+      <BreadcrumbSchema
         items={[
           { name: "Trang chủ", item: "https://www.tudienptc.vn" },
           { name: "Báo giá tủ điện", item: "https://www.tudienptc.vn/bao-gia-tu-dien-cong-nghiep" },

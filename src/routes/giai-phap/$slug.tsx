@@ -240,7 +240,7 @@ function Page() {
   return (
     <>
       <OrganizationSchema />
-      <BreadcrumbListSchema
+      <BreadcrumbSchema
         items={[
           { name: "Trang chủ", item: "https://www.tudienptc.vn" },
           { name: "Giải pháp ứng dụng", item: "https://www.tudienptc.vn/giai-phap/tu-dien-cho-nha-may" },

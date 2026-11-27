@@ -5,7 +5,7 @@ import { LeadSection } from "@/components/site/LeadSection";
 import { ZaloButton, CallButton } from "@/components/site/ZaloButton";
 import { IMAGES } from "@/components/site/images";
 import { CONTACT } from "@/lib/site";
-import { OrganizationSchema, BreadcrumbListSchema } from "@/components/seo/JsonLd";
+import { OrganizationSchema, BreadcrumbSchema } from "@/components/seo/JsonLd";
 
 const TITLE = "Năng lực sản xuất – nhà máy ~ 3.000m² tại TP.HCM | PTC";
 const DESC =
@@ -98,7 +98,7 @@ function Page() {
   return (
     <>
       <OrganizationSchema />
-      <BreadcrumbListSchema
+      <BreadcrumbSchema
         items={[
           { name: "Trang chủ", item: "https://www.tudienptc.vn" },
           { name: "Năng lực sản xuất", item: "https://www.tudienptc.vn/nang-luc-san-xuat" },
