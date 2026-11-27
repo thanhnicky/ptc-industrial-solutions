@@ -7,7 +7,7 @@ import { QuickSummary } from "@/components/site/QuickSummary";
 import { ZaloButton, CallButton } from "@/components/site/ZaloButton";
 import { LeadSection } from "@/components/site/LeadSection";
 import { IMAGES } from "@/components/site/images";
-import { OrganizationSchema, FAQSchema, ServiceSchema } from "@/components/seo/JsonLd";
+import { OrganizationSchema, FAQSchema, ServiceSchema, BreadcrumbSchema } from "@/components/seo/JsonLd";
 import { RelatedProducts } from "@/components/site/RelatedProducts";
 import { RelatedArticles } from "@/components/site/RelatedArticles";
 
