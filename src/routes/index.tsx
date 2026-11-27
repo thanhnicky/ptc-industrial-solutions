@@ -312,7 +312,7 @@ function Index() {
               ))}
             </div>
             <div className="mt-8">
-              <Button asChild variant="outline" className="border-steel-foreground/30 text-steel-foreground hover:bg-steel-foreground/10">
+              <Button asChild variant="default" className="bg-primary text-primary-foreground hover:bg-primary/90">
                 <Link to="/giai-phap/gia-cong-theo-ban-ve-va-boq">
                   Xem dịch vụ gia công OEM <ArrowRight aria-hidden="true" className="ml-2 size-4" />
                 </Link>
@@ -321,8 +321,8 @@ function Index() {
           </div>
           <div className="grid content-start gap-3 rounded-lg overflow-hidden border border-steel-foreground/20 p-2 bg-black/20">
             <img
-              src={IMAGES.qc}
-              alt="Kỹ sư PTC thử nghiệm routine test cho tủ điện hạ thế"
+              src="/images/nha-may/nha-may-tu-dien-ptc-cong-chinh.webp"
+              alt="Nhà máy sản xuất tủ điện PTC Switchboard tại TP.HCM"
               loading="lazy"
               width={1408}
               height={1008}
@@ -330,16 +330,16 @@ function Index() {
             />
             <div className="grid grid-cols-2 gap-2">
               <img
-                src={IMAGES.busbar}
-                alt="Chi tiết thanh cái đồng trong tủ điện"
+                src="/images/nha-may/may-dap-jh21-110-bo-cap-cuon-ncf-400-ptc.webp"
+                alt="Máy dập JH21-110 và bộ cấp cuộn tự động NCF-400 tại nhà máy PTC"
                 loading="lazy"
                 width={1408}
                 height={1008}
                 className="aspect-square w-full rounded object-cover"
               />
               <img
-                src={IMAGES.plant}
-                alt="Tủ điện PTC lắp đặt tại nhà máy"
+                src="/images/nha-may/khu-vuc-gia-cong-nha-may-ptc.webp"
+                alt="Khu vực gia công cơ khí CNC tại nhà máy PTC"
                 loading="lazy"
                 width={1200}
                 height={800}
