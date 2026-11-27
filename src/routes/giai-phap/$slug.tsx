@@ -165,23 +165,31 @@ const SOLUTIONS_DATA: Record<
     ],
   },
   "gia-cong-theo-ban-ve-va-boq": {
-    title: "Gia công Tủ điện & Thang máng cáp theo Bản vẽ và BOQ yêu cầu | PTC",
-    h1: "Dịch vụ Gia công Tủ điện & Thang máng cáp theo Bản vẽ & BOQ",
-    desc: "Nhận gia công vỏ tủ điện, lắp ráp đấu nối tủ hoàn thiện và sản xuất thang máng cáp theo đúng quy cách thiết kế của từng dự án.",
-    heroSubtitle: "Linh hoạt theo mọi yêu cầu bản vẽ đặc thù, kiểm soát chất lượng từ vật tư tôn thép đến kiểm tra xuất xưởng.",
-    directAnswer: "PTC Switchboard nhận gia công trọn gói hoặc gia công theo công đoạn: từ gia công vỏ tủ điện cơ khí CNC theo bản vẽ CAD, lắp ráp thanh cái đồng, đấu nối thiết bị theo sơ đồ nguyên lý đến dập chấn thang máng cáp theo bảng BOQ kích thước phi tiêu chuẩn, đáp ứng chính xác mọi yêu cầu của khách hàng.",
+    title: "Dịch vụ Gia công Tủ điện OEM theo Bản vẽ tại TP.HCM | PTC Switchboard",
+    h1: "Dịch vụ Gia công Tủ điện OEM theo Bản vẽ & BOQ tại TP.HCM",
+    desc: "PTC nhận gia công OEM toàn bộ hoặc từng công đoạn: vỏ tủ CNC, thanh cái đồng, lắp ráp, sơn tĩnh điện. Bảo mật bản vẽ, năng lực ~3.000 m² nhà máy, phục vụ nhà thầu M&E và nhà máy FDI.",
+    heroSubtitle: "Nhà máy gia công OEM chuyên nghiệp tại TP.HCM: CNC, sơn tĩnh điện, lắp ráp và Routine Test theo IEC 61439.",
+    directAnswer: "PTC Switchboard là nhà máy sản xuất tủ điện hạ thế trực tiếp tại TP.HCM (~3.000 m²), nhận gia công OEM toàn bộ hoặc từng công đoạn theo bản vẽ CAD và BOQ. PTC hỗ trợ từ gia công vỏ tủ cơ khí CNC, sơn tĩnh điện, gia công thanh cái đồng Busbar đến lắp ráp thiết bị và Routine Test. Quy trình bảo mật bản vẽ NDA chuẩn mực, năng lực sản xuất linh hoạt phục vụ cả đơn hàng lẻ phi tiêu chuẩn và sản xuất hàng loạt cho nhà thầu M&E, nhà máy FDI và dự án công nghiệp.",
     bullets: [
-      "Máy móc hiện đại: Cắt laser CNC, đột CNC nhiều đầu, chấn thủy lực tự động kiểm soát góc chấn.",
-      "Gia công theo yêu cầu phi tiêu chuẩn: Đáp ứng mọi kích thước vỏ tủ và máng cáp đặc thù theo không gian thực tế.",
-      "Bảo hành & Nghiệm thu: Kiểm tra Routine test và bàn giao hồ sơ CO/CQ, biên bản thử nghiệm đầy đủ.",
+      "Gia công OEM linh hoạt: Nhận toàn bộ hoặc từng công đoạn (vỏ tủ, thanh cái, lắp ráp, sơn tĩnh điện, Routine Test).",
+      "Dây chuyền CNC hiện đại: Cắt laser, đột CNC nhiều đầu, chấn thủy lực tự động kiểm soát góc chấn với dung sai ±0.2mm.",
+      "Bảo mật bản vẽ NDA: Quy trình bảo mật thông tin kỹ thuật, không lưu trữ bản vẽ khách hàng sau khi hoàn thành đơn hàng.",
+      "Năng lực sản xuất: Nhà máy ~3.000 m² tại Linh Xuân, TP.HCM, khả năng sản xuất 200-300 tủ/tháng tùy cấu hình.",
+      "Chuẩn kỹ thuật: Thiết kế và Routine Test theo IEC 61439-1/2, ISO 9001:2015, bàn giao hồ sơ CO/CQ đầy đủ.",
     ],
     painPoints: [
-      { pain: "Không tìm được nhà sản xuất chịu gia công kích thước lẻ phi tiêu chuẩn", solution: "Dây chuyền CNC linh hoạt của PTC dễ dàng lập trình cắt đột theo mọi bản vẽ CAD yêu cầu." },
-      { pain: "Lo ngại chất lượng mối hàn và độ đồng đều sơn tĩnh điện", solution: "Hàn robot/TIG chuyên dụng và buồng sơn tĩnh điện công nghiệp sấy nhiệt kiểm soát tự động." },
+      { pain: "Không tìm được nhà sản xuất chịu gia công kích thước lẻ phi tiêu chuẩn", solution: "Dây chuyền CNC linh hoạt của PTC dễ dàng lập trình cắt đột theo mọi bản vẽ CAD yêu cầu, không phụ thuộc kích thước tiêu chuẩn." },
+      { pain: "Lo ngại chất lượng mối hàn và độ đồng đều sơn tĩnh điện", solution: "Hàn robot/TIG chuyên dụng và buồng sơn tĩnh điện công nghiệp sấy nhiệt kiểm soát tự động, lớp sơn dày 60-80 µm đồng màu RAL." },
+      { pain: "Bản vẽ kỹ thuật bị rò rỉ sang đối thủ cạnh tranh", solution: "PTC áp dụng quy trình NDA (Non-Disclosure Agreement) tiêu chuẩn, giới hạn quyền truy cập bản vẽ trong đội ngũ kỹ thuật trực tiếp tham gia dự án." },
+      { pain: "Tiến độ giao hàng không theo kịp mốc thi công công trường", solution: "Nhà máy khép kín cho phép PTC kiểm soát toàn bộ chuỗi cung ứng, không phụ thuộc gia công ngoài, cam kết giao hàng theo block/tháp." },
     ],
-    recommendedProducts: ["Gia công vỏ tủ điện CNC", "Sản xuất thang máng cáp theo BOQ", "Gia công thanh cái đồng Busbar", "Sàn thao tác cơ điện"],
+    recommendedProducts: ["Gia công vỏ tủ điện CNC", "Sản xuất thang máng cáp theo BOQ", "Gia công thanh cái đồng Busbar", "Gia công tủ hoàn thiện OEM"],
     faqs: [
-      { question: "PTC có nhận gia công chỉ riêng phần vỏ tủ điện không?", answer: "Có. PTC cung cấp linh hoạt từ vỏ tủ cơ khí sơn tĩnh điện theo bản vẽ cho đến tủ hoàn thiện lắp đặt thiết bị đóng cắt và thử nghiệm trọn gói." },
+      { question: "PTC có nhận gia công chỉ riêng phần vỏ tủ điện không?", answer: "Có. PTC cung cấp linh hoạt từ vỏ tủ cơ khí sơn tĩnh điện theo bản vẽ cho đến tủ hoàn thiện lắp đặt thiết bị đóng cắt và thử nghiệm trọn gói. Khách hàng có thể chọn công đoạn cần gia công để tối ưu chi phí." },
+      { question: "Quy trình bảo mật bản vẽ NDA của PTC như thế nào?", answer: "PTC ký NDA trước khi nhận bản vẽ kỹ thuật. Bản vẽ được lưu trữ trong hệ thống giới hạn quyền truy cập, chỉ đội ngũ kỹ thuật trực tiếp tham gia dự án được xem. Sau khi hoàn thành đơn hàng, bản vẽ khách hàng được xóa khỏi hệ thống lưu trữ tạm trừ khi có thỏa thuận khác." },
+      { question: "Năng lực sản xuất của PTC đáp ứng đơn hàng quy mô lớn không?", answer: "Nhà máy PTC ~3.000 m² tại Linh Xuân, TP.HCM với dây chuyền CNC, buồng sơn tĩnh điện và khu lắp ráp khép kín. Năng lực sản xuất 200-300 tủ/tháng tùy cấu hình, có thể mở rộng thêm ca sản xuất cho dự án gấp." },
+      { question: "PTC có nhận gia công OEM cho nhà thầu nước ngoài (FDI) không?", answer: "Có. Đội ngũ kỹ sư PTC kế thừa kinh nghiệm từ các dự án FDI lớn (LG Electronics 17 MWp, LEGO VSIP 3), hiểu rõ tiêu chuẩn nghiệm thu khắt khe của chủ đầu tư nước ngoài. PTC hỗ trợ hồ sơ kỹ thuật song ngữ (VI/EN) nếu cần." },
+      { question: "Giá gia công OEM được tính như thế nào?", answer: "Giá gia công được tính theo BOQ bản vẽ: chi phí vật tư (tôn thép, đồng, sơn, phụ kiện) + chi phí gia công CNC + chi phí lắp ráp + chi phí Routine Test. PTC báo giá chi tiết từng hạng mục để khách hàng so sánh và đối chiếu." },
     ],
   },
 };
@@ -232,6 +240,13 @@ function Page() {
   return (
     <>
       <OrganizationSchema />
+      <BreadcrumbListSchema
+        items={[
+          { name: "Trang chủ", item: "https://www.tudienptc.vn" },
+          { name: "Giải pháp ứng dụng", item: "https://www.tudienptc.vn/giai-phap/tu-dien-cho-nha-may" },
+          { name: solution.h1, item: `https://www.tudienptc.vn/giai-phap/${slug}` },
+        ]}
+      />
       <ServiceSchema
         name={solution.h1}
         description={solution.heroSubtitle}
@@ -318,6 +333,124 @@ function Page() {
               ))}
             </div>
           </div>
+
+          {/* Danh mục máy móc & Năng lực sản xuất - Chỉ hiển thị cho trang OEM */}
+          {slug === "gia-cong-theo-ban-ve-va-boq" && (
+            <>
+              <div>
+                <SectionHeading eyebrow="Dây chuyền sản xuất" title="Danh mục máy móc & Năng lực sản xuất tại nhà máy PTC" />
+                <div className="mt-6 space-y-6">
+                  <div className="rounded-lg border border-border bg-card p-5">
+                    <h3 className="text-sm font-semibold text-ink mb-4">Gia công cơ khí CNC</h3>
+                    <div className="grid gap-3 text-xs text-muted-foreground">
+                      <div className="flex justify-between border-b border-border pb-2">
+                        <span>Máy cắt laser CNC</span>
+                        <span className="font-medium text-ink">Laser cutting system, độ dày tôn 0.8-3.0mm</span>
+                      </div>
+                      <div className="flex justify-between border-b border-border pb-2">
+                        <span>Máy đột CNC nhiều đầu</span>
+                        <span className="font-medium text-ink">Multi-turret CNC punch, độ chính xác ±0.1mm</span>
+                      </div>
+                      <div className="flex justify-between border-b border-border pb-2">
+                        <span>Máy chấn thủy lực</span>
+                        <span className="font-medium text-ink">Hydraulic press brake, kiểm soát góc chấn tự động</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span>Bộ cấp cuộn tôn tự động</span>
+                        <span className="font-medium text-ink">NCF-400, tải cuộn max 5 tấn</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="rounded-lg border border-border bg-card p-5">
+                    <h3 className="text-sm font-semibold text-ink mb-4">Xử lý bề mặt & Sơn tĩnh điện</h3>
+                    <div className="grid gap-3 text-xs text-muted-foreground">
+                      <div className="flex justify-between border-b border-border pb-2">
+                        <span>Quy trình tẩy dầu - tẩy gỉ</span>
+                        <span className="font-medium text-ink">Chemical pretreatment line</span>
+                      </div>
+                      <div className="flex justify-between border-b border-border pb-2">
+                        <span>Phun bột sơn tĩnh điện</span>
+                        <span className="font-medium text-ink">Electrostatic powder coating, polyester</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span>Lò sấy nhiệt</span>
+                        <span className="font-medium text-ink">Curing oven, 200°C/15 phút, lớp sơn 60-80 µm</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="rounded-lg border border-border bg-card p-5">
+                    <h3 className="text-sm font-semibold text-ink mb-4">Lắp ráp & Thử nghiệm</h3>
+                    <div className="grid gap-3 text-xs text-muted-foreground">
+                      <div className="flex justify-between border-b border-border pb-2">
+                        <span>Khu lắp ráp thanh cái</span>
+                        <span className="font-medium text-ink">Busbar assembly with torque-controlled tools</span>
+                      </div>
+                      <div className="flex justify-between border-b border-border pb-2">
+                        <span>Đi dây nhị thứ</span>
+                        <span className="font-medium text-ink">Wiring harness, bấm đầu cosse, đánh số dây</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span>Routine Test theo IEC 61439-2</span>
+                        <span className="font-medium text-ink">Megohmmeter, dielectric test, continuity test</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="rounded-lg border border-border bg-card p-5">
+                    <h3 className="text-sm font-semibold text-ink mb-4">Năng lực sản xuất</h3>
+                    <div className="grid gap-3 text-xs text-muted-foreground">
+                      <div className="flex justify-between border-b border-border pb-2">
+                        <span>Diện tích nhà máy</span>
+                        <span className="font-medium text-ink">~3.000 m² tại Linh Xuân, TP.HCM</span>
+                      </div>
+                      <div className="flex justify-between border-b border-border pb-2">
+                        <span>Sản lượng tủ/tháng</span>
+                        <span className="font-medium text-ink">200-300 tủ tùy cấu hình (có thể mở rộng thêm ca)</span>
+                      </div>
+                      <div className="flex justify-between border-b border-border pb-2">
+                        <span>Dung sai gia công vỏ tủ</span>
+                        <span className="font-medium text-ink">±0.2mm (đảm bảo lắp ghép kín)</span>
+                      </div>
+                      <div className="flex justify-between border-b border-border pb-2">
+                        <span>Kích thước tủ tối đa</span>
+                        <span className="font-medium text-ink">W: 1200mm × H: 2200mm × D: 600mm (có thể gia công lớn hơn theo yêu cầu)</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span>Năng lực thanh cái đồng</span>
+                        <span className="font-medium text-ink">Tiết diện 10×3mm đến 120×10mm, độ dài tối đa 6m/tấm</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <SectionHeading eyebrow="Quy trình OEM" title="Quy trình gia công OEM từ bản vẽ đến bàn giao" />
+                <div className="mt-6 grid gap-4 md:grid-cols-2">
+                  {[
+                    { step: "01", title: "Tiếp nhận bản vẽ & NDA", desc: "Gửi bản vẽ CAD/SLD/BOQ qua Zalo hoặc email. PTC ký NDA bảo mật thông tin kỹ thuật trước khi xem bản vẽ." },
+                    { step: "02", title: "Bóc tách & Báo giá", desc: "Kỹ sư PTC bóc tách khối lượng vật tư, tính toán công gia công, gửi báo giá chi tiết từng hạng mục trong 24-48h." },
+                    { step: "03", title: "Duyệt mẫu & Ký hợp đồng", desc: "Duyệt mẫu vỏ tủ hoặc shop drawing nếu cần. Ký hợp đồng với quy định thanh toán, tiến độ và bảo mật." },
+                    { step: "04", title: "Gia công CNC & Sơn", desc: "Lập trình cắt laser/đột theo bản vẽ, chấn thủy lực, xử lý bề mặt và sơn tĩnh điện theo màu RAL yêu cầu." },
+                    { step: "05", title: "Lắp ráp & Routine Test", desc: "Lắp ráp thanh cái đồng, thiết bị, đi dây nhị thứ. Thực hiện Routine Test 100% theo IEC 61439-2." },
+                    { step: "06", title: "Bàn giao & Hồ sơ", desc: "Đóng gói, giao hàng kèm hồ sơ CO/CQ, biên bản Routine Test, bản vẽ As-built và phiếu bảo hành." },
+                  ].map((item) => (
+                    <div key={item.step} className="flex gap-4 rounded-lg border border-border bg-card p-4">
+                      <span className="grid size-8 shrink-0 place-items-center bg-primary text-sm font-bold text-primary-foreground">
+                        {item.step}
+                      </span>
+                      <div>
+                        <h4 className="text-sm font-semibold text-ink">{item.title}</h4>
+                        <p className="mt-1 text-xs text-muted-foreground">{item.desc}</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </>
+          )}
 
           {/* FAQ */}
           <div>

@@ -311,6 +311,13 @@ function Index() {
                 </div>
               ))}
             </div>
+            <div className="mt-8">
+              <Button asChild variant="outline" className="border-steel-foreground/30 text-steel-foreground hover:bg-steel-foreground/10">
+                <Link to="/giai-phap/gia-cong-theo-ban-ve-va-boq">
+                  Xem dịch vụ gia công OEM <ArrowRight aria-hidden="true" className="ml-2 size-4" />
+                </Link>
+              </Button>
+            </div>
           </div>
           <div className="grid content-start gap-3 rounded-lg overflow-hidden border border-steel-foreground/20 p-2 bg-black/20">
             <img

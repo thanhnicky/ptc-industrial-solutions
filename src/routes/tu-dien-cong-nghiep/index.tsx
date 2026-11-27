@@ -99,12 +99,23 @@ function Page() {
                 ["Dòng định mức", "100A – 6300A"],
                 ["Dòng chịu ngắn mạch Icw", "25kA – 100kA / 1s"],
                 ["Cấp bảo vệ", "IP42 – IP65 (trong nhà / ngoài trời)"],
-                ["Dạng phân tách", "Form 1, 2b, 3b, 4b"],
+                <div key="form" className="grid grid-cols-2 gap-4 py-3">
+                  <dt className="font-semibold text-ink">Dạng phân tách</dt>
+                  <dd className="text-muted-foreground">
+                    Form 1, 2b, 3b, 4b
+                    <Link
+                      to="/kien-thuc/so-sanh-form-tu-dien-form-1-2b-3b-4b"
+                      className="ml-2 text-xs font-medium text-primary hover:underline"
+                    >
+                      (Xem chi tiết)
+                    </Link>
+                  </dd>
+                </div>,
                 ["Vỏ tủ", "Thép tấm 1.2–2.0mm, sơn tĩnh điện RAL 7032/7035"],
               ].map(([k, v]) => (
-                <div key={k} className="grid grid-cols-2 gap-4 py-3">
-                  <dt className="font-semibold text-ink">{k}</dt>
-                  <dd className="text-muted-foreground">{v}</dd>
+                <div key={typeof k === 'string' ? k : 'form'} className="grid grid-cols-2 gap-4 py-3">
+                  <dt className="font-semibold text-ink">{typeof k === 'string' ? k : k[0]}</dt>
+                  <dd className="text-muted-foreground">{typeof v === 'string' ? v : v[1]}</dd>
                 </div>
               ))}
             </dl>
