@@ -321,7 +321,7 @@ function Index() {
           </div>
           <div className="grid content-start gap-3 rounded-lg overflow-hidden border border-steel-foreground/20 p-2 bg-black/20">
             <img
-              src="/images/nha-may/tudienptc-123.png"
+              src="/images/nha-may/tudienptc-123.webp"
               alt="Nhà máy sản xuất tủ điện PTC Switchboard tại TP.HCM"
               loading="lazy"
               width={1408}
@@ -330,7 +330,7 @@ function Index() {
             />
             <div className="grid grid-cols-2 gap-2">
               <img
-                src="/images/nha-may/tudienptc-1237.png"
+                src="/images/nha-may/tudienptc-1237.webp"
                 alt="Máy móc gia công tại nhà máy PTC"
                 loading="lazy"
                 width={1408}
@@ -338,7 +338,7 @@ function Index() {
                 className="aspect-square w-full rounded object-cover"
               />
               <img
-                src="/images/nha-may/tudienptc-667.png"
+                src="/images/nha-may/tudienptc-667.webp"
                 alt="Khu vực sản xuất tại nhà máy PTC"
                 loading="lazy"
                 width={1200}
