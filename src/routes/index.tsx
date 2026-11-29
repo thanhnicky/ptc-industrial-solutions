@@ -350,6 +350,128 @@ function Index() {
         </div>
       </section>
 
+      {/* 6.5. BẢNG TRA THÔNG SỐ NHANH */}
+      <section className="border-b border-border bg-secondary/40">
+        <div className="container-wide py-16 lg:py-20">
+          <Eyebrow>Bảng tra thông số</Eyebrow>
+          <h2 className="mt-4 max-w-2xl text-2xl font-bold leading-snug md:text-[2.15rem] tracking-tight">
+            Thông số kỹ thuật tham khảo nhanh cho kỹ sư
+          </h2>
+          <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-muted-foreground">
+            Tra cứu nhanh các thông số phổ biến của tủ điện và thang máng cáp. Xem chi tiết đầy đủ tại trang sản phẩm tương ứng.
+          </p>
+
+          <div className="mt-12 grid gap-8 lg:grid-cols-2">
+            {/* Bảng tra tủ điện */}
+            <div className="rounded-lg border border-border bg-card overflow-hidden">
+              <div className="border-b border-border bg-muted/50 px-6 py-4">
+                <h3 className="text-base font-bold text-ink">Tủ điện hạ thế</h3>
+                <p className="mt-1 text-xs text-muted-foreground">Thông số phổ biến cho MSB, MDB, DB</p>
+              </div>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm">
+                  <thead>
+                    <tr className="border-b border-border bg-secondary/30">
+                      <th className="px-4 py-3 text-left font-semibold text-ink">Thông số</th>
+                      <th className="px-4 py-3 text-left font-semibold text-ink">Dải phổ biến</th>
+                      <th className="px-4 py-3 text-left font-semibold text-ink">Ghi chú</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-border">
+                    <tr>
+                      <td className="px-4 py-3 font-medium text-ink">Dòng MSB</td>
+                      <td className="px-4 py-3 text-muted-foreground">100A – 6300A</td>
+                      <td className="px-4 py-3 text-muted-foreground">Tùy công suất MBA</td>
+                    </tr>
+                    <tr>
+                      <td className="px-4 py-3 font-medium text-ink">Icw thanh cái</td>
+                      <td className="px-4 py-3 text-muted-foreground">25kA – 100kA/1s</td>
+                      <td className="px-4 py-3 text-muted-foreground">Theo tính toán ngắn mạch</td>
+                    </tr>
+                    <tr>
+                      <td className="px-4 py-3 font-medium text-ink">Form tủ</td>
+                      <td className="px-4 py-3 text-muted-foreground">1, 2b, 3b, 4b</td>
+                      <td className="px-4 py-3 text-muted-foreground">Form 3b/4b cho nhà máy liên tục</td>
+                    </tr>
+                    <tr>
+                      <td className="px-4 py-3 font-medium text-ink">Cấp bảo vệ IP</td>
+                      <td className="px-4 py-3 text-muted-foreground">IP42 – IP65</td>
+                      <td className="px-4 py-3 text-muted-foreground">IP42 trong nhà, IP65 ngoài trời</td>
+                    </tr>
+                    <tr>
+                      <td className="px-4 py-3 font-medium text-ink">Vật liệu vỏ</td>
+                      <td className="px-4 py-3 text-muted-foreground">Thép 1.2-2.0mm</td>
+                      <td className="px-4 py-3 text-muted-foreground">Sơn tĩnh điện RAL 7032/7035</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div className="border-t border-border px-6 py-4">
+                <Link to="/tu-dien-cong-nghiep" className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline">
+                  Xem chi tiết tủ điện <ArrowRight className="size-4" aria-hidden="true" />
+                </Link>
+              </div>
+            </div>
+
+            {/* Bảng tra thang máng cáp */}
+            <div className="rounded-lg border border-border bg-card overflow-hidden">
+              <div className="border-b border-border bg-muted/50 px-6 py-4">
+                <h3 className="text-base font-bold text-ink">Thang máng cáp</h3>
+                <p className="mt-1 text-xs text-muted-foreground">So sánh vật liệu và ứng dụng</p>
+              </div>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm">
+                  <thead>
+                    <tr className="border-b border-border bg-secondary/30">
+                      <th className="px-4 py-3 text-left font-semibold text-ink">Vật liệu</th>
+                      <th className="px-4 py-3 text-left font-semibold text-ink">Ứng dụng</th>
+                      <th className="px-4 py-3 text-left font-semibold text-ink">Ưu điểm</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-border">
+                    <tr>
+                      <td className="px-4 py-3 font-medium text-ink">Sơn tĩnh điện</td>
+                      <td className="px-4 py-3 text-muted-foreground">Trong nhà</td>
+                      <td className="px-4 py-3 text-muted-foreground">Giá tốt, thẩm mỹ</td>
+                    </tr>
+                    <tr>
+                      <td className="px-4 py-3 font-medium text-ink">Mạ kẽm nhúng nóng</td>
+                      <td className="px-4 py-3 text-muted-foreground">Ngoài trời</td>
+                      <td className="px-4 py-3 text-muted-foreground">Chống gỉ 20+ năm</td>
+                    </tr>
+                    <tr>
+                      <td className="px-4 py-3 font-medium text-ink">Inox 304</td>
+                      <td className="px-4 py-3 text-muted-foreground">Thực phẩm, hóa chất</td>
+                      <td className="px-4 py-3 text-muted-foreground">Chống ăn mòn tối đa</td>
+                    </tr>
+                    <tr>
+                      <td className="px-4 py-3 font-medium text-ink">Thang cáp</td>
+                      <td className="px-4 py-3 text-muted-foreground">Tuyến cáp trục chính</td>
+                      <td className="px-4 py-3 text-muted-foreground">Tải trọng lớn, tản nhiệt tốt</td>
+                    </tr>
+                    <tr>
+                      <td className="px-4 py-3 font-medium text-ink">Khay cáp</td>
+                      <td className="px-4 py-3 text-muted-foreground">Tuyến cáp phân phối</td>
+                      <td className="px-4 py-3 text-muted-foreground">Vừa tản nhiệt vừa giữ cáp</td>
+                    </tr>
+                    <tr>
+                      <td className="px-4 py-3 font-medium text-ink">Máng cáp</td>
+                      <td className="px-4 py-3 text-muted-foreground">Tòa nhà, khu sạch</td>
+                      <td className="px-4 py-3 text-muted-foreground">Bảo vệ kín, thẩm mỹ cao</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div className="border-t border-border px-6 py-4">
+                <Link to="/thang-mang-cap" className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline">
+                  Xem chi tiết thang máng cáp <ArrowRight className="size-4" aria-hidden="true" />
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* 7. QUY TRÌNH */}
       <section className="border-b border-border">
         <div className="container-wide py-16 lg:py-24">
