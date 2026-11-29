@@ -472,6 +472,91 @@ function Index() {
         </div>
       </section>
 
+      {/* 6.6. KIẾN THỨC KỸ THUẬT */}
+      <section className="border-b border-border">
+        <div className="container-wide py-16 lg:py-20">
+          <Eyebrow>Kiến thức kỹ thuật</Eyebrow>
+          <h2 className="mt-4 max-w-2xl text-2xl font-bold leading-snug md:text-[2.15rem] tracking-tight">
+            Tài liệu kỹ thuật chuyên sâu cho kỹ sư
+          </h2>
+          <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-muted-foreground">
+            Thư viện bài viết chuyên sâu về tủ điện, thang máng cáp, tiêu chuẩn và quy trình sản xuất. Biên soạn bởi kỹ sư PTC.
+          </p>
+
+          <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {[
+              {
+                title: "Form tủ điện là gì? So sánh Form 1, 2b, 3b, 4b",
+                desc: "Hiểu rõ các cấp phân tách Form và cách chọn phù hợp cho từng loại dự án",
+                link: "/kien-thuc/so-sanh-form-tu-dien-form-1-2b-3b-4b",
+                category: "Tủ điện"
+              },
+              {
+                title: "Cách tính dòng ngắn mạch Icw cho tủ MSB",
+                desc: "Hướng dẫn tính toán dòng chịu ngắn mạch và chọn thanh cái đồng phù hợp",
+                link: "/kien-thuc/cach-tinh-dong-ngan-mach-icw-tu-msb",
+                category: "Tủ điện"
+              },
+              {
+                title: "Cách chọn tủ điện MSB cho nhà máy",
+                desc: "Quy trình chọn MSB từ công suất MBA đến cấu hình thiết bị",
+                link: "/kien-thuc/cach-chon-tu-dien-msb",
+                category: "Tủ điện"
+              },
+              {
+                title: "ROI tủ MCC dùng VSD cho bơm quạt",
+                desc: "Tính toán lợi ích kinh tế khi dùng biến tần cho động cơ bơm, quạt",
+                link: "/kien-thuc/roi-tu-mcc-dung-vsd-cho-bom-quat",
+                category: "Tủ điện"
+              },
+              {
+                title: "Thang máng cáp là gì? Phân biệt các loại",
+                desc: "So sánh thang cáp, khay cáp, máng cáp và hướng dẫn chọn loại phù hợp",
+                link: "/kien-thuc/thang-mang-cap-la-gi",
+                category: "Thang máng cáp"
+              },
+              {
+                title: "Tiêu chuẩn IEC 61439-1/2 là gì?",
+                desc: "Giải thích tiêu chuẩn thiết kế tủ hạ thế và quy trình thử nghiệm",
+                link: "/kien-thuc/tieu-chuan-iec-61439-la-gi",
+                category: "Tiêu chuẩn"
+              }
+            ].map((article, idx) => (
+              <Link
+                key={idx}
+                to={article.link}
+                className="group flex flex-col rounded-lg border border-border bg-card p-6 shadow-2xs transition-all hover:border-primary/50 hover:shadow-md"
+              >
+                <div className="flex items-center justify-between">
+                  <span className="rounded bg-primary/10 px-2 py-1 text-xs font-semibold text-primary">
+                    {article.category}
+                  </span>
+                  <ArrowUpRight className="size-4 text-muted-foreground transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" aria-hidden="true" />
+                </div>
+                <h3 className="mt-4 text-base font-bold text-ink leading-snug group-hover:text-primary transition-colors">
+                  {article.title}
+                </h3>
+                <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
+                  {article.desc}
+                </p>
+                <div className="mt-4 flex items-center gap-1 text-sm font-semibold text-primary">
+                  Đọc bài viết <ArrowRight className="size-4" aria-hidden="true" />
+                </div>
+              </Link>
+            ))}
+          </div>
+
+          <div className="mt-8 text-center">
+            <Link
+              to="/kien-thuc"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline"
+            >
+              Xem tất cả bài viết kiến thức <ArrowRight className="size-4" aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* 7. QUY TRÌNH */}
       <section className="border-b border-border">
         <div className="container-wide py-16 lg:py-24">
