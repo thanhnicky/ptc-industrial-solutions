@@ -48,14 +48,14 @@ export function VsdCalculator() {
           <Calculator className="size-5 text-primary" aria-hidden="true" />
         </div>
         <div>
-          <h3 className="text-base font-bold text-ink">Tính ROI biến tần VSD</h3>
-          <p className="text-xs text-muted-foreground">Tính tiết kiệm điện và thời gian hoàn vốn cho bơm/quạt công nghiệp</p>
+          <h3 className="text-fluid-body font-bold text-ink">Tính ROI biến tần VSD</h3>
+          <p className="text-fluid-overline text-muted-foreground">Tính tiết kiệm điện và thời gian hoàn vốn cho bơm/quạt công nghiệp</p>
         </div>
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2">
         <div className="grid gap-1.5">
-          <label className="text-xs font-semibold tracking-wide text-ink uppercase" htmlFor="vsd-kw">
+          <label className="text-fluid-overline font-semibold tracking-wide text-ink uppercase" htmlFor="vsd-kw">
             Công suất motor (kW)
           </label>
           <input
@@ -63,12 +63,12 @@ export function VsdCalculator() {
             type="number"
             value={motorKw}
             onChange={(e) => setMotorKw(e.target.value)}
-            className="h-11 w-full rounded-md border border-input bg-background px-3 text-sm text-ink shadow-2xs focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
+            className="h-11 w-full rounded-md border border-input bg-background px-3 text-fluid-small text-ink shadow-2xs focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
             placeholder="30"
           />
         </div>
         <div className="grid gap-1.5">
-          <label className="text-xs font-semibold tracking-wide text-ink uppercase" htmlFor="vsd-hours">
+          <label className="text-fluid-overline font-semibold tracking-wide text-ink uppercase" htmlFor="vsd-hours">
             Số giờ chạy / năm
           </label>
           <input
@@ -76,12 +76,12 @@ export function VsdCalculator() {
             type="number"
             value={hoursYear}
             onChange={(e) => setHoursYear(e.target.value)}
-            className="h-11 w-full rounded-md border border-input bg-background px-3 text-sm text-ink shadow-2xs focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
+            className="h-11 w-full rounded-md border border-input bg-background px-3 text-fluid-small text-ink shadow-2xs focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
             placeholder="8000"
           />
         </div>
         <div className="grid gap-1.5">
-          <label className="text-xs font-semibold tracking-wide text-ink uppercase" htmlFor="vsd-speed">
+          <label className="text-fluid-overline font-semibold tracking-wide text-ink uppercase" htmlFor="vsd-speed">
             Tốc độ trung bình (%)
           </label>
           <input
@@ -89,12 +89,12 @@ export function VsdCalculator() {
             type="number"
             value={avgSpeed}
             onChange={(e) => setAvgSpeed(e.target.value)}
-            className="h-11 w-full rounded-md border border-input bg-background px-3 text-sm text-ink shadow-2xs focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
+            className="h-11 w-full rounded-md border border-input bg-background px-3 text-fluid-small text-ink shadow-2xs focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
             placeholder="70"
           />
         </div>
         <div className="grid gap-1.5">
-          <label className="text-xs font-semibold tracking-wide text-ink uppercase" htmlFor="vsd-price">
+          <label className="text-fluid-overline font-semibold tracking-wide text-ink uppercase" htmlFor="vsd-price">
             Giá điện (VND/kWh)
           </label>
           <input
@@ -102,7 +102,7 @@ export function VsdCalculator() {
             type="number"
             value={elecPrice}
             onChange={(e) => setElecPrice(e.target.value)}
-            className="h-11 w-full rounded-md border border-input bg-background px-3 text-sm text-ink shadow-2xs focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
+            className="h-11 w-full rounded-md border border-input bg-background px-3 text-fluid-small text-ink shadow-2xs focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
             placeholder="3000"
           />
         </div>
@@ -112,25 +112,25 @@ export function VsdCalculator() {
         <div className="mt-5 space-y-3">
           <div className="grid gap-3 sm:grid-cols-3">
             <div className="rounded-lg border border-border bg-muted/30 p-4">
-              <p className="text-xs font-semibold tracking-wider text-muted-foreground uppercase">Tiết kiệm điện / năm</p>
-              <p className="mt-1 text-xl font-bold text-ink">
-                {result.savingMillion} <span className="text-sm font-normal text-muted-foreground">tr VND</span>
+              <p className="text-fluid-overline font-semibold tracking-wider text-muted-foreground uppercase">Tiết kiệm điện / năm</p>
+              <p className="mt-1 text-fluid-h4 font-bold text-ink">
+                {result.savingMillion} <span className="text-fluid-small font-normal text-muted-foreground">tr VND</span>
               </p>
-              <p className="mt-0.5 text-xs text-muted-foreground">Giảm {result.savingPercent}% công suất</p>
+              <p className="mt-0.5 text-fluid-overline text-muted-foreground">Giảm {result.savingPercent}% công suất</p>
             </div>
             <div className="rounded-lg border border-border bg-muted/30 p-4">
-              <p className="text-xs font-semibold tracking-wider text-muted-foreground uppercase">Chi phí VSD ước tính</p>
-              <p className="mt-1 text-xl font-bold text-ink">
-                {result.vsdCostMin}–{result.vsdCostMax} <span className="text-sm font-normal text-muted-foreground">tr VND</span>
+              <p className="text-fluid-overline font-semibold tracking-wider text-muted-foreground uppercase">Chi phí VSD ước tính</p>
+              <p className="mt-1 text-fluid-h4 font-bold text-ink">
+                {result.vsdCostMin}–{result.vsdCostMax} <span className="text-fluid-small font-normal text-muted-foreground">tr VND</span>
               </p>
-              <p className="mt-0.5 text-xs text-muted-foreground">ABB / Schneider / Yaskawa</p>
+              <p className="mt-0.5 text-fluid-overline text-muted-foreground">ABB / Schneider / Yaskawa</p>
             </div>
             <div className="rounded-lg border border-primary/30 bg-primary/5 p-4">
-              <p className="text-xs font-semibold tracking-wider text-primary uppercase">Thời gian hoàn vốn</p>
-              <p className="mt-1 text-xl font-bold text-primary">
-                {result.roiMonths} <span className="text-sm font-normal text-muted-foreground">tháng</span>
+              <p className="text-fluid-overline font-semibold tracking-wider text-primary uppercase">Thời gian hoàn vốn</p>
+              <p className="mt-1 text-fluid-h4 font-bold text-primary">
+                {result.roiMonths} <span className="text-fluid-small font-normal text-muted-foreground">tháng</span>
               </p>
-              <p className="mt-0.5 text-xs text-muted-foreground">
+              <p className="mt-0.5 text-fluid-overline text-muted-foreground">
                 {parseFloat(result.roiMonths) < 12 ? "Rất nhanh — nên lắp ngay" : parseFloat(result.roiMonths) < 24 ? "Nhanh — ROI tốt" : "Trung bình — cân nhắc tải thực"}
               </p>
             </div>
@@ -138,7 +138,7 @@ export function VsdCalculator() {
 
           <div className="flex items-start gap-2 rounded-lg border-l-4 border-primary bg-primary/5 p-3.5">
             <TrendingDown className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
-            <p className="text-sm leading-relaxed text-ink">
+            <p className="text-fluid-small leading-relaxed text-ink">
               Motor {motorKw}kW chạy {avgSpeed}% tốc độ tiết kiệm <strong>{result.savingMillion} triệu/năm</strong>,
               hoàn vốn trong <strong>{result.roiMonths} tháng</strong>.
               {" "}
@@ -150,7 +150,7 @@ export function VsdCalculator() {
         </div>
       )}
 
-      <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
+      <p className="mt-4 text-fluid-overline leading-relaxed text-muted-foreground">
         Công thức: Tiết kiệm = P × H × (1 − (N÷100)³) × giá điện (luật affinity P ∝ N³). Chi phí VSD ước tính ~0.8-1.3 triệu/kW tùy hãng. Kết quả mang tính tham khảo.
       </p>
     </div>

@@ -56,7 +56,7 @@ function Page() {
                 setFilter(f.value);
                 track("filter_projects", { filter: f.value });
               }}
-              className={`h-10 border px-4 text-sm font-semibold transition-colors ${
+              className={`h-10 border px-4 text-fluid-small font-semibold transition-colors ${
                 filter === f.value
                   ? "border-primary bg-primary text-primary-foreground"
                   : "border-border bg-card text-ink hover:border-primary hover:text-primary"

@@ -30,8 +30,8 @@ export function ProjectCard({ project }: { project: Project }) {
         )}
       </div>
       <div className="rule-top flex flex-1 flex-col p-6">
-        <h3 className="text-[16px] font-bold text-ink leading-snug">{project.name}</h3>
-        <p className="mt-2 text-[14px] leading-relaxed text-muted-foreground">{project.desc}</p>
+        <h3 className="text-fluid-body font-bold text-ink leading-snug">{project.name}</h3>
+        <p className="mt-2 text-fluid-small leading-relaxed text-muted-foreground">{project.desc}</p>
       </div>
     </article>
   );

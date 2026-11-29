@@ -20,7 +20,7 @@ export function Header() {
               key={item.to}
               to={item.to}
               activeProps={{ className: "text-ink font-semibold after:scale-x-100" }}
-              className="relative py-2 text-[14px] font-medium tracking-normal text-muted-foreground transition-colors after:absolute after:inset-x-0 after:bottom-0 after:h-0.5 after:origin-left after:scale-x-0 after:bg-primary after:transition-transform hover:text-ink hover:after:scale-x-100"
+              className="relative py-2 text-fluid-small font-medium tracking-normal text-muted-foreground transition-colors after:absolute after:inset-x-0 after:bottom-0 after:h-0.5 after:origin-left after:scale-x-0 after:bg-primary after:transition-transform hover:text-ink hover:after:scale-x-100"
             >
               {item.label}
             </Link>
@@ -31,7 +31,7 @@ export function Header() {
           <a
             href={`tel:${CONTACT.hotlineRaw}`}
             onClick={() => track("click_call", { location: "header" })}
-            className="hidden items-center gap-2 text-[13.5px] font-semibold text-ink transition-colors hover:text-primary lg:flex tech-value"
+            className="hidden items-center gap-2 text-fluid-small font-semibold text-ink transition-colors hover:text-primary lg:flex tech-value"
           >
             <Phone className="size-3.5 text-primary" aria-hidden="true" />
             <span>{CONTACT.hotline}</span>
@@ -57,7 +57,7 @@ export function Header() {
                 to={item.to}
                 onClick={() => setOpen(false)}
                 activeProps={{ className: "font-semibold text-primary bg-muted/40" }}
-                className="flex min-h-[48px] items-center border-b border-border/70 px-2 text-[15px] font-medium text-ink transition-colors last:border-0"
+                className="flex min-h-[48px] items-center border-b border-border/70 px-2 text-fluid-ui font-medium text-ink transition-colors last:border-0"
               >
                 {item.label}
               </Link>

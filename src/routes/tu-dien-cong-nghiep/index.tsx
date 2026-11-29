@@ -82,8 +82,8 @@ function Page() {
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {TYPES.map((t) => (
             <div key={t.name} className="rule-top bg-card pt-5">
-              <h3 className="text-base font-bold text-ink">{t.name}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{t.desc}</p>
+              <h3 className="text-fluid-body font-bold text-ink">{t.name}</h3>
+              <p className="mt-2 text-fluid-small leading-relaxed text-muted-foreground">{t.desc}</p>
             </div>
           ))}
         </div>
@@ -93,7 +93,7 @@ function Page() {
         <div className="grid gap-10 lg:grid-cols-2 lg:items-start">
           <div>
             <SectionHeading eyebrow="Thông số kỹ thuật" title="Dải thông số tiêu biểu" />
-            <dl className="divide-y divide-border border-y border-border text-sm">
+            <dl className="divide-y divide-border border-y border-border text-fluid-small">
               {[
                 ["Điện áp định mức", "≤ 1000V AC, 50/60Hz"],
                 ["Dòng định mức", "100A – 6300A"],
@@ -105,7 +105,7 @@ function Page() {
                     Form 1, 2b, 3b, 4b
                     <Link
                       to="/kien-thuc/so-sanh-form-tu-dien-form-1-2b-3b-4b"
-                      className="ml-2 text-xs font-medium text-primary hover:underline"
+                      className="ml-2 text-fluid-overline font-medium text-primary hover:underline"
                     >
                       (Xem chi tiết)
                     </Link>
@@ -125,10 +125,10 @@ function Page() {
             <ol className="space-y-4">
               {PROCESS.map((step, i) => (
                 <li key={step} className="flex gap-4">
-                  <span className="grid size-8 shrink-0 place-items-center bg-primary text-sm font-bold text-primary-foreground">
+                  <span className="grid size-8 shrink-0 place-items-center bg-primary text-fluid-small font-bold text-primary-foreground">
                     {i + 1}
                   </span>
-                  <span className="pt-1 text-sm text-muted-foreground">{step}</span>
+                  <span className="pt-1 text-fluid-small text-muted-foreground">{step}</span>
                 </li>
               ))}
             </ol>
@@ -145,7 +145,7 @@ function Page() {
             "Khí cụ điện chính hãng ABB, Schneider, Mitsubishi, LS, Socomec",
             "Hỗ trợ kỹ thuật tại công trường và bảo hành 12–24 tháng",
           ].map((i) => (
-            <li key={i} className="flex gap-3 border border-border bg-card p-5 text-sm text-muted-foreground">
+            <li key={i} className="flex gap-3 border border-border bg-card p-5 text-fluid-small text-muted-foreground">
               <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
               {i}
             </li>
@@ -178,18 +178,18 @@ function Page() {
                 className="group flex flex-col justify-between rounded-lg border border-border bg-card p-5 transition-all duration-200 hover:border-primary/50 hover:shadow-md"
               >
                 <div>
-                  <div className="flex items-center justify-between text-xs font-semibold text-primary">
+                  <div className="flex items-center justify-between text-fluid-overline font-semibold text-primary">
                     <span className="rounded bg-primary/10 px-2 py-0.5">{article.category}</span>
                     <span className="text-muted-foreground">{article.readTime}</span>
                   </div>
-                  <h3 className="mt-3 text-sm font-bold leading-snug text-ink transition-colors group-hover:text-primary">
+                  <h3 className="mt-3 text-fluid-small font-bold leading-snug text-ink transition-colors group-hover:text-primary">
                     {article.title}
                   </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-muted-foreground line-clamp-2">
+                  <p className="mt-2 text-fluid-overline leading-relaxed text-muted-foreground line-clamp-2">
                     {article.quickAnswer}
                   </p>
                 </div>
-                <div className="mt-4 flex items-center gap-1 text-xs font-semibold text-primary">
+                <div className="mt-4 flex items-center gap-1 text-fluid-overline font-semibold text-primary">
                   Đọc bài viết <ArrowRight className="size-3 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                 </div>
               </Link>
@@ -198,7 +198,7 @@ function Page() {
         <div className="mt-6 text-center">
           <Link
             to="/kien-thuc" as never
-            className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline"
+            className="inline-flex items-center gap-2 text-fluid-small font-semibold text-primary hover:underline"
           >
             <BookOpen className="size-4" aria-hidden="true" />
             Xem tất cả bài viết kiến thức kỹ thuật

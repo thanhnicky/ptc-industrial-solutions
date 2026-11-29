@@ -58,10 +58,10 @@ function Page() {
           <Breadcrumbs items={[{ name: "Kiến thức kỹ thuật", item: "/kien-thuc" }]} />
 
           <div className="space-y-4">
-            <h1 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            <h1 className="text-fluid-h3 font-bold tracking-tight text-ink sm:text-fluid-h2">
               Cẩm nang kỹ thuật Tủ điện hạ thế & Hệ thống dẫn cáp
             </h1>
-            <p className="text-base leading-relaxed text-muted-foreground">
+            <p className="text-fluid-body leading-relaxed text-muted-foreground">
               Mục kiến thức cung cấp các thông tin chuẩn xác, có cơ sở kỹ thuật rõ ràng giúp các kỹ sư thiết kế MEP, nhà thầu thi công và chủ đầu tư dễ dàng tra cứu, lựa chọn giải pháp phù hợp với tiêu chuẩn quốc tế và quy định hiện hành tại Việt Nam.
             </p>
           </div>
@@ -82,7 +82,7 @@ function Page() {
               <button
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
-                className={`rounded-full px-4 py-1.5 text-xs font-semibold transition-colors ${
+                className={`rounded-full px-4 py-1.5 text-fluid-overline font-semibold transition-colors ${
                   selectedCategory === cat
                     ? "bg-primary text-primary-foreground"
                     : "bg-muted/70 text-muted-foreground hover:bg-muted hover:text-ink"
@@ -102,20 +102,20 @@ function Page() {
                 className="group flex flex-col justify-between rounded-lg border border-border/80 bg-card p-5 transition-all duration-200 hover:border-primary/50 hover:shadow-md"
               >
                 <div>
-                  <div className="flex items-center justify-between text-xs font-semibold text-primary">
+                  <div className="flex items-center justify-between text-fluid-overline font-semibold text-primary">
                     <span className="rounded bg-primary/10 px-2 py-0.5">{article.category}</span>
                     <span className="text-muted-foreground">{article.readTime}</span>
                   </div>
-                  <h2 className="mt-3 text-sm font-bold leading-snug text-ink transition-colors group-hover:text-primary">
+                  <h2 className="mt-3 text-fluid-small font-bold leading-snug text-ink transition-colors group-hover:text-primary">
                     {article.title}
                   </h2>
-                  <p className="mt-2 text-xs leading-relaxed text-muted-foreground line-clamp-3">
+                  <p className="mt-2 text-fluid-overline leading-relaxed text-muted-foreground line-clamp-3">
                     {article.quickAnswer}
                   </p>
                 </div>
 
                 <div className="mt-5 border-t border-border/60 pt-3">
-                  <div className="flex items-center justify-between text-xs leading-relaxed text-muted-foreground">
+                  <div className="flex items-center justify-between text-fluid-overline leading-relaxed text-muted-foreground">
                     <span className="flex items-center gap-1">
                       <UserCheck className="size-3 text-primary" aria-hidden="true" />
                       {article.author}
@@ -125,7 +125,7 @@ function Page() {
                       {article.dateModified}
                     </span>
                   </div>
-                  <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-primary">
+                  <span className="mt-3 inline-flex items-center gap-1 text-fluid-overline font-semibold text-primary">
                     Đọc toàn bộ bài viết <ArrowRight className="size-3 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                   </span>
                 </div>

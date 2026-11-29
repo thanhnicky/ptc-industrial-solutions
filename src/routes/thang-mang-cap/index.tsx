@@ -69,8 +69,8 @@ function Page() {
         <div className="grid gap-6 md:grid-cols-2">
           {PRODUCTS.map((p) => (
             <div key={p.name} className="rule-top bg-card pt-5">
-              <h3 className="text-base font-bold text-ink">{p.name}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{p.desc}</p>
+              <h3 className="text-fluid-body font-bold text-ink">{p.name}</h3>
+              <p className="mt-2 text-fluid-small leading-relaxed text-muted-foreground">{p.desc}</p>
             </div>
           ))}
         </div>
@@ -80,7 +80,7 @@ function Page() {
         <div className="grid gap-10 lg:grid-cols-2 lg:items-start">
           <div>
             <SectionHeading eyebrow="Quy cách" title="Thông số sản xuất" />
-            <dl className="divide-y divide-border border-y border-border text-sm">
+            <dl className="divide-y divide-border border-y border-border text-fluid-small">
               {[
                 ["Vật liệu", "Thép cán nguội CRC, thép mạ kẽm, inox 304/316"],
                 ["Độ dày", "0.8 – 2.5 mm theo tải trọng thiết kế"],
@@ -105,7 +105,7 @@ function Page() {
                 "Kho thép và dây chuyền đột dập chủ động, rút ngắn thời gian giao hàng",
                 "Đóng bó theo từng tuyến/tầng, thuận tiện thi công cuốn chiếu",
               ].map((i) => (
-                <li key={i} className="flex gap-3 text-sm text-muted-foreground">
+                <li key={i} className="flex gap-3 text-fluid-small text-muted-foreground">
                   <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
                   {i}
                 </li>
@@ -129,18 +129,18 @@ function Page() {
               className="group flex flex-col justify-between rounded-lg border border-border bg-card p-5 transition-all duration-200 hover:border-primary/50 hover:shadow-md"
             >
               <div>
-                <div className="flex items-center justify-between text-xs font-semibold text-primary">
+                <div className="flex items-center justify-between text-fluid-overline font-semibold text-primary">
                   <span className="rounded bg-primary/10 px-2 py-0.5">{article.category}</span>
                   <span className="text-muted-foreground">{article.readTime}</span>
                 </div>
-                <h3 className="mt-3 text-sm font-bold leading-snug text-ink transition-colors group-hover:text-primary">
+                <h3 className="mt-3 text-fluid-small font-bold leading-snug text-ink transition-colors group-hover:text-primary">
                   {article.title}
                 </h3>
-                <p className="mt-2 text-xs leading-relaxed text-muted-foreground line-clamp-2">
+                <p className="mt-2 text-fluid-overline leading-relaxed text-muted-foreground line-clamp-2">
                   {article.quickAnswer}
                 </p>
               </div>
-              <div className="mt-4 flex items-center gap-1 text-xs font-semibold text-primary">
+              <div className="mt-4 flex items-center gap-1 text-fluid-overline font-semibold text-primary">
                 Đọc bài viết <ArrowRight className="size-3 transition-transform group-hover:translate-x-1" aria-hidden="true" />
               </div>
             </Link>
@@ -149,7 +149,7 @@ function Page() {
         <div className="mt-6 text-center">
           <Link
             to="/kien-thuc" as never
-            className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline"
+            className="inline-flex items-center gap-2 text-fluid-small font-semibold text-primary hover:underline"
           >
             <BookOpen className="size-4" aria-hidden="true" />
             Xem tất cả bài viết kiến thức kỹ thuật

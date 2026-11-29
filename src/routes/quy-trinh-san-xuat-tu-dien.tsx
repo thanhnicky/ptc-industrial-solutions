@@ -68,10 +68,10 @@ function Page() {
           <Breadcrumbs items={[{ name: "Quy trình sản xuất tủ điện", item: "/quy-trinh-san-xuat-tu-dien" }]} />
 
           <div className="space-y-4">
-            <h1 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            <h1 className="text-fluid-h3 font-bold tracking-tight text-ink sm:text-fluid-h2">
               Quy trình sản xuất & kiểm soát chất lượng tủ điện công nghiệp tại PTC
             </h1>
-            <p className="text-base leading-relaxed text-muted-foreground">
+            <p className="text-fluid-body leading-relaxed text-muted-foreground">
               Mỗi tủ điện hạ thế xuất xưởng từ nhà máy PTC đều tuân thủ nghiêm ngặt quy trình 7 bước kiểm soát chất lượng theo hệ thống quản lý ISO 9001:2015 và tiêu chuẩn kỹ thuật điện quốc tế IEC 61439-1 & 2.
             </p>
           </div>
@@ -92,23 +92,23 @@ function Page() {
             {PRODUCTION_STEPS_7.map((step, idx) => (
               <div key={step.step} className="rounded-lg border border-border bg-card p-6 shadow-xs">
                 <div className="flex items-center gap-3">
-                  <span className="grid size-10 place-items-center rounded-md bg-primary font-mono text-base font-bold text-primary-foreground">
+                  <span className="grid size-10 place-items-center rounded-md bg-primary font-mono text-fluid-body font-bold text-primary-foreground">
                     {step.step}
                   </span>
                   <div>
-                    <span className="text-xs font-semibold tracking-wider text-primary uppercase">Bước {idx + 1}</span>
-                    <h2 className="text-lg font-bold text-ink">{step.title}</h2>
+                    <span className="text-fluid-overline font-semibold tracking-wider text-primary uppercase">Bước {idx + 1}</span>
+                    <h2 className="text-fluid-lead font-bold text-ink">{step.title}</h2>
                   </div>
                 </div>
-                <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{step.desc}</p>
+                <p className="mt-4 text-fluid-small leading-relaxed text-muted-foreground">{step.desc}</p>
               </div>
             ))}
           </div>
 
           {/* Chi tiết Routine Test theo IEC 61439-2 */}
           <div className="rounded-lg border border-border bg-card p-6">
-            <h2 className="text-lg font-bold text-ink">Các hạng mục Routine Test bắt buộc trước khi xuất xưởng</h2>
-            <div className="mt-4 grid gap-4 sm:grid-cols-2 text-sm leading-relaxed text-muted-foreground">
+            <h2 className="text-fluid-lead font-bold text-ink">Các hạng mục Routine Test bắt buộc trước khi xuất xưởng</h2>
+            <div className="mt-4 grid gap-4 sm:grid-cols-2 text-fluid-small leading-relaxed text-muted-foreground">
               <div className="rounded-md border border-border/80 p-4">
                 <div className="flex items-center gap-2 font-semibold text-ink">
                   <ShieldCheck className="size-4 text-primary" aria-hidden="true" />
@@ -146,8 +146,8 @@ function Page() {
             <div className="mt-6 space-y-4">
               {FAQS.map((faq, idx) => (
                 <div key={idx} className="rounded-lg border border-border bg-card p-5">
-                  <h3 className="text-sm font-semibold text-ink">{faq.question}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{faq.answer}</p>
+                  <h3 className="text-fluid-small font-semibold text-ink">{faq.question}</h3>
+                  <p className="mt-2 text-fluid-small leading-relaxed text-muted-foreground">{faq.answer}</p>
                 </div>
               ))}
             </div>

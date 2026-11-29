@@ -63,8 +63,8 @@ function Page() {
             <div key={t} className="flex gap-4 border border-border bg-card p-6">
               <ShieldCheck className="size-6 shrink-0 text-primary" aria-hidden="true" />
               <div>
-                <h3 className="text-base font-bold text-ink">{t}</h3>
-                <p className="mt-2 text-sm text-muted-foreground">{d}</p>
+                <h3 className="text-fluid-body font-bold text-ink">{t}</h3>
+                <p className="mt-2 text-fluid-small text-muted-foreground">{d}</p>
               </div>
             </div>
           ))}
@@ -76,10 +76,10 @@ function Page() {
         <ol className="grid gap-4 md:grid-cols-2">
           {TESTS.map((t, i) => (
             <li key={t} className="flex gap-4 border border-border bg-card p-5">
-              <span className="grid size-8 shrink-0 place-items-center bg-primary text-sm font-bold text-primary-foreground">
+              <span className="grid size-8 shrink-0 place-items-center bg-primary text-fluid-small font-bold text-primary-foreground">
                 {i + 1}
               </span>
-              <span className="pt-1 text-sm text-muted-foreground">{t}</span>
+              <span className="pt-1 text-fluid-small text-muted-foreground">{t}</span>
             </li>
           ))}
         </ol>

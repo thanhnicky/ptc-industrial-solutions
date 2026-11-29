@@ -48,10 +48,10 @@ function Page() {
           <Breadcrumbs items={[{ name: "Báo giá thang máng cáp", item: "/bao-gia-thang-mang-cap" }]} />
 
           <div className="space-y-4">
-            <h1 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            <h1 className="text-fluid-h3 font-bold tracking-tight text-ink sm:text-fluid-h2">
               Yêu cầu báo giá thang máng cáp theo bản vẽ & bảng khối lượng
             </h1>
-            <p className="text-base leading-relaxed text-muted-foreground">
+            <p className="text-fluid-body leading-relaxed text-muted-foreground">
               Báo giá thang máng cáp tại xưởng PTC được tính toán dựa trên: chủng loại (Thang / Máng / Khay), quy cách (Chiều rộng W x Chiều cao H x Chiều dày T), loại vật liệu / lớp phủ hoàn thiện (Mạ kẽm nhúng nóng ASTM A123, Sơn tĩnh điện RAL, Tôn mạ kẽm, Inox 304) và khối lượng phụ kiện co, tê, giảm đồng bộ.
             </p>
           </div>
@@ -69,8 +69,8 @@ function Page() {
           <div className="grid gap-10 lg:grid-cols-[1fr_1.15fr] lg:items-start">
             <div className="space-y-6">
               <div className="rounded-lg border border-border bg-card p-6">
-                <h2 className="text-base font-bold text-ink">Các dòng thang máng cáp sản xuất:</h2>
-                <ul className="mt-4 space-y-2.5 text-sm text-muted-foreground">
+                <h2 className="text-fluid-body font-bold text-ink">Các dòng thang máng cáp sản xuất:</h2>
+                <ul className="mt-4 space-y-2.5 text-fluid-small text-muted-foreground">
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
                     <span>Máng cáp (Cable Trunking) – Đáy kín bảo vệ tuyệt đối</span>

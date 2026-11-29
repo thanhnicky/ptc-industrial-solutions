@@ -115,10 +115,10 @@ function Page() {
 
           {/* GEO/AIO Direct Answer */}
           <div className="space-y-4">
-            <h1 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            <h1 className="text-fluid-h3 font-bold tracking-tight text-ink sm:text-fluid-h2">
               {product.name} – Sản xuất theo quy cách & BOQ dự án
             </h1>
-            <p className="text-base leading-relaxed text-muted-foreground">
+            <p className="text-fluid-body leading-relaxed text-muted-foreground">
               <strong>{product.name}</strong> của PTC Switchboard là giải pháp dẫn hướng, phân phối và bảo vệ tuyến cáp điện lực & điều khiển cho các công trình công nghiệp. Sản phẩm được đột dập CNC chính xác, chấn góc cứng vững, xử lý bề mặt chuyên sâu giúp chịu tải trọng lớn, chống võng và chống ăn mòn hiệu quả.
             </p>
           </div>
@@ -141,7 +141,7 @@ function Page() {
               {product.useCases.map((useCase, idx) => (
                 <div key={idx} className="flex items-center gap-2.5 rounded-lg border border-border bg-card p-4">
                   <CheckCircle2 className="size-4 shrink-0 text-primary" aria-hidden="true" />
-                  <span className="text-xs font-semibold text-ink">{useCase}</span>
+                  <span className="text-fluid-overline font-semibold text-ink">{useCase}</span>
                 </div>
               ))}
             </div>
@@ -155,8 +155,8 @@ function Page() {
             </div>
             <div className="mt-4 flex flex-col gap-3 rounded-lg border border-primary/20 bg-primary/[0.03] p-4 sm:flex-row sm:items-center sm:justify-between">
               <div>
-                <p className="text-sm font-semibold text-ink">Cần bóc tách BOQ + shop drawing?</p>
-                <p className="mt-0.5 text-xs text-muted-foreground">Gửi BOQ tuyến cáp qua Zalo — PTC bóc tách phụ kiện và gửi báo giá.</p>
+                <p className="text-fluid-small font-semibold text-ink">Cần bóc tách BOQ + shop drawing?</p>
+                <p className="mt-0.5 text-fluid-overline text-muted-foreground">Gửi BOQ tuyến cáp qua Zalo — PTC bóc tách phụ kiện và gửi báo giá.</p>
               </div>
               <ZaloButton size="sm" location={`shop-drawing-${product.slug}`} label="Yêu cầu bóc tách BOQ" />
             </div>
@@ -164,8 +164,8 @@ function Page() {
 
           {/* Quy trình gửi BOQ */}
           <div className="rounded-lg border border-border bg-card p-6">
-            <h2 className="text-base font-bold text-ink">Quy trình bóc tách BOQ thang máng cáp tại PTC</h2>
-            <ol className="mt-4 space-y-3 text-sm leading-relaxed text-muted-foreground">
+            <h2 className="text-fluid-body font-bold text-ink">Quy trình bóc tách BOQ thang máng cáp tại PTC</h2>
+            <ol className="mt-4 space-y-3 text-fluid-small leading-relaxed text-muted-foreground">
               <li className="flex gap-2.5">
                 <span className="font-bold text-primary">1.</span>
                 <span><strong>Gửi bảng khối lượng (BOQ):</strong> Danh mục chiều rộng, chiều cao, độ dày, bề mặt và số lượng phụ kiện co, tê, giảm.</span>
@@ -191,8 +191,8 @@ function Page() {
             <div className="mt-4 space-y-4">
               {faqs.map((faq, idx) => (
                 <div key={idx} className="rounded-lg border border-border bg-card p-5">
-                  <h3 className="text-sm font-semibold text-ink">{faq.question}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{faq.answer}</p>
+                  <h3 className="text-fluid-small font-semibold text-ink">{faq.question}</h3>
+                  <p className="mt-2 text-fluid-small leading-relaxed text-muted-foreground">{faq.answer}</p>
                 </div>
               ))}
             </div>

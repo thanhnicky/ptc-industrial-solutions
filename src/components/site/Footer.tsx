@@ -58,22 +58,22 @@ export function Footer() {
               className="h-10 w-auto bg-white p-1.5 rounded object-contain"
             />
           </div>
-          <p className="text-[14px] leading-relaxed text-steel-foreground/80">
+          <p className="text-fluid-small leading-relaxed text-steel-foreground/80">
             <strong>{CONTACT.legalName}</strong> (Thương hiệu: {CONTACT.brand}) – Nhà sản xuất tủ điện hạ thế và hệ thống thang máng cáp công nghiệp theo tiêu chuẩn IEC 61439-1/2 và ISO 9001:2015. Nhà máy ~ 3.000 m² tại Linh Xuân, TP.HCM.
           </p>
-          <div className="space-y-1.5 text-sm text-steel-foreground/70">
+          <div className="space-y-1.5 text-fluid-ui text-steel-foreground/70">
             <p><strong>Mã số thuế:</strong> {CONTACT.taxCode}</p>
             <p><strong>Tiêu chuẩn:</strong> ISO 9001:2015 · IEC 61439-1/2 · QUATEST 3</p>
             <p><strong>Hậu mãi:</strong> Hỗ trợ kỹ thuật &amp; hiện trường</p>
           </div>
-          <Link to={"/gioi-thieu-ptc" as never} className="inline-block text-[14px] font-medium text-steel-foreground/80 transition-colors hover:text-white">
+          <Link to={"/gioi-thieu-ptc" as never} className="inline-block text-fluid-small font-medium text-steel-foreground/80 transition-colors hover:text-white">
             Giới thiệu PTC
           </Link>
         </div>
 
         <div>
-          <h2 className="text-[13px] font-semibold tracking-wider text-steel-foreground/70 uppercase font-mono">Tủ điện &amp; Thang máng cáp</h2>
-          <ul className="mt-4 space-y-2.5 text-[14px] text-steel-foreground/80">
+          <h2 className="text-fluid-overline font-semibold tracking-wider text-steel-foreground/70 uppercase font-mono">Tủ điện &amp; Thang máng cáp</h2>
+          <ul className="mt-4 space-y-2.5 text-fluid-small text-steel-foreground/80">
             <li>
               <Link to="/tu-dien-cong-nghiep" className="transition-colors hover:text-white">
                 Tủ điện tổng MSB đến 6300A
@@ -123,8 +123,8 @@ export function Footer() {
         </div>
 
         <div>
-          <h2 className="text-[13px] font-semibold tracking-wider text-steel-foreground/70 uppercase font-mono">Giải pháp &amp; Dịch vụ</h2>
-          <ul className="mt-4 space-y-2.5 text-[14px] text-steel-foreground/80">
+          <h2 className="text-fluid-overline font-semibold tracking-wider text-steel-foreground/70 uppercase font-mono">Giải pháp &amp; Dịch vụ</h2>
+          <ul className="mt-4 space-y-2.5 text-fluid-small text-steel-foreground/80">
             <li>
               <Link to={"/giai-phap/tu-dien-cho-nha-may" as never} className="transition-colors hover:text-white">
                 Giải pháp cho Nhà máy &amp; KCN
@@ -194,18 +194,18 @@ export function Footer() {
         </div>
 
         <div>
-          <h2 className="text-[13px] font-semibold tracking-wider text-steel-foreground/70 uppercase font-mono">Thông tin liên hệ</h2>
-          <ul className="mt-4 space-y-3 text-[14px] text-steel-foreground/80">
+          <h2 className="text-fluid-overline font-semibold tracking-wider text-steel-foreground/70 uppercase font-mono">Thông tin liên hệ</h2>
+          <ul className="mt-4 space-y-3 text-fluid-small text-steel-foreground/80">
             <li>
-              <span className="block text-xs font-medium text-steel-foreground/60 uppercase">Nhà máy sản xuất (~ 3.000 m²)</span>
+              <span className="block text-fluid-overline font-medium text-steel-foreground/60 uppercase">Nhà máy sản xuất (~ 3.000 m²)</span>
               {CONTACT.factoryAddress}
             </li>
             <li>
-              <span className="block text-xs font-medium text-steel-foreground/60 uppercase">Trụ sở công ty</span>
+              <span className="block text-fluid-overline font-medium text-steel-foreground/60 uppercase">Trụ sở công ty</span>
               {CONTACT.headOffice}
             </li>
             <li>
-              <span className="block text-xs font-medium text-steel-foreground/60 uppercase">Hotline CSKH</span>
+              <span className="block text-fluid-overline font-medium text-steel-foreground/60 uppercase">Hotline CSKH</span>
               <a
                 className="font-semibold text-white hover:underline tech-value"
                 href={`tel:${CONTACT.hotlineRaw}`}
@@ -215,7 +215,7 @@ export function Footer() {
               </a>
             </li>
             <li>
-              <span className="block text-xs font-medium text-steel-foreground/60 uppercase">Email chính thức</span>
+              <span className="block text-fluid-overline font-medium text-steel-foreground/60 uppercase">Email chính thức</span>
               <a
                 className="hover:underline text-steel-foreground/90"
                 href={`mailto:${CONTACT.email}`}
@@ -231,12 +231,12 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => track("zalo_click", { cta_location: "footer" })}
-              className="inline-flex min-h-[44px] items-center rounded-md border border-steel-foreground/30 px-4 text-sm font-semibold text-white transition-colors hover:bg-steel-foreground/15 hover:border-steel-foreground/60"
+              className="inline-flex min-h-[44px] items-center rounded-md border border-steel-foreground/30 px-4 text-fluid-ui font-semibold text-white transition-colors hover:bg-steel-foreground/15 hover:border-steel-foreground/60"
             >
               Nhắn Zalo gửi bản vẽ kỹ thuật
             </a>
             <div>
-              <span className="block text-xs font-medium text-steel-foreground/60 uppercase mb-2">
+              <span className="block text-fluid-overline font-medium text-steel-foreground/60 uppercase mb-2">
                 Kết nối với PTC
               </span>
               <div className="flex items-center gap-3">
@@ -261,7 +261,7 @@ export function Footer() {
       </div>
 
       <div className="border-t border-steel-foreground/10">
-        <div className="container-wide flex flex-wrap justify-between gap-3 py-6 text-sm text-steel-foreground/60">
+        <div className="container-wide flex flex-wrap justify-between gap-3 py-6 text-fluid-ui text-steel-foreground/60">
           <span>© 2026 {CONTACT.legalName}. Tất cả các quyền được bảo lưu.</span>
           <span>Website chính thức: https://www.tudienptc.vn · Nhà máy sản xuất tại TP.HCM</span>
         </div>

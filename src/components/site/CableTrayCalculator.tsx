@@ -32,8 +32,8 @@ interface CableRow {
 }
 
 const inputClass =
-  "h-11 w-full rounded-md border border-input bg-background px-3 text-sm text-ink shadow-2xs focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none";
-const labelClass = "text-xs font-semibold tracking-wide text-ink uppercase";
+  "h-11 w-full rounded-md border border-input bg-background px-3 text-fluid-small text-ink shadow-2xs focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none";
+const labelClass = "text-fluid-overline font-semibold tracking-wide text-ink uppercase";
 
 function pickWidth(required: number, maxWidth: number) {
   return STANDARD_WIDTHS.find((w) => w >= required && w <= maxWidth) ?? null;
@@ -99,8 +99,8 @@ export function CableTrayCalculator() {
           <Calculator className="size-5 text-primary" aria-hidden="true" />
         </div>
         <div>
-          <h3 className="text-base font-bold text-ink">Tính kích thước thang máng cáp</h3>
-          <p className="text-xs text-muted-foreground">
+          <h3 className="text-fluid-body font-bold text-ink">Tính kích thước thang máng cáp</h3>
+          <p className="text-fluid-overline text-muted-foreground">
             Nhập đường kính ngoài và số sợi cáp để chọn chiều rộng tiêu chuẩn
           </p>
         </div>
@@ -205,7 +205,7 @@ export function CableTrayCalculator() {
           return (
             <div key={row.id} className="grid grid-cols-[1fr_5.5rem_5rem_auto] items-end gap-2">
               <div className="grid gap-1">
-                <label className="text-xs text-muted-foreground" htmlFor={`ct-preset-${row.id}`}>
+                <label className="text-fluid-overline text-muted-foreground" htmlFor={`ct-preset-${row.id}`}>
                   Loại cáp
                 </label>
                 <select
@@ -226,7 +226,7 @@ export function CableTrayCalculator() {
                 </select>
               </div>
               <div className="grid gap-1">
-                <label className="text-xs text-muted-foreground" htmlFor={`ct-od-${row.id}`}>
+                <label className="text-fluid-overline text-muted-foreground" htmlFor={`ct-od-${row.id}`}>
                   ĐK ngoài (mm)
                 </label>
                 <input
@@ -239,7 +239,7 @@ export function CableTrayCalculator() {
                 />
               </div>
               <div className="grid gap-1">
-                <label className="text-xs text-muted-foreground" htmlFor={`ct-qty-${row.id}`}>
+                <label className="text-fluid-overline text-muted-foreground" htmlFor={`ct-qty-${row.id}`}>
                   Số sợi
                 </label>
                 <input
@@ -266,7 +266,7 @@ export function CableTrayCalculator() {
         <button
           type="button"
           onClick={addRow}
-          className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline"
+          className="inline-flex items-center gap-1.5 text-fluid-small font-semibold text-primary hover:underline"
         >
           <Plus className="size-4" aria-hidden="true" /> Thêm loại cáp
         </button>
@@ -276,32 +276,32 @@ export function CableTrayCalculator() {
         <div className="mt-5 space-y-3">
           <div className="grid gap-3 sm:grid-cols-3">
             <div className="rounded-lg border border-border bg-muted/30 p-4">
-              <p className="text-xs font-semibold tracking-wider text-muted-foreground uppercase">
+              <p className="text-fluid-overline font-semibold tracking-wider text-muted-foreground uppercase">
                 Tổng tiết diện cáp
               </p>
-              <p className="mt-1 text-xl font-bold text-ink">
+              <p className="mt-1 text-fluid-h4 font-bold text-ink">
                 {result.cableArea.toLocaleString("vi-VN")}{" "}
-                <span className="text-sm font-normal text-muted-foreground">mm²</span>
+                <span className="text-fluid-small font-normal text-muted-foreground">mm²</span>
               </p>
             </div>
             <div className="rounded-lg border border-border bg-muted/30 p-4">
-              <p className="text-xs font-semibold tracking-wider text-muted-foreground uppercase">
+              <p className="text-fluid-overline font-semibold tracking-wider text-muted-foreground uppercase">
                 {trayType === "thang" ? "Rộng tối thiểu (lấp đầy / 1 lớp)" : "Rộng tối thiểu"}
               </p>
-              <p className="mt-1 text-xl font-bold text-ink">
+              <p className="mt-1 text-fluid-h4 font-bold text-ink">
                 {trayType === "thang"
                   ? `${result.fillWidth} / ${result.singleLayerWidth}`
                   : result.fillWidth}{" "}
-                <span className="text-sm font-normal text-muted-foreground">mm</span>
+                <span className="text-fluid-small font-normal text-muted-foreground">mm</span>
               </p>
             </div>
             <div className="rounded-lg border border-primary/30 bg-primary/5 p-4">
-              <p className="text-xs font-semibold tracking-wider text-primary uppercase">
+              <p className="text-fluid-overline font-semibold tracking-wider text-primary uppercase">
                 Kích thước đề xuất
               </p>
-              <p className="mt-1 text-xl font-bold text-primary">
+              <p className="mt-1 text-fluid-h4 font-bold text-primary">
                 {result.width ? `${result.width}×${height}` : "Chia tuyến"}{" "}
-                <span className="text-sm font-normal text-muted-foreground">
+                <span className="text-fluid-small font-normal text-muted-foreground">
                   {result.width ? `mm · lấp đầy ${result.actualFill}%` : ""}
                 </span>
               </p>
@@ -310,7 +310,7 @@ export function CableTrayCalculator() {
 
           <div className="flex items-start gap-2 rounded-lg border-l-4 border-primary bg-primary/5 p-3.5">
             <Ruler className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
-            <p className="text-sm leading-relaxed text-ink">
+            <p className="text-fluid-small leading-relaxed text-ink">
               {result.width
                 ? `Chọn ${TRAY_TYPES[trayType].label.toLowerCase()} ${result.width}×${height} mm cho tuyến này.`
                 : `Tuyến vượt ${result.maxWidth} mm, nên tăng chiều cao thành, chia 2 tuyến song song hoặc dùng thang nhiều tầng.`}{" "}
@@ -327,7 +327,7 @@ export function CableTrayCalculator() {
         </div>
       )}
 
-      <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
+      <p className="mt-4 text-fluid-overline leading-relaxed text-muted-foreground">
         Công thức: W ≥ Σ(n·π·d²/4) × (1 + dự phòng) ÷ (K × H). Với thang cáp xếp 1 lớp: W ≥ (Σn·d +
         khe hở) × (1 + dự phòng). Đường kính cáp có sẵn là giá trị tham khảo — lấy theo catalogue
         cáp thực tế. Chưa tính tải trọng và nhịp đỡ.

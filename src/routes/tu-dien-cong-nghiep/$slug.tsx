@@ -116,10 +116,10 @@ function Page() {
 
           {/* GEO/AIO Direct Answer */}
           <div className="space-y-4">
-            <h1 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            <h1 className="text-fluid-h3 font-bold tracking-tight text-ink sm:text-fluid-h2">
               {product.name} – Thiết kế & Chế tạo theo tiêu chuẩn IEC 61439
             </h1>
-            <p className="text-base leading-relaxed text-muted-foreground">
+            <p className="text-fluid-body leading-relaxed text-muted-foreground">
               <strong>{product.name}</strong> do PTC Switchboard chế tạo là giải pháp phân phối/điều khiển điện an toàn, vận hành tin cậy cho các dự án nhà máy, khu công nghiệp và tòa nhà. Tủ được thiết kế chuyên biệt theo sơ đồ đơn tuyến phê duyệt, gia công cơ khí CNC chính xác, thanh cái đồng tính toán theo dòng định mức và dòng ngắn mạch Icw, trải qua 100% Routine Test trước khi xuất xưởng.
             </p>
           </div>
@@ -142,7 +142,7 @@ function Page() {
               {product.useCases.map((useCase, idx) => (
                 <div key={idx} className="flex items-center gap-2.5 rounded-lg border border-border bg-card p-4">
                   <CheckCircle2 className="size-4 shrink-0 text-primary" aria-hidden="true" />
-                  <span className="text-xs font-semibold text-ink">{useCase}</span>
+                  <span className="text-fluid-overline font-semibold text-ink">{useCase}</span>
                 </div>
               ))}
             </div>
@@ -156,8 +156,8 @@ function Page() {
             </div>
             <div className="mt-4 flex flex-col gap-3 rounded-lg border border-primary/20 bg-primary/[0.03] p-4 sm:flex-row sm:items-center sm:justify-between">
               <div>
-                <p className="text-sm font-semibold text-ink">Cần shop drawing 2D/3D cho dự án?</p>
-                <p className="mt-0.5 text-xs text-muted-foreground">Gửi SLD qua Zalo — PTC phát hành shop drawing theo tiến độ thống nhất.</p>
+                <p className="text-fluid-small font-semibold text-ink">Cần shop drawing 2D/3D cho dự án?</p>
+                <p className="mt-0.5 text-fluid-overline text-muted-foreground">Gửi SLD qua Zalo — PTC phát hành shop drawing theo tiến độ thống nhất.</p>
               </div>
               <ZaloButton size="sm" location={`shop-drawing-${product.slug}`} label="Yêu cầu shop drawing" />
             </div>
@@ -165,8 +165,8 @@ function Page() {
 
           {/* Quy trình đặt hàng theo bản vẽ */}
           <div className="rounded-lg border border-border bg-card p-6">
-            <h2 className="text-base font-bold text-ink">Quy trình báo giá & sản xuất tại PTC</h2>
-            <ol className="mt-4 space-y-3 text-sm leading-relaxed text-muted-foreground">
+            <h2 className="text-fluid-body font-bold text-ink">Quy trình báo giá & sản xuất tại PTC</h2>
+            <ol className="mt-4 space-y-3 text-fluid-small leading-relaxed text-muted-foreground">
               <li className="flex gap-2.5">
                 <span className="font-bold text-primary">1.</span>
                 <span><strong>Tiếp nhận hồ sơ:</strong> Quý khách gửi sơ đồ đơn tuyến (Single-line diagram) và bảng BOQ khối lượng.</span>
@@ -192,8 +192,8 @@ function Page() {
             <div className="mt-4 space-y-4">
               {faqs.map((faq, idx) => (
                 <div key={idx} className="rounded-lg border border-border bg-card p-5">
-                  <h3 className="text-sm font-semibold text-ink">{faq.question}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{faq.answer}</p>
+                  <h3 className="text-fluid-small font-semibold text-ink">{faq.question}</h3>
+                  <p className="mt-2 text-fluid-small leading-relaxed text-muted-foreground">{faq.answer}</p>
                 </div>
               ))}
             </div>

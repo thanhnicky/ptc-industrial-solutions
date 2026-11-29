@@ -68,10 +68,10 @@ function Page() {
           <Breadcrumbs items={[{ name: "Bảo hành & Hỗ trợ kỹ thuật", item: "/bao-hanh-ho-tro-ky-thuat" }]} />
 
           <div className="space-y-4">
-            <h1 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            <h1 className="text-fluid-h3 font-bold tracking-tight text-ink sm:text-fluid-h2">
               Chính sách bảo hành và cam kết hỗ trợ kỹ thuật của PTC Switchboard
             </h1>
-            <p className="text-base leading-relaxed text-muted-foreground">
+            <p className="text-fluid-body leading-relaxed text-muted-foreground">
               PTC Switchboard phụ trách kỹ thuật từ thiết kế, giao hàng, đấu nối đến vận hành cho tổng thầu M&E và chủ đầu tư. Mọi yêu cầu hỗ trợ kỹ thuật đều được xử lý theo quy trình dịch vụ rõ ràng.
             </p>
           </div>
@@ -90,22 +90,22 @@ function Page() {
           <div className="grid gap-6 sm:grid-cols-3">
             <div className="rounded-lg border border-border bg-card p-5">
               <Clock className="size-6 text-primary" aria-hidden="true" />
-              <h2 className="mt-3 text-sm font-semibold text-ink">Phản hồi nhanh</h2>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+              <h2 className="mt-3 text-fluid-small font-semibold text-ink">Phản hồi nhanh</h2>
+              <p className="mt-2 text-fluid-small leading-relaxed text-muted-foreground">
                 Kênh tiếp nhận trực tiếp qua Hotline CSKH và Zalo kỹ sư phụ trách dự án, giải đáp thắc mắc đấu nối 24/7.
               </p>
             </div>
             <div className="rounded-lg border border-border bg-card p-5">
               <MapPin className="size-6 text-primary" aria-hidden="true" />
-              <h2 className="mt-3 text-sm font-semibold text-ink">Hỗ trợ hiện trường</h2>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+              <h2 className="mt-3 text-fluid-small font-semibold text-ink">Hỗ trợ hiện trường</h2>
+              <p className="mt-2 text-fluid-small leading-relaxed text-muted-foreground">
                 Cử kỹ sư giàu kinh nghiệm trực tiếp kiểm tra, phối hợp xử lý sự cố tại hiện trường dự án.
               </p>
             </div>
             <div className="rounded-lg border border-border bg-card p-5">
               <Wrench className="size-6 text-primary" aria-hidden="true" />
-              <h2 className="mt-3 text-sm font-semibold text-ink">Hỗ trợ Commissioning</h2>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+              <h2 className="mt-3 text-fluid-small font-semibold text-ink">Hỗ trợ Commissioning</h2>
+              <p className="mt-2 text-fluid-small leading-relaxed text-muted-foreground">
                 Tư vấn thử nghiệm liên động, kiểm tra cách điện và hỗ trợ đóng điện chạy thử an toàn.
               </p>
             </div>
@@ -116,48 +116,48 @@ function Page() {
             <SectionHeading eyebrow="Quy trình xử lý" title="4 bước tiếp nhận và xử lý yêu cầu bảo hành" />
             <div className="mt-6 space-y-4">
               <div className="flex gap-4 rounded-lg border border-border/80 bg-card p-4">
-                <span className="grid size-8 shrink-0 place-items-center rounded bg-primary font-mono text-xs font-bold text-primary-foreground">
+                <span className="grid size-8 shrink-0 place-items-center rounded bg-primary font-mono text-fluid-overline font-bold text-primary-foreground">
                   1
                 </span>
                 <div>
-                  <h3 className="text-sm font-semibold text-ink">Tiếp nhận thông tin sự cố</h3>
-                  <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                  <h3 className="text-fluid-small font-semibold text-ink">Tiếp nhận thông tin sự cố</h3>
+                  <p className="mt-1 text-fluid-small leading-relaxed text-muted-foreground">
                     Khách hàng gửi mã tủ, mô tả hiện tượng, hình ảnh/video qua Zalo hoặc Hotline <strong>{CONTACT.hotline}</strong>.
                   </p>
                 </div>
               </div>
 
               <div className="flex gap-4 rounded-lg border border-border/80 bg-card p-4">
-                <span className="grid size-8 shrink-0 place-items-center rounded bg-primary font-mono text-xs font-bold text-primary-foreground">
+                <span className="grid size-8 shrink-0 place-items-center rounded bg-primary font-mono text-fluid-overline font-bold text-primary-foreground">
                   2
                 </span>
                 <div>
-                  <h3 className="text-sm font-semibold text-ink">Chẩn đoán và phản hồi sơ bộ</h3>
-                  <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                  <h3 className="text-fluid-small font-semibold text-ink">Chẩn đoán và phản hồi sơ bộ</h3>
+                  <p className="mt-1 text-fluid-small leading-relaxed text-muted-foreground">
                     Kỹ sư PTC tra cứu hồ sơ hoàn công của tủ, phân tích nguyên nhân và hướng dẫn biện pháp an toàn/cách ly phụ tải.
                   </p>
                 </div>
               </div>
 
               <div className="flex gap-4 rounded-lg border border-border/80 bg-card p-4">
-                <span className="grid size-8 shrink-0 place-items-center rounded bg-primary font-mono text-xs font-bold text-primary-foreground">
+                <span className="grid size-8 shrink-0 place-items-center rounded bg-primary font-mono text-fluid-overline font-bold text-primary-foreground">
                   3
                 </span>
                 <div>
-                  <h3 className="text-sm font-semibold text-ink">Xử lý hiện trường</h3>
-                  <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                  <h3 className="text-fluid-small font-semibold text-ink">Xử lý hiện trường</h3>
+                  <p className="mt-1 text-fluid-small leading-relaxed text-muted-foreground">
                     Kỹ sư kỹ thuật PTC có mặt tại công trình cùng thiết bị đo kiểm và linh kiện thay thế dự phòng để xử lý dứt điểm.
                   </p>
                 </div>
               </div>
 
               <div className="flex gap-4 rounded-lg border border-border/80 bg-card p-4">
-                <span className="grid size-8 shrink-0 place-items-center rounded bg-primary font-mono text-xs font-bold text-primary-foreground">
+                <span className="grid size-8 shrink-0 place-items-center rounded bg-primary font-mono text-fluid-overline font-bold text-primary-foreground">
                   4
                 </span>
                 <div>
-                  <h3 className="text-sm font-semibold text-ink">Lập biên bản & Bàn giao</h3>
-                  <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                  <h3 className="text-fluid-small font-semibold text-ink">Lập biên bản & Bàn giao</h3>
+                  <p className="mt-1 text-fluid-small leading-relaxed text-muted-foreground">
                     Kiểm tra lại toàn bộ chức năng sau khi khắc phục, lập biên bản xác nhận dịch vụ với đại diện ban quản lý dự án.
                   </p>
                 </div>
@@ -171,8 +171,8 @@ function Page() {
             <div className="mt-6 space-y-4">
               {FAQS.map((faq, idx) => (
                 <div key={idx} className="rounded-lg border border-border bg-card p-5">
-                  <h3 className="text-sm font-semibold text-ink">{faq.question}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{faq.answer}</p>
+                  <h3 className="text-fluid-small font-semibold text-ink">{faq.question}</h3>
+                  <p className="mt-2 text-fluid-small leading-relaxed text-muted-foreground">{faq.answer}</p>
                 </div>
               ))}
             </div>

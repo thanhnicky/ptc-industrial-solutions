@@ -41,12 +41,12 @@ export function SectionHeading({
         </p>
       ) : null}
       <h2
-        className={`text-2xl font-bold leading-snug md:text-[2.15rem] tracking-tight ${light ? "text-steel-foreground" : "text-ink"}`}
+        className={`text-fluid-h3 md:text-fluid-h2 font-bold leading-snug tracking-tight ${light ? "text-steel-foreground" : "text-ink"}`}
       >
         {title}
       </h2>
       {desc ? (
-        <p className={`mt-3.5 text-[15px] sm:text-[16px] leading-relaxed ${light ? "text-steel-foreground/80" : "text-muted-foreground"}`}>
+        <p className={`mt-3.5 text-fluid-body leading-relaxed ${light ? "text-steel-foreground/80" : "text-muted-foreground"}`}>
           {desc}
         </p>
       ) : null}

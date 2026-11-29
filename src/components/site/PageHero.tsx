@@ -25,11 +25,11 @@ export function PageHero({
       />
       <div className="hairline-grid pointer-events-none absolute inset-0 opacity-40" aria-hidden="true" />
       <div className="container-page py-14 sm:py-16 md:py-20 lg:py-24">
-        <h1 className="max-w-3xl text-[2rem] font-bold text-steel-foreground sm:text-4xl md:text-5xl leading-[1.12] tracking-tight">
+        <h1 className="max-w-3xl text-fluid-h2 font-bold text-steel-foreground sm:text-fluid-h2 md:text-fluid-h1 leading-[1.12] tracking-tight">
           {title}
         </h1>
         {subtitle ? (
-          <p className="mt-5 max-w-2xl text-[16px] sm:text-[17px] leading-relaxed text-steel-foreground/85">
+          <p className="mt-5 max-w-2xl text-fluid-body leading-relaxed text-steel-foreground/85">
             {subtitle}
           </p>
         ) : null}

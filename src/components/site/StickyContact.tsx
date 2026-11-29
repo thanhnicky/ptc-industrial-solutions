@@ -11,7 +11,7 @@ export function StickyContact() {
         target="_blank"
         rel="noopener noreferrer"
         onClick={() => track("click_zalo", { location: "sticky-mobile" })}
-        className="flex h-14 items-center justify-center gap-2 bg-zalo text-[15px] font-semibold text-zalo-foreground active:opacity-90"
+        className="flex h-14 items-center justify-center gap-2 bg-zalo text-fluid-ui font-semibold text-zalo-foreground active:opacity-90"
       >
         <MessageSquare className="size-4" aria-hidden="true" />
         <span>Nhắn Zalo</span>
@@ -19,7 +19,7 @@ export function StickyContact() {
       <a
         href={`tel:${CONTACT.hotlineRaw}`}
         onClick={() => track("click_call", { location: "sticky-mobile" })}
-        className="flex h-14 items-center justify-center gap-2 text-[15px] font-semibold text-ink active:bg-muted/50 tech-value"
+        className="flex h-14 items-center justify-center gap-2 text-fluid-ui font-semibold text-ink active:bg-muted/50 tech-value"
       >
         <Phone className="size-4 text-primary" aria-hidden="true" />
         <span>Gọi hotline</span>

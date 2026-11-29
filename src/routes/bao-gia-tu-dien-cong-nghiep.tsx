@@ -54,10 +54,10 @@ function Page() {
           <Breadcrumbs items={[{ name: "Báo giá tủ điện", item: "/bao-gia-tu-dien-cong-nghiep" }]} />
 
           <div className="space-y-4">
-            <h1 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            <h1 className="text-fluid-h3 font-bold tracking-tight text-ink sm:text-fluid-h2">
               Yêu cầu báo giá kỹ thuật tủ điện hạ thế cho công trình
             </h1>
-            <p className="text-base leading-relaxed text-muted-foreground">
+            <p className="text-fluid-body leading-relaxed text-muted-foreground">
               Báo giá tủ điện công nghiệp tại PTC phụ thuộc vào: dòng định mức máy cắt chính, dòng chịu ngắn mạch Icw của thanh cái đồng, Form ngăn khoang (Form 1 đến 4b), cấp bảo vệ vỏ tủ IP, nhãn hiệu khí cụ đóng cắt chỉ định và mốc tiến độ thi công.
             </p>
           </div>
@@ -75,8 +75,8 @@ function Page() {
           <div className="grid gap-10 lg:grid-cols-[1fr_1.15fr] lg:items-start">
             <div className="space-y-6">
               <div className="rounded-lg border border-border bg-card p-6">
-                <h2 className="text-base font-bold text-ink">Các hạng mục tủ điện PTC sản xuất:</h2>
-                <ul className="mt-4 space-y-2.5 text-sm text-muted-foreground">
+                <h2 className="text-fluid-body font-bold text-ink">Các hạng mục tủ điện PTC sản xuất:</h2>
+                <ul className="mt-4 space-y-2.5 text-fluid-small text-muted-foreground">
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
                     <span>Tủ điện tổng MSB đến 6300A (Form 1 đến 4b)</span>
@@ -105,16 +105,16 @@ function Page() {
 
               {/* Ví dụ cấu thành giá */}
               <div className="rounded-lg border border-border bg-card p-6">
-                <h2 className="text-base font-bold text-ink mb-4">Ví dụ cấu thành giá tủ điện</h2>
-                <p className="text-xs text-muted-foreground mb-4">
+                <h2 className="text-fluid-body font-bold text-ink mb-4">Ví dụ cấu thành giá tủ điện</h2>
+                <p className="text-fluid-overline text-muted-foreground mb-4">
                   Giá tủ điện phụ thuộc vào cấu hình thiết bị, dòng định mức, Form ngăn khoang và cấp bảo vệ IP. Dưới đây là ví dụ cấu thành giá tham khảo:
                 </p>
 
                 <div className="space-y-4">
                   {/* Ví dụ 1: MSB 1600A */}
                   <div className="rounded border border-border bg-muted/30 p-4">
-                    <h3 className="text-sm font-semibold text-ink mb-2">Ví dụ 1: Tủ MSB 1600A (Form 2b, IP42)</h3>
-                    <div className="text-xs space-y-1 text-muted-foreground">
+                    <h3 className="text-fluid-small font-semibold text-ink mb-2">Ví dụ 1: Tủ MSB 1600A (Form 2b, IP42)</h3>
+                    <div className="text-fluid-overline space-y-1 text-muted-foreground">
                       <div className="flex justify-between">
                         <span>ACB chính 1600A (Schneider/ABB)</span>
                         <span className="font-medium text-ink">~35-40%</span>
@@ -140,8 +140,8 @@ function Page() {
 
                   {/* Ví dụ 2: MDB 630A */}
                   <div className="rounded border border-border bg-muted/30 p-4">
-                    <h3 className="text-sm font-semibold text-ink mb-2">Ví dụ 2: Tủ MDB 630A (Form 2b, IP42)</h3>
-                    <div className="text-xs space-y-1 text-muted-foreground">
+                    <h3 className="text-fluid-small font-semibold text-ink mb-2">Ví dụ 2: Tủ MDB 630A (Form 2b, IP42)</h3>
+                    <div className="text-fluid-overline space-y-1 text-muted-foreground">
                       <div className="flex justify-between">
                         <span>MCCB chính 630A</span>
                         <span className="font-medium text-ink">~30-35%</span>
@@ -167,8 +167,8 @@ function Page() {
 
                   {/* Ví dụ 3: ATS 400A */}
                   <div className="rounded border border-border bg-muted/30 p-4">
-                    <h3 className="text-sm font-semibold text-ink mb-2">Ví dụ 3: Tủ ATS 400A (4P, chuyển nguồn lưới - máy phát)</h3>
-                    <div className="text-xs space-y-1 text-muted-foreground">
+                    <h3 className="text-fluid-small font-semibold text-ink mb-2">Ví dụ 3: Tủ ATS 400A (4P, chuyển nguồn lưới - máy phát)</h3>
+                    <div className="text-fluid-overline space-y-1 text-muted-foreground">
                       <div className="flex justify-between">
                         <span>ATS 4P 400A hoặc 2×MCCB 400A + Controller</span>
                         <span className="font-medium text-ink">~40-45%</span>
@@ -190,7 +190,7 @@ function Page() {
                 </div>
 
                 <div className="mt-4 rounded-r-lg border-l-4 border-amber-500 bg-amber-50/50 p-3">
-                  <p className="text-xs text-ink">
+                  <p className="text-fluid-overline text-ink">
                     <strong>Lưu ý:</strong> Phần trăm trên là tham khảo dựa trên cấu hình tiêu chuẩn. Giá thực tế thay đổi theo hãng thiết bị chỉ định (Schneider/ABB/LS/Mitsubishi), cấp Form (Form 3b/4b tốn kém hơn Form 2b), cấp IP (IP54/IP65 tốn kém hơn IP42) và tiến độ giao hàng.
                   </p>
                 </div>
@@ -198,15 +198,15 @@ function Page() {
 
               {/* Yếu tố ảnh hưởng giá */}
               <div className="rounded-lg border border-border bg-card p-6">
-                <h2 className="text-base font-bold text-ink mb-4">Yếu tố làm tăng hoặc giảm giá tủ điện</h2>
-                <div className="space-y-3 text-xs text-muted-foreground">
+                <h2 className="text-fluid-body font-bold text-ink mb-4">Yếu tố làm tăng hoặc giảm giá tủ điện</h2>
+                <div className="space-y-3 text-fluid-overline text-muted-foreground">
                   <div className="flex gap-2">
                     <ShieldAlert className="size-4 shrink-0 text-amber-500 mt-0.5" />
                     <div>
                       <span className="font-medium text-ink">Tăng giá:</span> Hãng thiết bị cao cấp (Schneider/ABB), Form 3b/4b{" "}
                       <Link
                         to="/kien-thuc/so-sanh-form-tu-dien-form-1-2b-3b-4b"
-                        className="text-xs font-medium text-primary hover:underline"
+                        className="text-fluid-overline font-medium text-primary hover:underline"
                       >
                         (Xem chi tiết)
                       </Link>
@@ -228,7 +228,7 @@ function Page() {
 
           {/* Checklist gửi bản vẽ */}
           <div className="rounded-lg border border-border bg-card p-6">
-            <h2 className="text-base font-bold text-ink mb-4">Checklist thông tin cần cung cấp để nhận báo giá nhanh</h2>
+            <h2 className="text-fluid-body font-bold text-ink mb-4">Checklist thông tin cần cung cấp để nhận báo giá nhanh</h2>
             <div className="grid gap-4 md:grid-cols-2">
               {[
                 "Sơ đồ đơn tuyến (Single-line diagram) hoặc bản vẽ bố trí Layout",
@@ -240,14 +240,14 @@ function Page() {
                 "Mốc tiến độ giao hàng hoặc ngày đóng điện dự kiến",
                 "Yêu cầu hồ sơ nghiệm thu (CO/CQ, Routine Test, As-built...)",
               ].map((item, idx) => (
-                <div key={idx} className="flex items-start gap-2 text-sm text-muted-foreground">
+                <div key={idx} className="flex items-start gap-2 text-fluid-small text-muted-foreground">
                   <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-primary" />
                   <span>{item}</span>
                 </div>
               ))}
             </div>
             <div className="mt-4 pt-4 border-t border-border">
-              <p className="text-xs text-muted-foreground">
+              <p className="text-fluid-overline text-muted-foreground">
                 Gửi thông tin qua Zalo hoặc form bên cạnh. Kỹ sư PTC sẽ bóc tách và phản hồi báo giá chi tiết trong 24-48h.
               </p>
             </div>
@@ -255,7 +255,7 @@ function Page() {
 
           {/* Quy trình báo giá */}
           <div className="rounded-lg border border-border bg-card p-6">
-            <h2 className="text-base font-bold text-ink mb-4">Quy trình từ gửi bản vẽ đến nhận báo giá</h2>
+            <h2 className="text-fluid-body font-bold text-ink mb-4">Quy trình từ gửi bản vẽ đến nhận báo giá</h2>
             <div className="grid gap-4 md:grid-cols-2">
               {[
                 { step: "01", title: "Gửi bản vẽ/BOQ", desc: "Qua Zalo, Hotline hoặc form liên hệ" },
@@ -264,12 +264,12 @@ function Page() {
                 { step: "04", title: "Thảo luận & Chốt", desc: "Điều chỉnh cấu hình, tiến độ và thanh toán" },
               ].map((item) => (
                 <div key={item.step} className="flex gap-3">
-                  <span className="grid size-6 shrink-0 place-items-center bg-primary text-xs font-bold text-primary-foreground">
+                  <span className="grid size-6 shrink-0 place-items-center bg-primary text-fluid-overline font-bold text-primary-foreground">
                     {item.step}
                   </span>
                   <div>
-                    <h4 className="text-sm font-semibold text-ink">{item.title}</h4>
-                    <p className="text-xs text-muted-foreground">{item.desc}</p>
+                    <h4 className="text-fluid-small font-semibold text-ink">{item.title}</h4>
+                    <p className="text-fluid-overline text-muted-foreground">{item.desc}</p>
                   </div>
                 </div>
               ))}

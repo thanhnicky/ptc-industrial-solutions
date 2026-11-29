@@ -118,8 +118,8 @@ function Page() {
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {STATS.map(([v, k]) => (
             <div key={k} className="rule-top pt-5">
-              <p className="text-3xl font-bold text-primary">{v}</p>
-              <p className="mt-2 text-sm text-muted-foreground">{k}</p>
+              <p className="text-fluid-h2 font-bold text-primary">{v}</p>
+              <p className="mt-2 text-fluid-small text-muted-foreground">{k}</p>
             </div>
           ))}
         </div>
@@ -130,8 +130,8 @@ function Page() {
         <div className="grid gap-6 md:grid-cols-2">
           {LINES.map((l) => (
             <div key={l.title} className="border border-border bg-card p-6">
-              <h3 className="text-base font-bold text-ink">{l.title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{l.desc}</p>
+              <h3 className="text-fluid-body font-bold text-ink">{l.title}</h3>
+              <p className="mt-2 text-fluid-small leading-relaxed text-muted-foreground">{l.desc}</p>
             </div>
           ))}
         </div>
@@ -149,7 +149,7 @@ function Page() {
                   className="aspect-[4/3] w-full object-cover"
                 />
                 {img.caption && (
-                  <figcaption className="border-t border-border px-4 py-2 text-xs text-muted-foreground">
+                  <figcaption className="border-t border-border px-4 py-2 text-fluid-overline text-muted-foreground">
                     {img.caption}
                   </figcaption>
                 )}
@@ -172,8 +172,8 @@ function Page() {
             ["Kỹ sư hiện trường", "Hỗ trợ lắp đặt, đấu nối, chạy thử và bàn giao hồ sơ nghiệm thu."],
           ].map(([t, d]) => (
             <div key={t} className="rule-top pt-5">
-              <h3 className="text-base font-bold text-ink">{t}</h3>
-              <p className="mt-2 text-sm text-muted-foreground">{d}</p>
+              <h3 className="text-fluid-body font-bold text-ink">{t}</h3>
+              <p className="mt-2 text-fluid-small text-muted-foreground">{d}</p>
             </div>
           ))}
         </div>
@@ -183,8 +183,8 @@ function Page() {
         <SectionHeading eyebrow="Thông số kỹ thuật" title="Danh sách máy móc & Năng lực sản xuất chi tiết" />
         <div className="mt-6 grid gap-6 md:grid-cols-2">
           <div className="rounded-lg border border-border bg-card p-6">
-            <h3 className="text-base font-bold text-ink mb-4">Danh sách máy móc chính</h3>
-            <div className="space-y-3 text-xs text-muted-foreground">
+            <h3 className="text-fluid-body font-bold text-ink mb-4">Danh sách máy móc chính</h3>
+            <div className="space-y-3 text-fluid-overline text-muted-foreground">
               <div className="flex justify-between border-b border-border pb-2">
                 <span>Máy dập tòn JH21-110</span>
                 <span className="font-medium text-ink">110 tấn, bộ cấp cuộn NCF-400</span>
@@ -209,8 +209,8 @@ function Page() {
           </div>
 
           <div className="rounded-lg border border-border bg-card p-6">
-            <h3 className="text-base font-bold text-ink mb-4">Năng lực sản xuất</h3>
-            <div className="space-y-3 text-xs text-muted-foreground">
+            <h3 className="text-fluid-body font-bold text-ink mb-4">Năng lực sản xuất</h3>
+            <div className="space-y-3 text-fluid-overline text-muted-foreground">
               <div className="flex justify-between border-b border-border pb-2">
                 <span>Diện tích nhà máy</span>
                 <span className="font-medium text-ink">~3.000 m² tại Linh Xuân, TP.HCM</span>
@@ -239,12 +239,12 @@ function Page() {
       <Section>
         <SectionHeading eyebrow="Kiến thức kỹ thuật" title="Tài liệu tham khảo về Form tủ điện" />
         <div className="mt-6 rounded-lg border border-border bg-card p-6">
-          <p className="text-sm text-muted-foreground mb-4">
+          <p className="text-fluid-small text-muted-foreground mb-4">
             PTC sản xuất tủ điện với các cấp phân tách Form 1, 2b, 3b và 4b theo IEC 61439-2. Xem bài viết chuyên sâu để hiểu rõ sự khác biệt và cách lựa chọn Form phù hợp cho dự án của bạn.
           </p>
           <Link
             to="/kien-thuc/so-sanh-form-tu-dien-form-1-2b-3b-4b"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline"
+            className="inline-flex items-center gap-2 text-fluid-small font-semibold text-primary hover:underline"
           >
             Xem bài so sánh Form 1, 2b, 3b, 4b
           </Link>

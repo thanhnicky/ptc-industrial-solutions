@@ -127,12 +127,12 @@ export function LeadForm({
     <div className="rounded-lg border border-border bg-card p-6 sm:p-8 md:p-9 shadow-2xs">
       <div className="mb-7 border-b border-border pb-5">
         <p className="eyebrow text-primary">Phiếu tiếp nhận yêu cầu kỹ thuật &amp; Báo giá</p>
-        <p className="mt-2 text-[14.5px] leading-relaxed text-muted-foreground">
+        <p className="mt-2 text-fluid-small leading-relaxed text-muted-foreground">
           Kỹ sư PTC sẽ bóc tách sơ đồ nguyên lý, kiểm tra thông số dòng Icw/cấp IP và phản hồi phương án cấu hình phù hợp chi phí cho dự án. Mọi thông tin dự án được bảo mật tuyệt đối.
         </p>
         <div className="mt-5 flex flex-wrap items-center gap-3">
           <ZaloButton label="Nhắn Zalo gửi bản vẽ ngay" location={`form-${sourcePage}`} />
-          <span className="text-sm leading-relaxed text-muted-foreground">
+          <span className="text-fluid-small leading-relaxed text-muted-foreground">
             Khuyến nghị gửi file CAD/PDF hoặc BOQ qua Zalo để được xử lý nhanh nhất.
           </span>
         </div>
@@ -141,7 +141,7 @@ export function LeadForm({
       {done ? (
         <div className="mb-6 rounded-md border border-primary/30 bg-primary/[0.04] p-5">
           <p className="font-semibold text-ink">Đã tiếp nhận yêu cầu thành công!</p>
-          <p className="mt-1 text-[14px] text-muted-foreground leading-relaxed">
+          <p className="mt-1 text-fluid-small text-muted-foreground leading-relaxed">
             Kỹ sư phụ trách dự án của PTC sẽ liên hệ lại với quý khách trong thời gian sớm nhất. Nếu cần xử lý bản vẽ khẩn cấp, quý khách vui lòng nhắn qua Zalo kỹ thuật.
           </p>
         </div>
@@ -159,34 +159,34 @@ export function LeadForm({
         />
 
         <div className="grid gap-2">
-          <Label className="text-xs font-semibold tracking-wide text-ink uppercase" htmlFor="full_name">
+          <Label className="text-fluid-overline font-semibold tracking-wide text-ink uppercase" htmlFor="full_name">
             Họ và tên <span className="text-destructive">*</span>
           </Label>
           <Input id="full_name" name="full_name" required autoComplete="name" placeholder="Nguyễn Văn A" />
         </div>
         <div className="grid gap-2">
-          <Label className="text-xs font-semibold tracking-wide text-ink uppercase" htmlFor="company">
+          <Label className="text-fluid-overline font-semibold tracking-wide text-ink uppercase" htmlFor="company">
             Công ty / Nhà thầu / Chủ đầu tư <span className="text-destructive">*</span>
           </Label>
           <Input id="company" name="company" required autoComplete="organization" placeholder="Tên công ty hoặc dự án" />
         </div>
         <div className="grid gap-2">
-          <Label className="text-xs font-semibold tracking-wide text-ink uppercase" htmlFor="phone">
+          <Label className="text-fluid-overline font-semibold tracking-wide text-ink uppercase" htmlFor="phone">
             Số điện thoại liên hệ <span className="text-destructive">*</span>
           </Label>
           <Input id="phone" name="phone" type="tel" required autoComplete="tel" placeholder="090x xxx xxx" />
         </div>
         <div className="grid gap-2">
-          <Label className="text-xs font-semibold tracking-wide text-ink uppercase" htmlFor="email">Email công ty (Nhận báo giá)</Label>
+          <Label className="text-fluid-overline font-semibold tracking-wide text-ink uppercase" htmlFor="email">Email công ty (Nhận báo giá)</Label>
           <Input id="email" name="email" type="email" autoComplete="email" placeholder="email@company.vn" />
         </div>
         <div className="grid gap-2 sm:col-span-2">
-          <Label className="text-xs font-semibold tracking-wide text-ink uppercase" htmlFor="need">Hạng mục cần báo giá / Tư vấn</Label>
+          <Label className="text-fluid-overline font-semibold tracking-wide text-ink uppercase" htmlFor="need">Hạng mục cần báo giá / Tư vấn</Label>
           <select
             id="need"
             name="need"
             defaultValue={defaultNeed}
-            className="h-12 w-full rounded-md border border-input bg-background px-3.5 text-[15px] text-ink shadow-2xs focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:outline-none transition-colors"
+            className="h-12 w-full rounded-md border border-input bg-background px-3.5 text-fluid-ui text-ink shadow-2xs focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:outline-none transition-colors"
           >
             {NEEDS.map((n) => (
               <option key={n.value} value={n.value}>
@@ -196,13 +196,13 @@ export function LeadForm({
           </select>
         </div>
         <div className="grid gap-2 sm:col-span-2">
-          <Label className="text-xs font-semibold tracking-wide text-ink uppercase" htmlFor="project_stage">Giai đoạn dự án</Label>
+          <Label className="text-fluid-overline font-semibold tracking-wide text-ink uppercase" htmlFor="project_stage">Giai đoạn dự án</Label>
           <select
             id="project_stage"
             name="project_stage"
             required
             defaultValue=""
-            className="h-12 w-full rounded-md border border-input bg-background px-3.5 text-[15px] text-ink shadow-2xs focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:outline-none transition-colors"
+            className="h-12 w-full rounded-md border border-input bg-background px-3.5 text-fluid-ui text-ink shadow-2xs focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:outline-none transition-colors"
           >
             <option value="" disabled>Giai đoạn dự án *</option>
             <option value="dang-thiet-ke">Đang thiết kế — cần tư vấn cấu hình</option>
@@ -212,7 +212,7 @@ export function LeadForm({
           </select>
         </div>
         <div className="grid gap-2 sm:col-span-2">
-          <Label className="text-xs font-semibold tracking-wide text-ink uppercase" htmlFor="note">Mô tả thông số kỹ thuật &amp; mốc tiến độ</Label>
+          <Label className="text-fluid-overline font-semibold tracking-wide text-ink uppercase" htmlFor="note">Mô tả thông số kỹ thuật &amp; mốc tiến độ</Label>
           <Textarea id="note" name="note" rows={4} placeholder="Ví dụ: 1 tủ MSB 3200A Form 3b thiết bị Schneider, 300m máng cáp 400x100 mạ kẽm nhúng nóng – cần giao đợt 1 trong 4 tuần tại KCN VSIP." />
         </div>
         <div className="sm:col-span-2">

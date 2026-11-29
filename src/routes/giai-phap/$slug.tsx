@@ -274,10 +274,10 @@ function Page() {
           />
 
           <div className="space-y-4">
-            <h1 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            <h1 className="text-fluid-h3 font-bold tracking-tight text-ink sm:text-fluid-h2">
               {solution.h1}
             </h1>
-            <p className="text-base leading-relaxed text-muted-foreground">
+            <p className="text-fluid-body leading-relaxed text-muted-foreground">
               {solution.directAnswer}
             </p>
           </div>
@@ -294,7 +294,7 @@ function Page() {
                 className="h-auto w-full"
               />
               {solution.cover.caption && (
-                <figcaption className="border-t border-border px-4 py-2 text-xs text-muted-foreground">
+                <figcaption className="border-t border-border px-4 py-2 text-fluid-overline text-muted-foreground">
                   {solution.cover.caption}
                 </figcaption>
               )}
@@ -312,8 +312,8 @@ function Page() {
             <div className="mt-6 space-y-4">
               {solution.painPoints.map((item, idx) => (
                 <div key={idx} className="rounded-lg border border-border bg-card p-5">
-                  <h2 className="text-sm font-semibold text-primary">Vấn đề: {item.pain}</h2>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  <h2 className="text-fluid-small font-semibold text-primary">Vấn đề: {item.pain}</h2>
+                  <p className="mt-2 text-fluid-small leading-relaxed text-muted-foreground">
                     <strong>Giải pháp PTC:</strong> {item.solution}
                   </p>
                 </div>
@@ -328,7 +328,7 @@ function Page() {
               {solution.recommendedProducts.map((pName, idx) => (
                 <div key={idx} className="flex items-center gap-2.5 rounded-lg border border-border bg-card p-4">
                   <CheckCircle2 className="size-4 shrink-0 text-primary" aria-hidden="true" />
-                  <span className="text-xs font-semibold text-ink">{pName}</span>
+                  <span className="text-fluid-overline font-semibold text-ink">{pName}</span>
                 </div>
               ))}
             </div>
@@ -341,8 +341,8 @@ function Page() {
                 <SectionHeading eyebrow="Dây chuyền sản xuất" title="Danh mục máy móc & Năng lực sản xuất tại nhà máy PTC" />
                 <div className="mt-6 space-y-6">
                   <div className="rounded-lg border border-border bg-card p-5">
-                    <h3 className="text-sm font-semibold text-ink mb-4">Gia công cơ khí CNC</h3>
-                    <div className="grid gap-3 text-xs text-muted-foreground">
+                    <h3 className="text-fluid-small font-semibold text-ink mb-4">Gia công cơ khí CNC</h3>
+                    <div className="grid gap-3 text-fluid-overline text-muted-foreground">
                       <div className="flex justify-between border-b border-border pb-2">
                         <span>Máy cắt laser CNC</span>
                         <span className="font-medium text-ink">Laser cutting system, độ dày tôn 0.8-3.0mm</span>
@@ -363,8 +363,8 @@ function Page() {
                   </div>
 
                   <div className="rounded-lg border border-border bg-card p-5">
-                    <h3 className="text-sm font-semibold text-ink mb-4">Xử lý bề mặt & Sơn tĩnh điện</h3>
-                    <div className="grid gap-3 text-xs text-muted-foreground">
+                    <h3 className="text-fluid-small font-semibold text-ink mb-4">Xử lý bề mặt & Sơn tĩnh điện</h3>
+                    <div className="grid gap-3 text-fluid-overline text-muted-foreground">
                       <div className="flex justify-between border-b border-border pb-2">
                         <span>Quy trình tẩy dầu - tẩy gỉ</span>
                         <span className="font-medium text-ink">Chemical pretreatment line</span>
@@ -381,8 +381,8 @@ function Page() {
                   </div>
 
                   <div className="rounded-lg border border-border bg-card p-5">
-                    <h3 className="text-sm font-semibold text-ink mb-4">Lắp ráp & Thử nghiệm</h3>
-                    <div className="grid gap-3 text-xs text-muted-foreground">
+                    <h3 className="text-fluid-small font-semibold text-ink mb-4">Lắp ráp & Thử nghiệm</h3>
+                    <div className="grid gap-3 text-fluid-overline text-muted-foreground">
                       <div className="flex justify-between border-b border-border pb-2">
                         <span>Khu lắp ráp thanh cái</span>
                         <span className="font-medium text-ink">Busbar assembly with torque-controlled tools</span>
@@ -399,8 +399,8 @@ function Page() {
                   </div>
 
                   <div className="rounded-lg border border-border bg-card p-5">
-                    <h3 className="text-sm font-semibold text-ink mb-4">Năng lực sản xuất</h3>
-                    <div className="grid gap-3 text-xs text-muted-foreground">
+                    <h3 className="text-fluid-small font-semibold text-ink mb-4">Năng lực sản xuất</h3>
+                    <div className="grid gap-3 text-fluid-overline text-muted-foreground">
                       <div className="flex justify-between border-b border-border pb-2">
                         <span>Diện tích nhà máy</span>
                         <span className="font-medium text-ink">~3.000 m² tại Linh Xuân, TP.HCM</span>
@@ -438,12 +438,12 @@ function Page() {
                     { step: "06", title: "Bàn giao & Hồ sơ", desc: "Đóng gói, giao hàng kèm hồ sơ CO/CQ, biên bản Routine Test, bản vẽ As-built và phiếu bảo hành." },
                   ].map((item) => (
                     <div key={item.step} className="flex gap-4 rounded-lg border border-border bg-card p-4">
-                      <span className="grid size-8 shrink-0 place-items-center bg-primary text-sm font-bold text-primary-foreground">
+                      <span className="grid size-8 shrink-0 place-items-center bg-primary text-fluid-small font-bold text-primary-foreground">
                         {item.step}
                       </span>
                       <div>
-                        <h4 className="text-sm font-semibold text-ink">{item.title}</h4>
-                        <p className="mt-1 text-xs text-muted-foreground">{item.desc}</p>
+                        <h4 className="text-fluid-small font-semibold text-ink">{item.title}</h4>
+                        <p className="mt-1 text-fluid-overline text-muted-foreground">{item.desc}</p>
                       </div>
                     </div>
                   ))}
@@ -458,8 +458,8 @@ function Page() {
             <div className="mt-4 space-y-4">
               {solution.faqs.map((faq, idx) => (
                 <div key={idx} className="rounded-lg border border-border bg-card p-5">
-                  <h3 className="text-sm font-semibold text-ink">{faq.question}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{faq.answer}</p>
+                  <h3 className="text-fluid-small font-semibold text-ink">{faq.question}</h3>
+                  <p className="mt-2 text-fluid-small leading-relaxed text-muted-foreground">{faq.answer}</p>
                 </div>
               ))}
             </div>

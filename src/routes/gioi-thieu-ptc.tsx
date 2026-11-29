@@ -51,10 +51,10 @@ function Page() {
 
           {/* GEO/AIO Answer First */}
           <div className="space-y-4">
-            <h1 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            <h1 className="text-fluid-h3 font-bold tracking-tight text-ink sm:text-fluid-h2">
               Giới thiệu Công ty Cổ phần Tủ bảng điện PTC
             </h1>
-            <p className="text-base leading-relaxed text-muted-foreground">
+            <p className="text-fluid-body leading-relaxed text-muted-foreground">
               <strong>Công ty Cổ phần Tủ bảng điện PTC (PTC Switchboard)</strong> là đơn vị chuyên thiết kế, chế tạo, thử nghiệm và cung cấp trọn gói các giải pháp tủ điện hạ thế (tủ tổng MSB đến 6300A, tủ DB, tủ MCC, tủ VSD, tủ hòa đồng bộ, tủ solar) và hệ thống thang máng cáp mạ kẽm nhúng nóng / sơn tĩnh điện cho các công trình công nghiệp, nhà xưởng, khu chế xuất và tòa nhà cao tầng.
             </p>
           </div>
@@ -73,43 +73,43 @@ function Page() {
           {/* Pháp nhân & Trụ sở */}
           <div className="grid gap-6 rounded-lg border border-border bg-card p-6 sm:grid-cols-2">
             <div>
-              <h2 className="text-sm font-semibold tracking-wide text-ink uppercase">Thông tin pháp nhân</h2>
-              <dl className="mt-4 space-y-3 text-sm">
+              <h2 className="text-fluid-small font-semibold tracking-wide text-ink uppercase">Thông tin pháp nhân</h2>
+              <dl className="mt-4 space-y-3 text-fluid-small">
                 <div>
-                  <dt className="text-xs text-muted-foreground">Tên pháp lý</dt>
+                  <dt className="text-fluid-overline text-muted-foreground">Tên pháp lý</dt>
                   <dd className="font-semibold text-ink">{CONTACT.legalName}</dd>
                 </div>
                 <div>
-                  <dt className="text-xs text-muted-foreground">Mã số thuế (MST)</dt>
+                  <dt className="text-fluid-overline text-muted-foreground">Mã số thuế (MST)</dt>
                   <dd className="font-semibold text-primary tech-value">{CONTACT.taxCode}</dd>
                 </div>
                 <div>
-                  <dt className="text-xs text-muted-foreground">Tên thương hiệu</dt>
+                  <dt className="text-fluid-overline text-muted-foreground">Tên thương hiệu</dt>
                   <dd className="font-medium text-ink">{CONTACT.brand} ({CONTACT.brandShort})</dd>
                 </div>
                 <div>
-                  <dt className="text-xs text-muted-foreground">Email chính thức</dt>
+                  <dt className="text-fluid-overline text-muted-foreground">Email chính thức</dt>
                   <dd className="font-medium text-ink">{CONTACT.email}</dd>
                 </div>
                 <div>
-                  <dt className="text-xs text-muted-foreground">Hotline CSKH</dt>
+                  <dt className="text-fluid-overline text-muted-foreground">Hotline CSKH</dt>
                   <dd className="font-medium text-ink">{CONTACT.hotline}</dd>
                 </div>
               </dl>
             </div>
             <div>
-              <h2 className="text-sm font-semibold tracking-wide text-ink uppercase">Địa điểm hoạt động</h2>
-              <dl className="mt-4 space-y-3 text-sm">
+              <h2 className="text-fluid-small font-semibold tracking-wide text-ink uppercase">Địa điểm hoạt động</h2>
+              <dl className="mt-4 space-y-3 text-fluid-small">
                 <div>
-                  <dt className="text-xs text-muted-foreground">Nhà máy sản xuất (~ 3.000 m²)</dt>
+                  <dt className="text-fluid-overline text-muted-foreground">Nhà máy sản xuất (~ 3.000 m²)</dt>
                   <dd className="font-medium text-ink">{CONTACT.factoryAddress}</dd>
                 </div>
                 <div>
-                  <dt className="text-xs text-muted-foreground">Trụ sở công ty</dt>
+                  <dt className="text-fluid-overline text-muted-foreground">Trụ sở công ty</dt>
                   <dd className="font-medium text-ink">{CONTACT.headOffice}</dd>
                 </div>
                 <div>
-                  <dt className="text-xs text-muted-foreground">Phạm vi phục vụ</dt>
+                  <dt className="text-fluid-overline text-muted-foreground">Phạm vi phục vụ</dt>
                   <dd className="font-medium text-ink">Giao hàng và hỗ trợ kỹ thuật 34 tỉnh thành trên toàn quốc</dd>
                 </div>
               </dl>
@@ -127,7 +127,7 @@ function Page() {
                 <Factory className="size-6 shrink-0 text-primary" aria-hidden="true" />
                 <div>
                   <h3 className="font-semibold text-ink">Nhà máy ~ 3.000 m² khép kín</h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
+                  <p className="mt-1.5 text-fluid-small leading-relaxed text-muted-foreground">
                     Sở hữu dây chuyền cắt đột CNC, buồng phun sơn tĩnh điện công nghiệp, khu vực gia công uốn thanh cái đồng và phòng kiểm tra thử nghiệm tại xưởng.
                   </p>
                 </div>
@@ -136,7 +136,7 @@ function Page() {
                 <ShieldCheck className="size-6 shrink-0 text-primary" aria-hidden="true" />
                 <div>
                   <h3 className="font-semibold text-ink">Chuẩn IEC 61439 & ISO 9001</h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
+                  <p className="mt-1.5 text-fluid-small leading-relaxed text-muted-foreground">
                     Kiểm soát chất lượng nghiêm ngặt từ khâu bóc tách bản vẽ đến 100% Routine Test: đo cách điện, thử cao áp, kiểm tra liên tục mạch bảo vệ PE.
                   </p>
                 </div>
@@ -145,7 +145,7 @@ function Page() {
                 <Wrench className="size-6 shrink-0 text-primary" aria-hidden="true" />
                 <div>
                   <h3 className="font-semibold text-ink">Một đầu mối cho Tủ điện & Máng cáp</h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
+                  <p className="mt-1.5 text-fluid-small leading-relaxed text-muted-foreground">
                     Khớp nối 100% giữa quy cách tủ điện và hệ thống thang máng cáp, loại bỏ xung đột giao diện vật tư tại công trường, đồng bộ mốc tiến độ giao hàng.
                   </p>
                 </div>
@@ -154,7 +154,7 @@ function Page() {
                 <Users className="size-6 shrink-0 text-primary" aria-hidden="true" />
                 <div>
                   <h3 className="font-semibold text-ink">Đội ngũ kỹ sư giàu kinh nghiệm</h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
+                  <p className="mt-1.5 text-fluid-small leading-relaxed text-muted-foreground">
                     Đội ngũ nòng cốt kế thừa kinh nghiệm từ các dự án tiêu chuẩn khắt khe như LEGO VSIP 3, LG Electronics 17 MWp và showroom Lexus.
                   </p>
                 </div>
@@ -197,12 +197,12 @@ function Page() {
             <div className="mt-6 space-y-4">
               {PRODUCTION_STEPS_7.map((step) => (
                 <div key={step.step} className="flex gap-4 rounded-lg border border-border/80 bg-card p-4 sm:p-5">
-                  <span className="grid size-9 shrink-0 place-items-center rounded-md bg-primary font-mono text-sm font-bold text-primary-foreground">
+                  <span className="grid size-9 shrink-0 place-items-center rounded-md bg-primary font-mono text-fluid-small font-bold text-primary-foreground">
                     {step.step}
                   </span>
                   <div>
-                    <h3 className="text-sm font-semibold text-ink">{step.title}</h3>
-                    <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{step.desc}</p>
+                    <h3 className="text-fluid-small font-semibold text-ink">{step.title}</h3>
+                    <p className="mt-1 text-fluid-small leading-relaxed text-muted-foreground">{step.desc}</p>
                   </div>
                 </div>
               ))}
@@ -211,8 +211,8 @@ function Page() {
 
           {/* Cam kết Hậu mãi */}
           <div className="rounded-lg border border-primary/20 bg-primary/[0.02] p-6">
-            <h2 className="text-base font-semibold text-ink">Cam kết bảo hành & Hỗ trợ kỹ thuật</h2>
-            <div className="mt-4 grid gap-4 sm:grid-cols-2 text-sm leading-relaxed text-muted-foreground">
+            <h2 className="text-fluid-body font-semibold text-ink">Cam kết bảo hành & Hỗ trợ kỹ thuật</h2>
+            <div className="mt-4 grid gap-4 sm:grid-cols-2 text-fluid-small leading-relaxed text-muted-foreground">
               <div className="flex items-start gap-2">
                 <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
                 <span><strong>Phản hồi nhanh:</strong> Tiếp nhận thông tin sự cố kỹ thuật và đưa ra phương án xử lý sơ bộ qua điện thoại/Zalo.</span>

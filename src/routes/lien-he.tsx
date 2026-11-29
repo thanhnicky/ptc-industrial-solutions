@@ -45,7 +45,7 @@ function Page() {
         <div className="grid gap-10 lg:grid-cols-[1fr_1.15fr] lg:items-start">
           <div>
             <SectionHeading eyebrow="Thông tin công ty" title={CONTACT.companyVi} />
-            <dl className="space-y-5 text-sm">
+            <dl className="space-y-5 text-fluid-small">
               <div>
                 <dt className="font-semibold text-ink">Mã số thuế (MST)</dt>
                 <dd className="text-primary font-semibold tech-value">{CONTACT.taxCode}</dd>
@@ -94,7 +94,7 @@ function Page() {
             href={CONTACT.mapLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline"
+            className="inline-flex items-center gap-2 text-fluid-small font-semibold text-primary hover:underline"
           >
             Xem bản đồ đầy đủ trên Google Maps →
           </a>

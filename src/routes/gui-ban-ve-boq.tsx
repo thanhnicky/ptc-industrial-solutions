@@ -48,10 +48,10 @@ function Page() {
           <Breadcrumbs items={[{ name: "Gửi bản vẽ & BOQ", item: "/gui-ban-ve-boq" }]} />
 
           <div className="space-y-4">
-            <h1 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            <h1 className="text-fluid-h3 font-bold tracking-tight text-ink sm:text-fluid-h2">
               Gửi hồ sơ kỹ thuật để PTC bóc tách khối lượng và lập báo giá
             </h1>
-            <p className="text-base leading-relaxed text-muted-foreground">
+            <p className="text-fluid-body leading-relaxed text-muted-foreground">
               Để nhận được phương án kỹ thuật phù hợp chi phí và báo giá chính xác, quý nhà thầu / chủ đầu tư có thể gửi trực tiếp file bản vẽ qua Zalo kỹ thuật hoặc điền form yêu cầu bên dưới.
             </p>
           </div>
@@ -70,11 +70,11 @@ function Page() {
           <div className="grid gap-10 lg:grid-cols-[1fr_1.15fr] lg:items-start">
             <div className="space-y-6">
               <div className="rounded-lg border border-primary/20 bg-primary/[0.03] p-6">
-                <h2 className="flex items-center gap-2 text-base font-bold text-ink">
+                <h2 className="flex items-center gap-2 text-fluid-body font-bold text-ink">
                   <Send className="size-5 text-primary" aria-hidden="true" />
                   Kênh gửi nhanh nhất: Nhắn Zalo
                 </h2>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                <p className="mt-2 text-fluid-small leading-relaxed text-muted-foreground">
                   Gửi file trực tiếp qua Zalo để kỹ sư PTC kiểm tra file CAD/PDF ngay lập tức và trao đổi làm rõ các chi tiết kỹ thuật:
                 </p>
                 <div className="mt-4">
@@ -83,8 +83,8 @@ function Page() {
               </div>
 
               <div className="rounded-lg border border-border bg-card p-6">
-                <h3 className="text-sm font-semibold text-ink">Định dạng file hỗ trợ</h3>
-                <ul className="mt-3 space-y-2 text-sm text-muted-foreground">
+                <h3 className="text-fluid-small font-semibold text-ink">Định dạng file hỗ trợ</h3>
+                <ul className="mt-3 space-y-2 text-fluid-small text-muted-foreground">
                   <li className="flex items-center gap-2">
                     <FileText className="size-4 text-primary" aria-hidden="true" />
                     <span>File bản vẽ: PDF, DWG, DXF, hình ảnh sơ đồ</span>

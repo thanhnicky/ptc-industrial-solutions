@@ -49,10 +49,10 @@ function Page() {
           <Breadcrumbs items={[{ name: "Tư vấn kỹ thuật", item: "/yeu-cau-tu-van-ky-thuat" }]} />
 
           <div className="space-y-4">
-            <h1 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            <h1 className="text-fluid-h3 font-bold tracking-tight text-ink sm:text-fluid-h2">
               Tư vấn kỹ thuật chuyên sâu về Tủ điện hạ thế & Hệ dẫn cáp
             </h1>
-            <p className="text-base leading-relaxed text-muted-foreground">
+            <p className="text-fluid-body leading-relaxed text-muted-foreground">
               Quý nhà thầu, tư vấn thiết kế hoặc chủ đầu tư đang cần rà soát lại thông số kỹ thuật sơ đồ đơn tuyến, lựa chọn cấp cách ly Form tủ theo IEC 61439 hoặc giải quyết bài toán không gian phòng kỹ thuật điện chật hẹp hãy liên hệ trực tiếp cùng ban kỹ thuật PTC.
             </p>
           </div>
@@ -70,11 +70,11 @@ function Page() {
           <div className="grid gap-10 lg:grid-cols-[1fr_1.15fr] lg:items-start">
             <div className="space-y-6">
               <div className="rounded-lg border border-border bg-card p-6">
-                <h2 className="text-base font-bold text-ink">Kênh kết nối kỹ thuật trực tiếp:</h2>
-                <div className="mt-4 space-y-4 text-sm text-muted-foreground">
+                <h2 className="text-fluid-body font-bold text-ink">Kênh kết nối kỹ thuật trực tiếp:</h2>
+                <div className="mt-4 space-y-4 text-fluid-small text-muted-foreground">
                   <div>
                     <span className="font-semibold text-ink">Hotline CSKH:</span>
-                    <p className="mt-0.5 text-sm font-bold text-primary">{CONTACT.hotline}</p>
+                    <p className="mt-0.5 text-fluid-small font-bold text-primary">{CONTACT.hotline}</p>
                   </div>
                   <div>
                     <span className="font-semibold text-ink">Email tiếp nhận hồ sơ:</span>

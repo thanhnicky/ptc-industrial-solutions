@@ -47,10 +47,10 @@ function Page() {
           <Breadcrumbs items={[{ name: "Tải Catalogue", item: "/tai-catalogue" }]} />
 
           <div className="space-y-4">
-            <h1 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            <h1 className="text-fluid-h3 font-bold tracking-tight text-ink sm:text-fluid-h2">
               Tài liệu kỹ thuật và Catalogue sản phẩm PTC Switchboard
             </h1>
-            <p className="text-base leading-relaxed text-muted-foreground">
+            <p className="text-fluid-body leading-relaxed text-muted-foreground">
               Bộ tài liệu cung cấp đầy đủ thông số kích thước, bảng chọn dung sai, tiêu chuẩn Form tủ theo IEC 61439 và bảng tải trọng thang máng cáp giúp kỹ sư tư vấn thiết kế MEP dễ dàng bóc tách và đưa vào hồ sơ mời thầu.
             </p>
           </div>
@@ -68,11 +68,11 @@ function Page() {
           <div className="grid gap-10 lg:grid-cols-[1fr_1.15fr] lg:items-start">
             <div className="space-y-6">
               <div className="rounded-lg border border-primary/20 bg-primary/[0.03] p-6">
-                <h2 className="flex items-center gap-2 text-base font-bold text-ink">
+                <h2 className="flex items-center gap-2 text-fluid-body font-bold text-ink">
                   <Download className="size-5 text-primary" aria-hidden="true" />
                   Nhận Catalogue bản cập nhật mới nhất qua Zalo
                 </h2>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                <p className="mt-2 text-fluid-small leading-relaxed text-muted-foreground">
                   Do tài liệu dung lượng lớn và thường xuyên cập nhật theo tiêu chuẩn mới, quý khách vui lòng nhắn Zalo để được gửi trực tiếp file PDF chất lượng cao:
                 </p>
                 <div className="mt-4">

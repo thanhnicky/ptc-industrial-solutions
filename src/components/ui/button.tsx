@@ -5,7 +5,7 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-[14px] font-semibold cursor-pointer transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0",
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-fluid-small font-semibold cursor-pointer transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0",
   {
     variants: {
       variant: {
@@ -22,10 +22,10 @@ const buttonVariants = cva(
           "border border-steel-foreground/30 bg-transparent text-steel-foreground hover:bg-steel-foreground/10 hover:border-steel-foreground/50",
       },
       size: {
-        default: "h-10 px-5 text-[14px]",
-        sm: "h-9 px-3.5 text-[13px] font-medium",
-        lg: "h-11 px-6 text-[14px]",
-        xl: "h-12 min-h-[48px] md:h-[50px] px-7 text-[15px]",
+        default: "h-10 px-5 text-fluid-small",
+        sm: "h-9 px-3.5 text-fluid-small font-medium",
+        lg: "h-11 px-6 text-fluid-small",
+        xl: "h-12 min-h-[48px] md:h-[50px] px-7 text-fluid-ui",
         icon: "size-10",
       },
     },

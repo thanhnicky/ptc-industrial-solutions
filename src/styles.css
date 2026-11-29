@@ -256,6 +256,47 @@ body {
   font-feature-settings: "tnum" 1, "lnum" 1;
 }
 
+/* Fluid Typography Utilities */
+@utility text-fluid-overline {
+  font-size: var(--text-overline);
+}
+
+@utility text-fluid-label {
+  font-size: var(--text-label);
+}
+
+@utility text-fluid-small {
+  font-size: var(--text-small);
+}
+
+@utility text-fluid-ui {
+  font-size: var(--text-ui);
+}
+
+@utility text-fluid-body {
+  font-size: var(--text-body);
+}
+
+@utility text-fluid-lead {
+  font-size: var(--text-lead);
+}
+
+@utility text-fluid-h4 {
+  font-size: var(--text-h4);
+}
+
+@utility text-fluid-h3 {
+  font-size: var(--text-h3);
+}
+
+@utility text-fluid-h2 {
+  font-size: var(--text-h2);
+}
+
+@utility text-fluid-h1 {
+  font-size: var(--text-h1);
+}
+
 @utility hairline-grid {
   background-image:
     linear-gradient(to right, color-mix(in oklab, var(--ink) 6%, transparent) 1px, transparent 1px),

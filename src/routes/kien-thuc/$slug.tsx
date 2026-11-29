@@ -129,7 +129,7 @@ function Page() {
           />
 
           {/* E-E-A-T Author Metadata */}
-          <div className="flex flex-wrap items-center justify-between gap-4 rounded-lg border border-border bg-card p-4 text-xs text-muted-foreground">
+          <div className="flex flex-wrap items-center justify-between gap-4 rounded-lg border border-border bg-card p-4 text-fluid-overline text-muted-foreground">
             <div className="flex flex-wrap items-center gap-4">
               <span className="flex items-center gap-1.5 font-medium text-ink">
                 <ShieldCheck className="size-4 text-primary" aria-hidden="true" />
@@ -150,10 +150,10 @@ function Page() {
 
           {/* GEO/AIO Direct Answer (40-70 words) */}
           <div className="space-y-4">
-            <h1 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+            <h1 className="text-fluid-h3 font-bold tracking-tight text-ink sm:text-fluid-h2">
               {article.title}
             </h1>
-            <div className="rounded-r-lg border-l-4 border-primary bg-muted/40 p-4 text-sm leading-relaxed text-ink">
+            <div className="rounded-r-lg border-l-4 border-primary bg-muted/40 p-4 text-fluid-small leading-relaxed text-ink">
               <strong className="block font-semibold text-primary">Câu trả lời cốt lõi:</strong>
               <p className="mt-1">{article.quickAnswer}</p>
             </div>
@@ -171,7 +171,7 @@ function Page() {
                 className="h-auto w-full"
               />
               {article.cover.caption && (
-                <figcaption className="border-t border-border px-4 py-2 text-xs text-muted-foreground">
+                <figcaption className="border-t border-border px-4 py-2 text-fluid-overline text-muted-foreground">
                   {article.cover.caption}
                 </figcaption>
               )}
@@ -186,8 +186,8 @@ function Page() {
           {/* Mid-article CTA — capture lead trước khi reader rời đi */}
           <div className="not-prose flex flex-col gap-3 rounded-lg border border-primary/20 bg-primary/[0.03] p-4 sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <p className="text-sm font-semibold text-ink">Cần áp dụng vào dự án cụ thể?</p>
-              <p className="mt-0.5 text-xs text-muted-foreground">Gửi SLD/BOQ qua Zalo — Kỹ sư PTC phản hồi trong thời gian sớm nhất.</p>
+              <p className="text-fluid-small font-semibold text-ink">Cần áp dụng vào dự án cụ thể?</p>
+              <p className="mt-0.5 text-fluid-overline text-muted-foreground">Gửi SLD/BOQ qua Zalo — Kỹ sư PTC phản hồi trong thời gian sớm nhất.</p>
             </div>
             <ZaloButton size="sm" location={`mid-article-${article.slug}`} label="Nhắn Zalo kỹ thuật" />
           </div>
@@ -196,7 +196,7 @@ function Page() {
           <div className="prose prose-neutral max-w-none space-y-8">
             {article.body.map((section, idx) => (
               <div key={idx} className="space-y-4">
-                <h2 className="text-xl font-bold tracking-tight text-ink">{section.heading}</h2>
+                <h2 className="text-fluid-h4 font-bold tracking-tight text-ink">{section.heading}</h2>
 
                 {section.paragraphs?.map((p, pi) => (
                   <p key={pi} dangerouslySetInnerHTML={{ __html: p }} />
@@ -220,7 +220,7 @@ function Page() {
 
                 {section.table && (
                   <div className="overflow-x-auto not-prose rounded-lg border border-border">
-                    <table className="w-full text-xs sm:text-sm">
+                    <table className="w-full text-fluid-overline sm:text-fluid-small">
                       <thead>
                         <tr className="border-b border-border bg-secondary/50">
                           {section.table.headers.map((h, hi) => (
@@ -252,19 +252,19 @@ function Page() {
                     }`}
                   >
                     {section.callout.title && (
-                      <p className="text-xs font-semibold tracking-wider uppercase text-ink">
+                      <p className="text-fluid-overline font-semibold tracking-wider uppercase text-ink">
                         {section.callout.title}
                       </p>
                     )}
-                    <p className="mt-1 text-sm leading-relaxed text-ink" dangerouslySetInnerHTML={{ __html: section.callout.text }} />
+                    <p className="mt-1 text-fluid-small leading-relaxed text-ink" dangerouslySetInnerHTML={{ __html: section.callout.text }} />
                   </div>
                 )}
               </div>
             ))}
 
             <div className="rounded-lg border border-border/80 bg-muted/30 p-5 not-prose">
-              <h3 className="text-xs font-semibold tracking-wider text-muted-foreground uppercase">Tuyên bố miễn trừ trách nhiệm kỹ thuật (Disclaimer)</h3>
-              <p className="mt-1.5 text-sm text-muted-foreground leading-relaxed">
+              <h3 className="text-fluid-overline font-semibold tracking-wider text-muted-foreground uppercase">Tuyên bố miễn trừ trách nhiệm kỹ thuật (Disclaimer)</h3>
+              <p className="mt-1.5 text-fluid-small text-muted-foreground leading-relaxed">
                 Các thông tin và hướng dẫn kỹ thuật trong bài viết được biên soạn nhằm mục đích tham khảo chung dựa trên các tiêu chuẩn hiện hành. Đối với từng dự án cụ thể, kỹ sư thiết kế cần đối chiếu với điều kiện thực tế của lưới điện và yêu cầu riêng của chủ đầu tư.
               </p>
             </div>
@@ -302,8 +302,8 @@ function Page() {
             <div className="mt-4 space-y-4">
               {faqs.map((faq, idx) => (
                 <div key={idx} className="rounded-lg border border-border bg-card p-5">
-                  <h3 className="text-sm font-semibold text-ink">{faq.question}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{faq.answer}</p>
+                  <h3 className="text-fluid-small font-semibold text-ink">{faq.question}</h3>
+                  <p className="mt-2 text-fluid-small leading-relaxed text-muted-foreground">{faq.answer}</p>
                 </div>
               ))}
             </div>
@@ -311,16 +311,16 @@ function Page() {
 
           {/* Về tác giả — E-E-A-T */}
           <div className="flex flex-col gap-4 rounded-lg border border-border bg-card p-6 sm:flex-row sm:items-start">
-            <span className="grid size-12 shrink-0 place-items-center rounded bg-primary font-mono text-sm font-bold text-primary-foreground" aria-hidden="true">
+            <span className="grid size-12 shrink-0 place-items-center rounded bg-primary font-mono text-fluid-small font-bold text-primary-foreground" aria-hidden="true">
               PTC
             </span>
             <div>
               <p className="eyebrow text-primary">Về tác giả</p>
-              <h3 className="mt-1.5 text-base font-bold text-ink">{article.author}</h3>
-              <p className="text-xs font-semibold tracking-wider text-muted-foreground uppercase">
+              <h3 className="mt-1.5 text-fluid-body font-bold text-ink">{article.author}</h3>
+              <p className="text-fluid-overline font-semibold tracking-wider text-muted-foreground uppercase">
                 Đội ngũ kỹ sư PTC Switchboard
               </p>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+              <p className="mt-2 text-fluid-small leading-relaxed text-muted-foreground">
                 Đội ngũ kỹ sư PTC kế thừa hơn 10 năm kinh nghiệm cơ điện &amp; năng lượng của đội ngũ
                 tiền thân Powertech — trực tiếp thiết kế, chọn thiết bị, lắp ráp và Routine Test tủ
                 điện hạ thế theo IEC 61439-1/2 tại nhà máy ~ 3.000 m² ở TP.HCM. Xem thêm về{" "}
