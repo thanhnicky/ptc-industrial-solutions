@@ -60,7 +60,7 @@ function Page() {
         image={IMAGES.warehouse}
       >
         <ZaloButton size="lg" location="hero-bao-hanh" />
-        <CallButton size="lg" location="hero-bao-hanh" variant="brand" />
+        <CallButton variant="outlineLight" />
       </PageHero>
 
       <Section>

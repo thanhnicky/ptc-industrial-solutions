@@ -9,7 +9,7 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: "bg-primary text-primary-foreground shadow-xs hover:brightness-110 font-semibold",
+        default: "bg-primary text-primary-foreground shadow-sm hover:bg-primary/90 transition-all font-semibold",
         destructive: "bg-destructive text-destructive-foreground shadow-xs hover:bg-destructive/90",
         outline:
           "border border-border bg-card text-ink shadow-2xs hover:bg-secondary hover:text-primary hover:border-primary/50 font-medium",
@@ -18,7 +18,6 @@ const buttonVariants = cva(
         link: "text-primary underline-offset-4 hover:underline font-semibold",
         zalo: "bg-zalo text-zalo-foreground shadow-xs hover:brightness-110 font-semibold active:brightness-95",
         steel: "bg-steel text-steel-foreground hover:bg-steel/90 shadow-xs",
-        brand: "bg-brand text-brand-foreground shadow-xs hover:brightness-110 font-semibold active:brightness-95",
         outlineLight:
           "border border-steel-foreground/30 bg-transparent text-steel-foreground hover:bg-steel-foreground/10 hover:border-steel-foreground/50",
       },

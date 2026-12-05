@@ -116,7 +116,7 @@ function Page() {
         image={IMAGES.switchboard}
       >
         <ZaloButton size="lg" location={`hero-article-${article.slug}`} label="Nhắn Zalo trao đổi với Kỹ sư" />
-        <CallButton size="lg" location={`hero-article-${article.slug}`} variant="brand" />
+        <CallButton variant="outlineLight" />
       </PageHero>
 
       <Section>

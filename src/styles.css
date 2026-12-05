@@ -39,8 +39,6 @@
   --color-steel: var(--steel);
   --color-steel-foreground: var(--steel-foreground);
   --color-ink: var(--ink);
-  --color-brand: var(--brand);
-  --color-brand-foreground: var(--brand-foreground);
   --font-sans: var(--font-body);
   --font-heading: var(--font-heading);
   --font-display: var(--font-heading);
@@ -106,8 +104,6 @@
     --zalo-foreground: oklch(0.99 0.002 250);
     --steel: oklch(0.15 0.035 255);
     --steel-foreground: oklch(0.985 0.005 240);
-    --brand: oklch(0.62 0.18 55);
-    --brand-foreground: oklch(0.99 0.002 250);
 }
 
 .dark {
@@ -132,8 +128,6 @@
   --ring: oklch(0.551 0.027 264.364);
   --steel: oklch(0.14 0.02 250);
   --steel-foreground: oklch(0.97 0.004 106);
-  --brand: oklch(0.68 0.2 55);
-  --brand-foreground: oklch(0.15 0.02 250);
 }
 
 @layer base {

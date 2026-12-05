@@ -42,7 +42,7 @@ function Page() {
         image={IMAGES.hero}
       >
         <ZaloButton size="lg" location="hero-gioi-thieu" />
-        <CallButton size="lg" location="hero-gioi-thieu" variant="brand" />
+        <CallButton variant="outlineLight" />
       </PageHero>
 
       <Section>
