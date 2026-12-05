@@ -2,7 +2,6 @@ import type { ReactNode } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Phone } from "lucide-react";
 import { LeadForm } from "@/components/site/LeadForm";
-import { ZaloButton } from "@/components/site/ZaloButton";
 import { IMAGES } from "@/components/site/images";
 import {
   AUDIENCES,
@@ -109,7 +108,6 @@ function Index() {
               hoặc BOQ – nhận báo giá kỹ thuật nhanh chóng từ chuyên gia PTC.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3.5">
-              <ZaloButton size="xl" label="Nhắn Zalo gửi bản vẽ" location="hero" className="w-full sm:w-auto" />
               <Button asChild variant="brand" size="xl" className="w-full sm:w-auto">
                 <a href="#bao-gia">
                   Yêu cầu báo giá kỹ thuật <ArrowRight aria-hidden="true" />
@@ -248,11 +246,6 @@ function Index() {
                     ))}
                   </ul>
                   <div className="mt-8 flex flex-wrap gap-3.5">
-                    <ZaloButton
-                      size="lg"
-                      label={i === 0 ? "Nhắn Zalo gửi bản vẽ" : "Gửi BOQ để PTC bóc tách"}
-                      location={`product-${p.index}`}
-                    />
                     <Button asChild variant="brand" size="lg">
                       <Link to={p.to}>
                         Xem thông số kỹ thuật <ArrowUpRight aria-hidden="true" />
@@ -567,7 +560,6 @@ function Index() {
                 Từ bản vẽ và BOQ đến báo giá kỹ thuật chi tiết
               </h2>
             </div>
-            <ZaloButton label="Nhắn Zalo gửi bản vẽ" size="lg" location="process" />
           </div>
 
           <ol className="mt-12 grid rounded-lg border border-border overflow-hidden bg-card shadow-2xs sm:grid-cols-2 lg:grid-cols-4">
@@ -593,7 +585,6 @@ function Index() {
               </h2>
             </div>
             <div className="flex flex-wrap gap-3.5">
-              <ZaloButton label="Gửi BOQ để PTC bóc tách" location="projects" />
               <Button asChild variant="brand">
                 <Link to="/du-an">
                   Xem thêm dự án <ArrowRight aria-hidden="true" />
@@ -735,7 +726,6 @@ function Index() {
               bóc tách, báo giá và tiến độ phù hợp với dự án.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
-              <ZaloButton size="xl" label="Nhắn Zalo gửi bản vẽ" location="final-cta" />
               <a
                 href={`tel:${CONTACT.hotlineRaw}`}
                 className="inline-flex items-center gap-2 text-fluid-small font-medium text-steel-foreground/75 transition-colors hover:text-white tech-value"

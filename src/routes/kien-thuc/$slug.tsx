@@ -115,7 +115,6 @@ function Page() {
         subtitle={`Chuyên mục: ${article.category} · Biên soạn bởi ${article.author}`}
         image={IMAGES.switchboard}
       >
-        <ZaloButton size="lg" location={`hero-article-${article.slug}`} label="Nhắn Zalo trao đổi với Kỹ sư" />
         <CallButton variant="outlineLight" />
       </PageHero>
 
@@ -189,7 +188,6 @@ function Page() {
               <p className="text-fluid-small font-semibold text-ink">Cần áp dụng vào dự án cụ thể?</p>
               <p className="mt-0.5 text-fluid-overline text-muted-foreground">Gửi SLD/BOQ qua Zalo — Kỹ sư PTC phản hồi trong thời gian sớm nhất.</p>
             </div>
-            <ZaloButton size="sm" location={`mid-article-${article.slug}`} label="Nhắn Zalo kỹ thuật" />
           </div>
 
           {/* Nội dung chuyên sâu — render động từ article.body */}

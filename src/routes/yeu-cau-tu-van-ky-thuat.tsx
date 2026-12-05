@@ -40,7 +40,6 @@ function Page() {
         subtitle="Đội ngũ kỹ sư PTC sẵn sàng làm việc với đội MEP của bạn để làm rõ bài toán kỹ thuật từ giai đoạn thiết kế cơ sở."
         image={IMAGES.plant}
       >
-        <ZaloButton size="lg" location="hero-tu-van" label="Nhắn Zalo gặp Kỹ sư PTC" />
         <CallButton variant="outlineLight" />
       </PageHero>
 
@@ -86,7 +85,6 @@ function Page() {
                   </div>
                 </div>
                 <div className="mt-6 border-t border-border pt-4">
-                  <ZaloButton size="default" location="tu-van-sidebar" label="Nhắn Zalo trao đổi trực tiếp" />
                 </div>
               </div>
             </div>

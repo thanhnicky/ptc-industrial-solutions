@@ -59,7 +59,6 @@ function Page() {
         subtitle="Hỗ trợ dài hạn trong suốt vòng đời dự án: phản hồi kỹ thuật nhanh, hỗ trợ hiện trường theo phạm vi hợp đồng, bàn giao đầy đủ hồ sơ nghiệm thu."
         image={IMAGES.warehouse}
       >
-        <ZaloButton size="lg" location="hero-bao-hanh" />
         <CallButton variant="outlineLight" />
       </PageHero>
 

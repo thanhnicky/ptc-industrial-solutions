@@ -260,7 +260,6 @@ function Page() {
         subtitle={solution.heroSubtitle}
         image={IMAGES.plant}
       >
-        <ZaloButton size="lg" location={`hero-solution-${slug}`} label="Nhắn Zalo tư vấn giải pháp" />
         <CallButton variant="outlineLight" />
       </PageHero>
 

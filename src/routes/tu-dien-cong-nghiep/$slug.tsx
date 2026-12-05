@@ -101,7 +101,6 @@ function Page() {
         subtitle={`${product.shortDesc} Thiết kế và thử nghiệm tại nhà máy ~ 3.000 m² của PTC theo tiêu chuẩn IEC 61439-1 & 2 và ISO 9001:2015.`}
         image={IMAGES.switchboard}
       >
-        <ZaloButton size="lg" location={`hero-${product.slug}`} label="Nhắn Zalo gửi bản vẽ báo giá" />
         <CallButton variant="outlineLight" />
       </PageHero>
 
@@ -159,7 +158,6 @@ function Page() {
                 <p className="text-fluid-small font-semibold text-ink">Cần shop drawing 2D/3D cho dự án?</p>
                 <p className="mt-0.5 text-fluid-overline text-muted-foreground">Gửi SLD qua Zalo — PTC phát hành shop drawing theo tiến độ thống nhất.</p>
               </div>
-              <ZaloButton size="sm" location={`shop-drawing-${product.slug}`} label="Yêu cầu shop drawing" />
             </div>
           </div>
 

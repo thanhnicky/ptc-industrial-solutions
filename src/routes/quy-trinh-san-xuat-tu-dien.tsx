@@ -59,7 +59,6 @@ function Page() {
         subtitle="7 bước khép kín từ thiết kế kỹ thuật, gia công cơ khí CNC, sơn tĩnh điện đến Routine Test 100% theo IEC 61439-2 và ISO 9001:2015 tại nhà máy PTC."
         image="/images/nha-may/khu-vuc-gia-cong-nha-may-ptc.webp"
       >
-        <ZaloButton size="lg" location="hero-quy-trinh" />
         <CallButton variant="outlineLight" />
       </PageHero>
 

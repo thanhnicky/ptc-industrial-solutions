@@ -100,7 +100,6 @@ function Page() {
         subtitle={`${product.shortDesc} Gia công chính xác trên dây chuyền cơ khí CNC PTC, giao hàng cuốn chiếu đúng mốc tiến độ thi công MEP.`}
         image={IMAGES.cabletray}
       >
-        <ZaloButton size="lg" location={`hero-${product.slug}`} label="Nhắn Zalo gửi BOQ máng cáp" />
         <CallButton variant="outlineLight" />
       </PageHero>
 
@@ -158,7 +157,6 @@ function Page() {
                 <p className="text-fluid-small font-semibold text-ink">Cần bóc tách BOQ + shop drawing?</p>
                 <p className="mt-0.5 text-fluid-overline text-muted-foreground">Gửi BOQ tuyến cáp qua Zalo — PTC bóc tách phụ kiện và gửi báo giá.</p>
               </div>
-              <ZaloButton size="sm" location={`shop-drawing-${product.slug}`} label="Yêu cầu bóc tách BOQ" />
             </div>
           </div>
 

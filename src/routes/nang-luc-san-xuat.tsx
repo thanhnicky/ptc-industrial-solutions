@@ -110,7 +110,6 @@ function Page() {
         subtitle={`Nhà máy PTC tại ${CONTACT.factory} – khép kín từ gia công cơ khí, sơn tĩnh điện đến lắp ráp và thử nghiệm.`}
         image={IMAGES.hero}
       >
-        <ZaloButton size="lg" location="hero-nang-luc" label="Đặt lịch tham quan xưởng" />
         <CallButton variant="outlineLight" />
       </PageHero>
 

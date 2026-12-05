@@ -60,7 +60,6 @@ function Page() {
         subtitle="Sản xuất theo kích thước và lớp phủ bề mặt của từng dự án: mạ kẽm nhúng nóng, mạ kẽm điện phân, sơn tĩnh điện hoặc inox 304."
         image={IMAGES.cabletray}
       >
-        <ZaloButton size="lg" location="hero-tmc" />
         <CallButton variant="outlineLight" />
       </PageHero>
 
