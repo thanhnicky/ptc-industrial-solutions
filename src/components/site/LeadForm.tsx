@@ -216,7 +216,7 @@ export function LeadForm({
           <Textarea id="note" name="note" rows={4} placeholder="Ví dụ: 1 tủ MSB 3200A Form 3b thiết bị Schneider, 300m máng cáp 400x100 mạ kẽm nhúng nóng – cần giao đợt 1 trong 4 tuần tại KCN VSIP." />
         </div>
         <div className="sm:col-span-2">
-          <Button type="submit" variant="default" size="xl" disabled={loading} className="w-full sm:w-auto">
+          <Button type="submit" variant="brand" size="xl" disabled={loading} className="w-full sm:w-auto">
             {loading ? "Đang gửi yêu cầu…" : "Gửi yêu cầu kỹ thuật & Báo giá"}
           </Button>
         </div>
