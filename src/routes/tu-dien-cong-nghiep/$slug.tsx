@@ -102,7 +102,7 @@ function Page() {
         image={IMAGES.switchboard}
       >
         <ZaloButton size="lg" location={`hero-${product.slug}`} label="Nhắn Zalo gửi bản vẽ báo giá" />
-        <CallButton size="lg" location={`hero-${product.slug}`} variant="outlineLight" />
+        <CallButton size="lg" location={`hero-${product.slug}`} variant="brand" />
       </PageHero>
 
       <Section>

@@ -261,7 +261,7 @@ function Page() {
         image={IMAGES.plant}
       >
         <ZaloButton size="lg" location={`hero-solution-${slug}`} label="Nhắn Zalo tư vấn giải pháp" />
-        <CallButton size="lg" location={`hero-solution-${slug}`} variant="outlineLight" />
+        <CallButton size="lg" location={`hero-solution-${slug}`} variant="brand" />
       </PageHero>
 
       <Section>

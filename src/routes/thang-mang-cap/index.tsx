@@ -61,7 +61,7 @@ function Page() {
         image={IMAGES.cabletray}
       >
         <ZaloButton size="lg" location="hero-tmc" />
-        <CallButton size="lg" location="hero-tmc" variant="outlineLight" />
+        <CallButton size="lg" location="hero-tmc" variant="brand" />
       </PageHero>
 
       <Section>

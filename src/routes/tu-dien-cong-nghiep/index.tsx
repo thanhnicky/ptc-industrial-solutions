@@ -74,7 +74,7 @@ function Page() {
         image={IMAGES.switchboard}
       >
         <ZaloButton size="lg" location="hero-tu-dien" />
-        <CallButton size="lg" location="hero-tu-dien" variant="outlineLight" />
+        <CallButton size="lg" location="hero-tu-dien" variant="brand" />
       </PageHero>
 
       <Section>

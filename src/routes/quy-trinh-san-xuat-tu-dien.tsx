@@ -60,7 +60,7 @@ function Page() {
         image="/images/nha-may/khu-vuc-gia-cong-nha-may-ptc.webp"
       >
         <ZaloButton size="lg" location="hero-quy-trinh" />
-        <CallButton size="lg" location="hero-quy-trinh" variant="outlineLight" />
+        <CallButton size="lg" location="hero-quy-trinh" variant="brand" />
       </PageHero>
 
       <Section>

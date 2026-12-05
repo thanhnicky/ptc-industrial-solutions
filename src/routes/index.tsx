@@ -110,7 +110,7 @@ function Index() {
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3.5">
               <ZaloButton size="xl" label="Nhắn Zalo gửi bản vẽ" location="hero" className="w-full sm:w-auto" />
-              <Button asChild variant="outline" size="xl" className="w-full sm:w-auto">
+              <Button asChild variant="brand" size="xl" className="w-full sm:w-auto">
                 <a href="#bao-gia">
                   Yêu cầu báo giá kỹ thuật <ArrowRight aria-hidden="true" />
                 </a>
@@ -253,7 +253,7 @@ function Index() {
                       label={i === 0 ? "Nhắn Zalo gửi bản vẽ" : "Gửi BOQ để PTC bóc tách"}
                       location={`product-${p.index}`}
                     />
-                    <Button asChild variant="outline" size="lg">
+                    <Button asChild variant="brand" size="lg">
                       <Link to={p.to}>
                         Xem thông số kỹ thuật <ArrowUpRight aria-hidden="true" />
                       </Link>
@@ -312,7 +312,7 @@ function Index() {
               ))}
             </div>
             <div className="mt-8">
-              <Button asChild variant="default" className="bg-primary text-primary-foreground hover:bg-primary/90">
+              <Button asChild variant="brand" className="bg-brand text-brand-foreground hover:brightness-110">
                 <Link to="/giai-phap/gia-cong-theo-ban-ve-va-boq">
                   Xem dịch vụ gia công OEM <ArrowRight aria-hidden="true" className="ml-2 size-4" />
                 </Link>
@@ -594,7 +594,7 @@ function Index() {
             </div>
             <div className="flex flex-wrap gap-3.5">
               <ZaloButton label="Gửi BOQ để PTC bóc tách" location="projects" />
-              <Button asChild variant="outline">
+              <Button asChild variant="brand">
                 <Link to="/du-an">
                   Xem thêm dự án <ArrowRight aria-hidden="true" />
                 </Link>
@@ -684,7 +684,7 @@ function Index() {
               <h2 className="mt-4 max-w-sm text-fluid-h3 font-bold leading-snug md:text-fluid-h2 tracking-tight">
                 Mỗi tủ xuất xưởng đều có hồ sơ đi kèm
               </h2>
-              <Button asChild variant="outline" className="mt-8">
+              <Button asChild variant="brand" className="mt-8">
                 <Link to="/tieu-chuan-chat-luong">
                   Xem hệ thống kiểm soát chất lượng <ArrowUpRight aria-hidden="true" />
                 </Link>

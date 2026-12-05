@@ -33,7 +33,7 @@ export function CallButton({
 }: {
   size?: "default" | "sm" | "lg" | "xl";
   location: string;
-  variant?: "outline" | "outlineLight" | "secondary";
+  variant?: "outline" | "outlineLight" | "secondary" | "brand";
 }) {
   return (
     <Button asChild variant={variant} size={size}>

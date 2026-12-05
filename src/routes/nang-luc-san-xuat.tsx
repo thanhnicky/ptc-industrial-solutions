@@ -111,7 +111,7 @@ function Page() {
         image={IMAGES.hero}
       >
         <ZaloButton size="lg" location="hero-nang-luc" label="Đặt lịch tham quan xưởng" />
-        <CallButton size="lg" location="hero-nang-luc" variant="outlineLight" />
+        <CallButton size="lg" location="hero-nang-luc" variant="brand" />
       </PageHero>
 
       <Section>

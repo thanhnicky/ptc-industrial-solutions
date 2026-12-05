@@ -101,7 +101,7 @@ function Page() {
         image={IMAGES.cabletray}
       >
         <ZaloButton size="lg" location={`hero-${product.slug}`} label="Nhắn Zalo gửi BOQ máng cáp" />
-        <CallButton size="lg" location={`hero-${product.slug}`} variant="outlineLight" />
+        <CallButton size="lg" location={`hero-${product.slug}`} variant="brand" />
       </PageHero>
 
       <Section>
