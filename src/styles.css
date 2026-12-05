@@ -41,6 +41,8 @@
   --color-ink: var(--ink);
   --color-brand-red: var(--brand-red);
   --color-brand-green: var(--brand-green);
+  --color-brand-red-foreground: oklch(0.99 0.002 250);
+  --color-brand-green-foreground: oklch(0.99 0.002 250);
   --font-sans: var(--font-body);
   --font-heading: var(--font-heading);
   --font-display: var(--font-heading);
