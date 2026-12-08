@@ -12,7 +12,7 @@ type Props = {
 
 export function ZaloButton({ label = "Nhắn Zalo gửi bản vẽ", size = "default", location, className }: Props) {
   return (
-    <Button asChild variant="zalo" size={size} className={className}>
+    <Button asChild variant="default" size={size} className={className}>
       <a
         href={CONTACT.zalo}
         target="_blank"

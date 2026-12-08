@@ -108,7 +108,7 @@ function Index() {
               hoặc BOQ – nhận báo giá kỹ thuật nhanh chóng từ chuyên gia PTC.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3.5">
-              <Button asChild variant="brand" size="xl" className="w-full sm:w-auto">
+              <Button asChild variant="default" size="xl" className="w-full sm:w-auto">
                 <a href="#bao-gia">
                   Yêu cầu báo giá kỹ thuật <ArrowRight aria-hidden="true" />
                 </a>
@@ -246,7 +246,7 @@ function Index() {
                     ))}
                   </ul>
                   <div className="mt-8 flex flex-wrap gap-3.5">
-                    <Button asChild variant="brand" size="lg">
+                    <Button asChild variant="default" size="lg">
                       <Link to={p.to}>
                         Xem thông số kỹ thuật <ArrowUpRight aria-hidden="true" />
                       </Link>
@@ -305,7 +305,7 @@ function Index() {
               ))}
             </div>
             <div className="mt-8">
-              <Button asChild variant="brand">
+              <Button asChild variant="default">
                 <Link to="/giai-phap/gia-cong-theo-ban-ve-va-boq">
                   Xem dịch vụ gia công OEM <ArrowRight aria-hidden="true" className="ml-2 size-4" />
                 </Link>
@@ -585,7 +585,7 @@ function Index() {
               </h2>
             </div>
             <div className="flex flex-wrap gap-3.5">
-              <Button asChild variant="brand">
+              <Button asChild variant="default">
                 <Link to="/du-an">
                   Xem thêm dự án <ArrowRight aria-hidden="true" />
                 </Link>
@@ -675,7 +675,7 @@ function Index() {
               <h2 className="mt-4 max-w-sm text-fluid-h3 font-bold leading-snug md:text-fluid-h2 tracking-tight">
                 Mỗi tủ xuất xưởng đều có hồ sơ đi kèm
               </h2>
-              <Button asChild variant="brand" className="mt-8">
+              <Button asChild variant="default" className="mt-8">
                 <Link to="/tieu-chuan-chat-luong">
                   Xem hệ thống kiểm soát chất lượng <ArrowUpRight aria-hidden="true" />
                 </Link>
