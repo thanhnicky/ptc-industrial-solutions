@@ -73,9 +73,9 @@ const FACTORY_IMAGES = [
     caption: "Khách hàng tham quan xưởng sản xuất - Đánh giá quy trình lắp ráp và kiểm soát chất lượng"
   },
   {
-    src: "/images/nha-may/vo-tu-dien-dang-lap-rap-nha-may-ptc.webp",
-    alt: "Vỏ tủ điện đang lắp ráp tại nhà máy PTC",
-    caption: "Vỏ tủ điện - Gia công tôn thép 1.2-2.0mm, sơn tĩnh điện RAL 7032/7035"
+    src: "/images/nha-may/khu-vuc-gia-cong-nha-may-ptc.webp",
+    alt: "Khu vực gia công cơ khí CNC tại nhà máy PTC",
+    caption: "Khu vực gia công CNC - Cắt laser, đột lỗ, chấn thủy lực với độ chính xác cao"
   },
   {
     src: "/images/nha-may/nha-may-tu-dien-ptc-cong-chinh.webp",
@@ -83,14 +83,14 @@ const FACTORY_IMAGES = [
     caption: "Nhà máy sản xuất tủ điện PTC - Diện tích ~3.000 m² tại Linh Xuân, TP.HCM"
   },
   {
-    src: "/images/nha-may/khu-vuc-gia-cong-nha-may-ptc.webp",
-    alt: "Khu vực gia công cơ khí CNC tại nhà máy PTC",
-    caption: "Khu vực gia công CNC - Cắt laser, đột lỗ, chấn thủy lực với độ chính xác cao"
-  },
-  {
     src: "/images/nha-may/vo-tu-dien-dang-lap-rap-nha-may-ptc.webp",
     alt: "Vỏ tủ điện đang lắp ráp tại nhà máy PTC",
     caption: "Vỏ tủ điện - Gia công tôn thép 1.2-2.0mm, sơn tĩnh điện RAL 7032/7035"
+  },
+  {
+    src: "/images/nha-may/khach-hang-tham-quan-xuong-san-xuat-ptc.webp",
+    alt: "Khách hàng tham quan xưởng sản xuất tại nhà máy PTC",
+    caption: "Khách hàng tham quan xưởng sản xuất - Đánh giá quy trình lắp ráp và kiểm soát chất lượng"
   },
 ];
 
