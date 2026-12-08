@@ -88,9 +88,9 @@ const FACTORY_IMAGES = [
     caption: "Khu vực gia công CNC - Cắt laser, đột lỗ, chấn thủy lực với độ chính xác cao"
   },
   {
-    src: "/images/nha-may/detail-qc.webp",
-    alt: "Kỹ sư PTC thực hiện Routine Test cho tủ điện hạ thế",
-    caption: "Routine Test - Kiểm tra cách điện, độ bền điện môi, chức năng điều khiển theo IEC 61439"
+    src: "/images/nha-may/vo-tu-dien-dang-lap-rap-nha-may-ptc.webp",
+    alt: "Vỏ tủ điện đang lắp ráp tại nhà máy PTC",
+    caption: "Vỏ tủ điện - Gia công tôn thép 1.2-2.0mm, sơn tĩnh điện RAL 7032/7035"
   },
 ];
 
