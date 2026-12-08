@@ -115,7 +115,7 @@ function Page() {
         subtitle={`Chuyên mục: ${article.category} · Biên soạn bởi ${article.author}`}
         image={IMAGES.switchboard}
       >
-        <CallButton variant="outlineLight" />
+        <CallButton variant="outlineLight" location="hero" />
       </PageHero>
 
       <Section>

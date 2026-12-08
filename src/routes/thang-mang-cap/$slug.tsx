@@ -100,7 +100,7 @@ function Page() {
         subtitle={`${product.shortDesc} Gia công chính xác trên dây chuyền cơ khí CNC PTC, giao hàng cuốn chiếu đúng mốc tiến độ thi công MEP.`}
         image={IMAGES.cabletray}
       >
-        <CallButton variant="outlineLight" />
+        <CallButton variant="outlineLight" location="hero" />
       </PageHero>
 
       <Section>

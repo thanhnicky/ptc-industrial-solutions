@@ -73,7 +73,7 @@ function Page() {
         subtitle="Thiết kế, sản xuất và thử nghiệm tủ bảng điện hạ thế theo IEC 61439-1&2 và TCVN 7994-1:2009 cho nhà máy, khu công nghiệp, tòa nhà và dự án điện mặt trời."
         image={IMAGES.switchboard}
       >
-        <CallButton variant="outlineLight" />
+        <CallButton variant="outlineLight" location="hero-tu-dien" />
       </PageHero>
 
       <Section>

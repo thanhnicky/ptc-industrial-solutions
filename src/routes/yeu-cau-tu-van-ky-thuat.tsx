@@ -40,7 +40,7 @@ function Page() {
         subtitle="Đội ngũ kỹ sư PTC sẵn sàng làm việc với đội MEP của bạn để làm rõ bài toán kỹ thuật từ giai đoạn thiết kế cơ sở."
         image={IMAGES.plant}
       >
-        <CallButton variant="outlineLight" />
+        <CallButton variant="outlineLight" location="hero" />
       </PageHero>
 
       <Section>
