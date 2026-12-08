@@ -37,7 +37,7 @@ function Page() {
         subtitle="Gọi hotline hoặc nhắn Zalo để được kỹ sư PTC tư vấn ngay. Yêu cầu báo giá gửi qua form sẽ được phản hồi trong thời gian sớm nhất."
         image={IMAGES.warehouse}
       >
-        <CallButton variant="outlineLight" location="hero" />
+        <CallButton variant="default" location="hero" />
       </PageHero>
 
       <Section>

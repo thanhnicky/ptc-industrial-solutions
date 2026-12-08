@@ -260,7 +260,7 @@ function Page() {
         subtitle={solution.heroSubtitle}
         image={IMAGES.plant}
       >
-        <CallButton variant="outlineLight" location="hero" />
+        <CallButton variant="default" location="hero" />
       </PageHero>
 
       <Section>

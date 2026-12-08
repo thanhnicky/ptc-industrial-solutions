@@ -29,11 +29,11 @@ export function ZaloButton({ label = "Nhắn Zalo gửi bản vẽ", size = "def
 export function CallButton({
   size = "default",
   location,
-  variant = "outline",
+  variant = "default",
 }: {
   size?: "default" | "sm" | "lg" | "xl";
   location: string;
-  variant?: "outline" | "outlineLight" | "secondary";
+  variant?: "outline" | "outlineLight" | "secondary" | "default";
 }) {
   return (
     <Button asChild variant={variant} size={size}>

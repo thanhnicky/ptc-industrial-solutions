@@ -110,7 +110,7 @@ function Page() {
         subtitle={`Nhà máy PTC tại ${CONTACT.factory} – khép kín từ gia công cơ khí, sơn tĩnh điện đến lắp ráp và thử nghiệm.`}
         image={IMAGES.hero}
       >
-        <CallButton variant="outlineLight" location="hero" />
+        <CallButton variant="default" location="hero" />
       </PageHero>
 
       <Section>

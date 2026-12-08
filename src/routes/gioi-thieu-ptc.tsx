@@ -41,7 +41,7 @@ function Page() {
         subtitle="Nhà sản xuất tủ điện hạ thế và hệ thống thang máng cáp công nghiệp tại TP.HCM. Phục vụ tổng thầu M&E, chủ đầu tư nhà máy và đơn vị EPC."
         image={IMAGES.hero}
       >
-        <CallButton variant="outlineLight" location="hero" />
+        <CallButton variant="default" location="hero" />
       </PageHero>
 
       <Section>

@@ -101,7 +101,7 @@ function Page() {
         subtitle={`${product.shortDesc} Thiết kế và thử nghiệm tại nhà máy ~ 3.000 m² của PTC theo tiêu chuẩn IEC 61439-1 & 2 và ISO 9001:2015.`}
         image={IMAGES.switchboard}
       >
-        <CallButton variant="outlineLight" location="hero" />
+        <CallButton variant="default" location="hero" />
       </PageHero>
 
       <Section>
