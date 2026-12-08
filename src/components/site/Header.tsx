@@ -36,7 +36,7 @@ export function Header() {
             <Phone className="size-3.5 text-primary" aria-hidden="true" />
             <span>{CONTACT.hotline}</span>
           </a>
-          <ZaloButton label="Nhắn Zalo gửi bản vẽ" size="sm" location="header" className="hidden sm:inline-flex" />
+          <ZaloButton label="Nhắn Zalo gửi bản vẽ" size="sm" location="header" className="hidden sm:inline-flex bg-[#dc3127] text-white hover:bg-[#c02920]" />
           <button
             type="button"
             aria-label={open ? "Đóng menu" : "Mở menu"}
