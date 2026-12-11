@@ -23,6 +23,11 @@ import { Route as TaiCatalogueRouteImport } from './routes/tai-catalogue'
 import { Route as TieuChuanChatLuongRouteImport } from './routes/tieu-chuan-chat-luong'
 import { Route as YeuCauTuVanKyThuatRouteImport } from './routes/yeu-cau-tu-van-ky-thuat'
 import { Route as GiaiPhapSlugRouteImport } from './routes/giai-phap/$slug'
+import { Route as GiaiPhapTuDienChoDataCenterRouteImport } from './routes/giai-phap/tu-dien-cho-data-center'
+import { Route as GiaiPhapTuDienChoKcnThueXaySanRouteImport } from './routes/giai-phap/tu-dien-cho-kcn-thue-xay-san'
+import { Route as GiaiPhapTuDienNhaMayThucPhamDuocDienTuRouteImport } from './routes/giai-phap/tu-dien-nha-may-thuc-pham-duoc-dien-tu'
+import { Route as KhuVucNhaSanXuatTuDienTaiDongNaiRouteImport } from './routes/khu-vuc/nha-san-xuat-tu-dien-tai-dong-nai'
+import { Route as KhuVucNhaSanXuatTuDienTaiLongAnRouteImport } from './routes/khu-vuc/nha-san-xuat-tu-dien-tai-long-an'
 import { Route as KienThucIndexRouteImport } from './routes/kien-thuc/index'
 import { Route as KienThucSlugRouteImport } from './routes/kien-thuc/$slug'
 import { Route as KienThucBienBanRoutineTestTuDienMauRouteImport } from './routes/kien-thuc/bien-ban-routine-test-tu-dien-mau'
@@ -106,6 +111,36 @@ const GiaiPhapSlugRoute = GiaiPhapSlugRouteImport.update({
   path: '/giai-phap/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GiaiPhapTuDienChoDataCenterRoute =
+  GiaiPhapTuDienChoDataCenterRouteImport.update({
+    id: '/giai-phap/tu-dien-cho-data-center',
+    path: '/giai-phap/tu-dien-cho-data-center',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const GiaiPhapTuDienChoKcnThueXaySanRoute =
+  GiaiPhapTuDienChoKcnThueXaySanRouteImport.update({
+    id: '/giai-phap/tu-dien-cho-kcn-thue-xay-san',
+    path: '/giai-phap/tu-dien-cho-kcn-thue-xay-san',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const GiaiPhapTuDienNhaMayThucPhamDuocDienTuRoute =
+  GiaiPhapTuDienNhaMayThucPhamDuocDienTuRouteImport.update({
+    id: '/giai-phap/tu-dien-nha-may-thuc-pham-duoc-dien-tu',
+    path: '/giai-phap/tu-dien-nha-may-thuc-pham-duoc-dien-tu',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const KhuVucNhaSanXuatTuDienTaiDongNaiRoute =
+  KhuVucNhaSanXuatTuDienTaiDongNaiRouteImport.update({
+    id: '/khu-vuc/nha-san-xuat-tu-dien-tai-dong-nai',
+    path: '/khu-vuc/nha-san-xuat-tu-dien-tai-dong-nai',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const KhuVucNhaSanXuatTuDienTaiLongAnRoute =
+  KhuVucNhaSanXuatTuDienTaiLongAnRouteImport.update({
+    id: '/khu-vuc/nha-san-xuat-tu-dien-tai-long-an',
+    path: '/khu-vuc/nha-san-xuat-tu-dien-tai-long-an',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const KienThucIndexRoute = KienThucIndexRouteImport.update({
   id: '/kien-thuc/',
   path: '/kien-thuc/',
@@ -185,6 +220,11 @@ export interface FileRoutesByFullPath {
   '/tieu-chuan-chat-luong': typeof TieuChuanChatLuongRoute
   '/yeu-cau-tu-van-ky-thuat': typeof YeuCauTuVanKyThuatRoute
   '/giai-phap/$slug': typeof GiaiPhapSlugRoute
+  '/giai-phap/tu-dien-cho-data-center': typeof GiaiPhapTuDienChoDataCenterRoute
+  '/giai-phap/tu-dien-cho-kcn-thue-xay-san': typeof GiaiPhapTuDienChoKcnThueXaySanRoute
+  '/giai-phap/tu-dien-nha-may-thuc-pham-duoc-dien-tu': typeof GiaiPhapTuDienNhaMayThucPhamDuocDienTuRoute
+  '/khu-vuc/nha-san-xuat-tu-dien-tai-dong-nai': typeof KhuVucNhaSanXuatTuDienTaiDongNaiRoute
+  '/khu-vuc/nha-san-xuat-tu-dien-tai-long-an': typeof KhuVucNhaSanXuatTuDienTaiLongAnRoute
   '/kien-thuc/$slug': typeof KienThucSlugRoute
   '/kien-thuc/bien-ban-routine-test-tu-dien-mau': typeof KienThucBienBanRoutineTestTuDienMauRoute
   '/kien-thuc/mau-co-cq-tu-dien-ha-the': typeof KienThucMauCoCqTuDienHaTheRoute
@@ -213,6 +253,11 @@ export interface FileRoutesByTo {
   '/tieu-chuan-chat-luong': typeof TieuChuanChatLuongRoute
   '/yeu-cau-tu-van-ky-thuat': typeof YeuCauTuVanKyThuatRoute
   '/giai-phap/$slug': typeof GiaiPhapSlugRoute
+  '/giai-phap/tu-dien-cho-data-center': typeof GiaiPhapTuDienChoDataCenterRoute
+  '/giai-phap/tu-dien-cho-kcn-thue-xay-san': typeof GiaiPhapTuDienChoKcnThueXaySanRoute
+  '/giai-phap/tu-dien-nha-may-thuc-pham-duoc-dien-tu': typeof GiaiPhapTuDienNhaMayThucPhamDuocDienTuRoute
+  '/khu-vuc/nha-san-xuat-tu-dien-tai-dong-nai': typeof KhuVucNhaSanXuatTuDienTaiDongNaiRoute
+  '/khu-vuc/nha-san-xuat-tu-dien-tai-long-an': typeof KhuVucNhaSanXuatTuDienTaiLongAnRoute
   '/kien-thuc/$slug': typeof KienThucSlugRoute
   '/kien-thuc/bien-ban-routine-test-tu-dien-mau': typeof KienThucBienBanRoutineTestTuDienMauRoute
   '/kien-thuc/mau-co-cq-tu-dien-ha-the': typeof KienThucMauCoCqTuDienHaTheRoute
@@ -242,6 +287,11 @@ export interface FileRoutesById {
   '/tieu-chuan-chat-luong': typeof TieuChuanChatLuongRoute
   '/yeu-cau-tu-van-ky-thuat': typeof YeuCauTuVanKyThuatRoute
   '/giai-phap/$slug': typeof GiaiPhapSlugRoute
+  '/giai-phap/tu-dien-cho-data-center': typeof GiaiPhapTuDienChoDataCenterRoute
+  '/giai-phap/tu-dien-cho-kcn-thue-xay-san': typeof GiaiPhapTuDienChoKcnThueXaySanRoute
+  '/giai-phap/tu-dien-nha-may-thuc-pham-duoc-dien-tu': typeof GiaiPhapTuDienNhaMayThucPhamDuocDienTuRoute
+  '/khu-vuc/nha-san-xuat-tu-dien-tai-dong-nai': typeof KhuVucNhaSanXuatTuDienTaiDongNaiRoute
+  '/khu-vuc/nha-san-xuat-tu-dien-tai-long-an': typeof KhuVucNhaSanXuatTuDienTaiLongAnRoute
   '/kien-thuc/$slug': typeof KienThucSlugRoute
   '/kien-thuc/bien-ban-routine-test-tu-dien-mau': typeof KienThucBienBanRoutineTestTuDienMauRoute
   '/kien-thuc/mau-co-cq-tu-dien-ha-the': typeof KienThucMauCoCqTuDienHaTheRoute
@@ -272,6 +322,11 @@ export interface FileRouteTypes {
     | '/tieu-chuan-chat-luong'
     | '/yeu-cau-tu-van-ky-thuat'
     | '/giai-phap/$slug'
+    | '/giai-phap/tu-dien-cho-data-center'
+    | '/giai-phap/tu-dien-cho-kcn-thue-xay-san'
+    | '/giai-phap/tu-dien-nha-may-thuc-pham-duoc-dien-tu'
+    | '/khu-vuc/nha-san-xuat-tu-dien-tai-dong-nai'
+    | '/khu-vuc/nha-san-xuat-tu-dien-tai-long-an'
     | '/kien-thuc/$slug'
     | '/kien-thuc/bien-ban-routine-test-tu-dien-mau'
     | '/kien-thuc/mau-co-cq-tu-dien-ha-the'
@@ -300,6 +355,11 @@ export interface FileRouteTypes {
     | '/tieu-chuan-chat-luong'
     | '/yeu-cau-tu-van-ky-thuat'
     | '/giai-phap/$slug'
+    | '/giai-phap/tu-dien-cho-data-center'
+    | '/giai-phap/tu-dien-cho-kcn-thue-xay-san'
+    | '/giai-phap/tu-dien-nha-may-thuc-pham-duoc-dien-tu'
+    | '/khu-vuc/nha-san-xuat-tu-dien-tai-dong-nai'
+    | '/khu-vuc/nha-san-xuat-tu-dien-tai-long-an'
     | '/kien-thuc/$slug'
     | '/kien-thuc/bien-ban-routine-test-tu-dien-mau'
     | '/kien-thuc/mau-co-cq-tu-dien-ha-the'
@@ -328,6 +388,11 @@ export interface FileRouteTypes {
     | '/tieu-chuan-chat-luong'
     | '/yeu-cau-tu-van-ky-thuat'
     | '/giai-phap/$slug'
+    | '/giai-phap/tu-dien-cho-data-center'
+    | '/giai-phap/tu-dien-cho-kcn-thue-xay-san'
+    | '/giai-phap/tu-dien-nha-may-thuc-pham-duoc-dien-tu'
+    | '/khu-vuc/nha-san-xuat-tu-dien-tai-dong-nai'
+    | '/khu-vuc/nha-san-xuat-tu-dien-tai-long-an'
     | '/kien-thuc/$slug'
     | '/kien-thuc/bien-ban-routine-test-tu-dien-mau'
     | '/kien-thuc/mau-co-cq-tu-dien-ha-the'
@@ -357,6 +422,11 @@ export interface RootRouteChildren {
   TieuChuanChatLuongRoute: typeof TieuChuanChatLuongRoute
   YeuCauTuVanKyThuatRoute: typeof YeuCauTuVanKyThuatRoute
   GiaiPhapSlugRoute: typeof GiaiPhapSlugRoute
+  GiaiPhapTuDienChoDataCenterRoute: typeof GiaiPhapTuDienChoDataCenterRoute
+  GiaiPhapTuDienChoKcnThueXaySanRoute: typeof GiaiPhapTuDienChoKcnThueXaySanRoute
+  GiaiPhapTuDienNhaMayThucPhamDuocDienTuRoute: typeof GiaiPhapTuDienNhaMayThucPhamDuocDienTuRoute
+  KhuVucNhaSanXuatTuDienTaiDongNaiRoute: typeof KhuVucNhaSanXuatTuDienTaiDongNaiRoute
+  KhuVucNhaSanXuatTuDienTaiLongAnRoute: typeof KhuVucNhaSanXuatTuDienTaiLongAnRoute
   KienThucSlugRoute: typeof KienThucSlugRoute
   KienThucBienBanRoutineTestTuDienMauRoute: typeof KienThucBienBanRoutineTestTuDienMauRoute
   KienThucMauCoCqTuDienHaTheRoute: typeof KienThucMauCoCqTuDienHaTheRoute
@@ -471,6 +541,41 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof GiaiPhapSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/giai-phap/tu-dien-cho-data-center': {
+      id: '/giai-phap/tu-dien-cho-data-center'
+      path: '/giai-phap/tu-dien-cho-data-center'
+      fullPath: '/giai-phap/tu-dien-cho-data-center'
+      preLoaderRoute: typeof GiaiPhapTuDienChoDataCenterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/giai-phap/tu-dien-cho-kcn-thue-xay-san': {
+      id: '/giai-phap/tu-dien-cho-kcn-thue-xay-san'
+      path: '/giai-phap/tu-dien-cho-kcn-thue-xay-san'
+      fullPath: '/giai-phap/tu-dien-cho-kcn-thue-xay-san'
+      preLoaderRoute: typeof GiaiPhapTuDienChoKcnThueXaySanRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/giai-phap/tu-dien-nha-may-thuc-pham-duoc-dien-tu': {
+      id: '/giai-phap/tu-dien-nha-may-thuc-pham-duoc-dien-tu'
+      path: '/giai-phap/tu-dien-nha-may-thuc-pham-duoc-dien-tu'
+      fullPath: '/giai-phap/tu-dien-nha-may-thuc-pham-duoc-dien-tu'
+      preLoaderRoute: typeof GiaiPhapTuDienNhaMayThucPhamDuocDienTuRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/khu-vuc/nha-san-xuat-tu-dien-tai-dong-nai': {
+      id: '/khu-vuc/nha-san-xuat-tu-dien-tai-dong-nai'
+      path: '/khu-vuc/nha-san-xuat-tu-dien-tai-dong-nai'
+      fullPath: '/khu-vuc/nha-san-xuat-tu-dien-tai-dong-nai'
+      preLoaderRoute: typeof KhuVucNhaSanXuatTuDienTaiDongNaiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/khu-vuc/nha-san-xuat-tu-dien-tai-long-an': {
+      id: '/khu-vuc/nha-san-xuat-tu-dien-tai-long-an'
+      path: '/khu-vuc/nha-san-xuat-tu-dien-tai-long-an'
+      fullPath: '/khu-vuc/nha-san-xuat-tu-dien-tai-long-an'
+      preLoaderRoute: typeof KhuVucNhaSanXuatTuDienTaiLongAnRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/kien-thuc/': {
       id: '/kien-thuc/'
       path: '/kien-thuc'
@@ -573,6 +678,12 @@ const rootRouteChildren: RootRouteChildren = {
   TieuChuanChatLuongRoute: TieuChuanChatLuongRoute,
   YeuCauTuVanKyThuatRoute: YeuCauTuVanKyThuatRoute,
   GiaiPhapSlugRoute: GiaiPhapSlugRoute,
+  GiaiPhapTuDienChoDataCenterRoute: GiaiPhapTuDienChoDataCenterRoute,
+  GiaiPhapTuDienChoKcnThueXaySanRoute: GiaiPhapTuDienChoKcnThueXaySanRoute,
+  GiaiPhapTuDienNhaMayThucPhamDuocDienTuRoute:
+    GiaiPhapTuDienNhaMayThucPhamDuocDienTuRoute,
+  KhuVucNhaSanXuatTuDienTaiDongNaiRoute: KhuVucNhaSanXuatTuDienTaiDongNaiRoute,
+  KhuVucNhaSanXuatTuDienTaiLongAnRoute: KhuVucNhaSanXuatTuDienTaiLongAnRoute,
   KienThucSlugRoute: KienThucSlugRoute,
   KienThucBienBanRoutineTestTuDienMauRoute:
     KienThucBienBanRoutineTestTuDienMauRoute,
