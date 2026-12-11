@@ -29,6 +29,9 @@ import { Route as ThangMangCapIndexRouteImport } from './routes/thang-mang-cap/i
 import { Route as ThangMangCapSlugRouteImport } from './routes/thang-mang-cap/$slug'
 import { Route as TuDienCongNghiepIndexRouteImport } from './routes/tu-dien-cong-nghiep/index'
 import { Route as TuDienCongNghiepSlugRouteImport } from './routes/tu-dien-cong-nghiep/$slug'
+import { Route as BaoGaoTuMsb2000aRouteImport } from './routes/bao-gao/tu-msb/2000a'
+import { Route as BaoGaoTuMsb3200aRouteImport } from './routes/bao-gao/tu-msb/3200a'
+import { Route as BaoGaoTuMsb4000aRouteImport } from './routes/bao-gao/tu-msb/4000a'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -130,6 +133,21 @@ const TuDienCongNghiepSlugRoute = TuDienCongNghiepSlugRouteImport.update({
   path: '/tu-dien-cong-nghiep/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BaoGaoTuMsb2000aRoute = BaoGaoTuMsb2000aRouteImport.update({
+  id: '/bao-gao/tu-msb/2000a',
+  path: '/bao-gao/tu-msb/2000a',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BaoGaoTuMsb3200aRoute = BaoGaoTuMsb3200aRouteImport.update({
+  id: '/bao-gao/tu-msb/3200a',
+  path: '/bao-gao/tu-msb/3200a',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BaoGaoTuMsb4000aRoute = BaoGaoTuMsb4000aRouteImport.update({
+  id: '/bao-gao/tu-msb/4000a',
+  path: '/bao-gao/tu-msb/4000a',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -152,6 +170,9 @@ export interface FileRoutesByFullPath {
   '/kien-thuc/': typeof KienThucIndexRoute
   '/thang-mang-cap/': typeof ThangMangCapIndexRoute
   '/tu-dien-cong-nghiep/': typeof TuDienCongNghiepIndexRoute
+  '/bao-gao/tu-msb/2000a': typeof BaoGaoTuMsb2000aRoute
+  '/bao-gao/tu-msb/3200a': typeof BaoGaoTuMsb3200aRoute
+  '/bao-gao/tu-msb/4000a': typeof BaoGaoTuMsb4000aRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -174,6 +195,9 @@ export interface FileRoutesByTo {
   '/kien-thuc': typeof KienThucIndexRoute
   '/thang-mang-cap': typeof ThangMangCapIndexRoute
   '/tu-dien-cong-nghiep': typeof TuDienCongNghiepIndexRoute
+  '/bao-gao/tu-msb/2000a': typeof BaoGaoTuMsb2000aRoute
+  '/bao-gao/tu-msb/3200a': typeof BaoGaoTuMsb3200aRoute
+  '/bao-gao/tu-msb/4000a': typeof BaoGaoTuMsb4000aRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -197,6 +221,9 @@ export interface FileRoutesById {
   '/kien-thuc/': typeof KienThucIndexRoute
   '/thang-mang-cap/': typeof ThangMangCapIndexRoute
   '/tu-dien-cong-nghiep/': typeof TuDienCongNghiepIndexRoute
+  '/bao-gao/tu-msb/2000a': typeof BaoGaoTuMsb2000aRoute
+  '/bao-gao/tu-msb/3200a': typeof BaoGaoTuMsb3200aRoute
+  '/bao-gao/tu-msb/4000a': typeof BaoGaoTuMsb4000aRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -221,6 +248,9 @@ export interface FileRouteTypes {
     | '/kien-thuc/'
     | '/thang-mang-cap/'
     | '/tu-dien-cong-nghiep/'
+    | '/bao-gao/tu-msb/2000a'
+    | '/bao-gao/tu-msb/3200a'
+    | '/bao-gao/tu-msb/4000a'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -243,6 +273,9 @@ export interface FileRouteTypes {
     | '/kien-thuc'
     | '/thang-mang-cap'
     | '/tu-dien-cong-nghiep'
+    | '/bao-gao/tu-msb/2000a'
+    | '/bao-gao/tu-msb/3200a'
+    | '/bao-gao/tu-msb/4000a'
   id:
     | '__root__'
     | '/'
@@ -265,6 +298,9 @@ export interface FileRouteTypes {
     | '/kien-thuc/'
     | '/thang-mang-cap/'
     | '/tu-dien-cong-nghiep/'
+    | '/bao-gao/tu-msb/2000a'
+    | '/bao-gao/tu-msb/3200a'
+    | '/bao-gao/tu-msb/4000a'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -288,6 +324,9 @@ export interface RootRouteChildren {
   KienThucIndexRoute: typeof KienThucIndexRoute
   ThangMangCapIndexRoute: typeof ThangMangCapIndexRoute
   TuDienCongNghiepIndexRoute: typeof TuDienCongNghiepIndexRoute
+  BaoGaoTuMsb2000aRoute: typeof BaoGaoTuMsb2000aRoute
+  BaoGaoTuMsb3200aRoute: typeof BaoGaoTuMsb3200aRoute
+  BaoGaoTuMsb4000aRoute: typeof BaoGaoTuMsb4000aRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -432,6 +471,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TuDienCongNghiepSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/bao-gao/tu-msb/2000a': {
+      id: '/bao-gao/tu-msb/2000a'
+      path: '/bao-gao/tu-msb/2000a'
+      fullPath: '/bao-gao/tu-msb/2000a'
+      preLoaderRoute: typeof BaoGaoTuMsb2000aRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/bao-gao/tu-msb/3200a': {
+      id: '/bao-gao/tu-msb/3200a'
+      path: '/bao-gao/tu-msb/3200a'
+      fullPath: '/bao-gao/tu-msb/3200a'
+      preLoaderRoute: typeof BaoGaoTuMsb3200aRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/bao-gao/tu-msb/4000a': {
+      id: '/bao-gao/tu-msb/4000a'
+      path: '/bao-gao/tu-msb/4000a'
+      fullPath: '/bao-gao/tu-msb/4000a'
+      preLoaderRoute: typeof BaoGaoTuMsb4000aRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -456,6 +516,9 @@ const rootRouteChildren: RootRouteChildren = {
   KienThucIndexRoute: KienThucIndexRoute,
   ThangMangCapIndexRoute: ThangMangCapIndexRoute,
   TuDienCongNghiepIndexRoute: TuDienCongNghiepIndexRoute,
+  BaoGaoTuMsb2000aRoute: BaoGaoTuMsb2000aRoute,
+  BaoGaoTuMsb3200aRoute: BaoGaoTuMsb3200aRoute,
+  BaoGaoTuMsb4000aRoute: BaoGaoTuMsb4000aRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
