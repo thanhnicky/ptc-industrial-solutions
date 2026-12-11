@@ -25,6 +25,9 @@ import { Route as YeuCauTuVanKyThuatRouteImport } from './routes/yeu-cau-tu-van-
 import { Route as GiaiPhapSlugRouteImport } from './routes/giai-phap/$slug'
 import { Route as KienThucIndexRouteImport } from './routes/kien-thuc/index'
 import { Route as KienThucSlugRouteImport } from './routes/kien-thuc/$slug'
+import { Route as KienThucBienBanRoutineTestTuDienMauRouteImport } from './routes/kien-thuc/bien-ban-routine-test-tu-dien-mau'
+import { Route as KienThucMauCoCqTuDienHaTheRouteImport } from './routes/kien-thuc/mau-co-cq-tu-dien-ha-the'
+import { Route as KienThucShopDrawingTuMsbMauRouteImport } from './routes/kien-thuc/shop-drawing-tu-msb-mau'
 import { Route as ThangMangCapIndexRouteImport } from './routes/thang-mang-cap/index'
 import { Route as ThangMangCapSlugRouteImport } from './routes/thang-mang-cap/$slug'
 import { Route as TuDienCongNghiepIndexRouteImport } from './routes/tu-dien-cong-nghiep/index'
@@ -113,6 +116,24 @@ const KienThucSlugRoute = KienThucSlugRouteImport.update({
   path: '/kien-thuc/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const KienThucBienBanRoutineTestTuDienMauRoute =
+  KienThucBienBanRoutineTestTuDienMauRouteImport.update({
+    id: '/kien-thuc/bien-ban-routine-test-tu-dien-mau',
+    path: '/kien-thuc/bien-ban-routine-test-tu-dien-mau',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const KienThucMauCoCqTuDienHaTheRoute =
+  KienThucMauCoCqTuDienHaTheRouteImport.update({
+    id: '/kien-thuc/mau-co-cq-tu-dien-ha-the',
+    path: '/kien-thuc/mau-co-cq-tu-dien-ha-the',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const KienThucShopDrawingTuMsbMauRoute =
+  KienThucShopDrawingTuMsbMauRouteImport.update({
+    id: '/kien-thuc/shop-drawing-tu-msb-mau',
+    path: '/kien-thuc/shop-drawing-tu-msb-mau',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ThangMangCapIndexRoute = ThangMangCapIndexRouteImport.update({
   id: '/thang-mang-cap/',
   path: '/thang-mang-cap/',
@@ -165,6 +186,9 @@ export interface FileRoutesByFullPath {
   '/yeu-cau-tu-van-ky-thuat': typeof YeuCauTuVanKyThuatRoute
   '/giai-phap/$slug': typeof GiaiPhapSlugRoute
   '/kien-thuc/$slug': typeof KienThucSlugRoute
+  '/kien-thuc/bien-ban-routine-test-tu-dien-mau': typeof KienThucBienBanRoutineTestTuDienMauRoute
+  '/kien-thuc/mau-co-cq-tu-dien-ha-the': typeof KienThucMauCoCqTuDienHaTheRoute
+  '/kien-thuc/shop-drawing-tu-msb-mau': typeof KienThucShopDrawingTuMsbMauRoute
   '/thang-mang-cap/$slug': typeof ThangMangCapSlugRoute
   '/tu-dien-cong-nghiep/$slug': typeof TuDienCongNghiepSlugRoute
   '/kien-thuc/': typeof KienThucIndexRoute
@@ -190,6 +214,9 @@ export interface FileRoutesByTo {
   '/yeu-cau-tu-van-ky-thuat': typeof YeuCauTuVanKyThuatRoute
   '/giai-phap/$slug': typeof GiaiPhapSlugRoute
   '/kien-thuc/$slug': typeof KienThucSlugRoute
+  '/kien-thuc/bien-ban-routine-test-tu-dien-mau': typeof KienThucBienBanRoutineTestTuDienMauRoute
+  '/kien-thuc/mau-co-cq-tu-dien-ha-the': typeof KienThucMauCoCqTuDienHaTheRoute
+  '/kien-thuc/shop-drawing-tu-msb-mau': typeof KienThucShopDrawingTuMsbMauRoute
   '/thang-mang-cap/$slug': typeof ThangMangCapSlugRoute
   '/tu-dien-cong-nghiep/$slug': typeof TuDienCongNghiepSlugRoute
   '/kien-thuc': typeof KienThucIndexRoute
@@ -216,6 +243,9 @@ export interface FileRoutesById {
   '/yeu-cau-tu-van-ky-thuat': typeof YeuCauTuVanKyThuatRoute
   '/giai-phap/$slug': typeof GiaiPhapSlugRoute
   '/kien-thuc/$slug': typeof KienThucSlugRoute
+  '/kien-thuc/bien-ban-routine-test-tu-dien-mau': typeof KienThucBienBanRoutineTestTuDienMauRoute
+  '/kien-thuc/mau-co-cq-tu-dien-ha-the': typeof KienThucMauCoCqTuDienHaTheRoute
+  '/kien-thuc/shop-drawing-tu-msb-mau': typeof KienThucShopDrawingTuMsbMauRoute
   '/thang-mang-cap/$slug': typeof ThangMangCapSlugRoute
   '/tu-dien-cong-nghiep/$slug': typeof TuDienCongNghiepSlugRoute
   '/kien-thuc/': typeof KienThucIndexRoute
@@ -243,6 +273,9 @@ export interface FileRouteTypes {
     | '/yeu-cau-tu-van-ky-thuat'
     | '/giai-phap/$slug'
     | '/kien-thuc/$slug'
+    | '/kien-thuc/bien-ban-routine-test-tu-dien-mau'
+    | '/kien-thuc/mau-co-cq-tu-dien-ha-the'
+    | '/kien-thuc/shop-drawing-tu-msb-mau'
     | '/thang-mang-cap/$slug'
     | '/tu-dien-cong-nghiep/$slug'
     | '/kien-thuc/'
@@ -268,6 +301,9 @@ export interface FileRouteTypes {
     | '/yeu-cau-tu-van-ky-thuat'
     | '/giai-phap/$slug'
     | '/kien-thuc/$slug'
+    | '/kien-thuc/bien-ban-routine-test-tu-dien-mau'
+    | '/kien-thuc/mau-co-cq-tu-dien-ha-the'
+    | '/kien-thuc/shop-drawing-tu-msb-mau'
     | '/thang-mang-cap/$slug'
     | '/tu-dien-cong-nghiep/$slug'
     | '/kien-thuc'
@@ -293,6 +329,9 @@ export interface FileRouteTypes {
     | '/yeu-cau-tu-van-ky-thuat'
     | '/giai-phap/$slug'
     | '/kien-thuc/$slug'
+    | '/kien-thuc/bien-ban-routine-test-tu-dien-mau'
+    | '/kien-thuc/mau-co-cq-tu-dien-ha-the'
+    | '/kien-thuc/shop-drawing-tu-msb-mau'
     | '/thang-mang-cap/$slug'
     | '/tu-dien-cong-nghiep/$slug'
     | '/kien-thuc/'
@@ -319,6 +358,9 @@ export interface RootRouteChildren {
   YeuCauTuVanKyThuatRoute: typeof YeuCauTuVanKyThuatRoute
   GiaiPhapSlugRoute: typeof GiaiPhapSlugRoute
   KienThucSlugRoute: typeof KienThucSlugRoute
+  KienThucBienBanRoutineTestTuDienMauRoute: typeof KienThucBienBanRoutineTestTuDienMauRoute
+  KienThucMauCoCqTuDienHaTheRoute: typeof KienThucMauCoCqTuDienHaTheRoute
+  KienThucShopDrawingTuMsbMauRoute: typeof KienThucShopDrawingTuMsbMauRoute
   ThangMangCapSlugRoute: typeof ThangMangCapSlugRoute
   TuDienCongNghiepSlugRoute: typeof TuDienCongNghiepSlugRoute
   KienThucIndexRoute: typeof KienThucIndexRoute
@@ -443,6 +485,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof KienThucSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/kien-thuc/bien-ban-routine-test-tu-dien-mau': {
+      id: '/kien-thuc/bien-ban-routine-test-tu-dien-mau'
+      path: '/kien-thuc/bien-ban-routine-test-tu-dien-mau'
+      fullPath: '/kien-thuc/bien-ban-routine-test-tu-dien-mau'
+      preLoaderRoute: typeof KienThucBienBanRoutineTestTuDienMauRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kien-thuc/mau-co-cq-tu-dien-ha-the': {
+      id: '/kien-thuc/mau-co-cq-tu-dien-ha-the'
+      path: '/kien-thuc/mau-co-cq-tu-dien-ha-the'
+      fullPath: '/kien-thuc/mau-co-cq-tu-dien-ha-the'
+      preLoaderRoute: typeof KienThucMauCoCqTuDienHaTheRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kien-thuc/shop-drawing-tu-msb-mau': {
+      id: '/kien-thuc/shop-drawing-tu-msb-mau'
+      path: '/kien-thuc/shop-drawing-tu-msb-mau'
+      fullPath: '/kien-thuc/shop-drawing-tu-msb-mau'
+      preLoaderRoute: typeof KienThucShopDrawingTuMsbMauRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/thang-mang-cap/': {
       id: '/thang-mang-cap/'
       path: '/thang-mang-cap'
@@ -511,6 +574,10 @@ const rootRouteChildren: RootRouteChildren = {
   YeuCauTuVanKyThuatRoute: YeuCauTuVanKyThuatRoute,
   GiaiPhapSlugRoute: GiaiPhapSlugRoute,
   KienThucSlugRoute: KienThucSlugRoute,
+  KienThucBienBanRoutineTestTuDienMauRoute:
+    KienThucBienBanRoutineTestTuDienMauRoute,
+  KienThucMauCoCqTuDienHaTheRoute: KienThucMauCoCqTuDienHaTheRoute,
+  KienThucShopDrawingTuMsbMauRoute: KienThucShopDrawingTuMsbMauRoute,
   ThangMangCapSlugRoute: ThangMangCapSlugRoute,
   TuDienCongNghiepSlugRoute: TuDienCongNghiepSlugRoute,
   KienThucIndexRoute: KienThucIndexRoute,
